@@ -1,0 +1,76 @@
+{
+  "file": "phish_17.eml",
+  "ground_truth": "phishing",
+  "headers": {
+    "from": "\"Peacock - Limited offer $2.00 sign up\", _ <qbfszzsmdzjdowc@nebve85tm43s16jl1ym4.com>",
+    "to": "phishing@pot",
+    "subject": "phishing@pot, Unlimited movies, TV shows, and more watch anywhere. Cancel anytime Please verify",
+    "date": "01-12-2024",
+    "return_path": "bounce@kalauregltoeet.co",
+    "reply_to": "",
+    "from_domain": "",
+    "return_path_domain": "kalauregltoeet.co",
+    "from_vs_return_path_mismatch": false,
+    "from_vs_reply_to_mismatch": false
+  },
+  "auth": {
+    "spf": "none",
+    "dkim": "none",
+    "dmarc": "none",
+    "raw": [
+      "spf=none (sender IP is 89.144.9.215) smtp.mailfrom=kalauregltoeet.co; dkim=none (message not signed) header.d=none;dmarc=none action=none header.from=nebve85tm43s16jl1ym4.com;compauth=fail reason=001",
+      "None (protection.outlook.com: kalauregltoeet.co does not designate permitted sender hosts)"
+    ]
+  },
+  "relays": {
+    "hop_count": 4,
+    "public_ips": [
+      "89.144.9.215"
+    ],
+    "received_chain": [
+      "from kalauregltoeet.co (89.144.9.215) by AM6EUR05FT061.mail.protection.outlook.com (10.233.240.131) with Microsoft SMTP Server id 15.20.7181.19 via Frontend Transport; Fri, 12 Jan 2024 05:36:16 +0000",
+      "from AM6EUR05FT061.eop-eur05.prod.protection.outlook.com (2603:10a6:206:14:cafe::eb) by AM5PR0301CA0027.outlook.office365.com (2603:10a6:206:14::40) with Microsoft SMTP Server (version=TLS1_2, cipher=TLS_ECDHE_RSA_WITH_AES_256_GCM_SHA384) id 15.20.7181.21 via Frontend Transport; Fri, 12 Jan 2024 05:36:16 +0000",
+      "from AM5PR0301CA0027.eurprd03.prod.outlook.com (2603:10a6:206:14::40) by SJ0P223MB0566.NAMP223.PROD.OUTLOOK.COM (2603:10b6:a03:478::20) with Microsoft SMTP Server (version=TLS1_2, cipher=TLS_ECDHE_RSA_WITH_AES_256_GCM_SHA384) id 15.20.7181.21; Fri, 12 Jan 2024 05:36:17 +0000",
+      "from SJ0P223MB0566.NAMP223.PROD.OUTLOOK.COM (2603:10b6:a03:478::20) by LV3P223MB0968.NAMP223.PROD.OUTLOOK.COM with HTTPS; Fri, 12 Jan 2024 05:36:21 +0000"
+    ]
+  },
+  "urls": [
+    "http://www.pyramidci.com/",
+    "https://clicktime.symantec.com/39e8TeBHakB1PfMJjJ1h1zf7Vc?u=http%3A%2F%2Fwww.pyramidci.com%2F",
+    "https://t.co/LtOpCCsi3H",
+    "https://tinyurl.ph/OHpPd",
+    "https://www.facebook.com/PyramidConsultingInc",
+    "https://www.linkedin.com/company/pyramid-consulting"
+  ],
+  "attachments": [
+    {
+      "filename": "image001.jpg",
+      "content_type": "image/jpeg",
+      "size_bytes": 3563,
+      "sha256": "82955a66282882fa601abde35dcd8ff0e498996da8e1ebf3ab96b6316ba31d55",
+      "saved_path": "/home/user/phishing-project/output/attachments/phish_17/image001.jpg"
+    },
+    {
+      "filename": "image002.png",
+      "content_type": "image/png",
+      "size_bytes": 13274,
+      "sha256": "6df95a6d0c4ed264b76d1ab8a8acf83b8dbc5b97d89ed67942e7a300f59e1793",
+      "saved_path": "/home/user/phishing-project/output/attachments/phish_17/image002.png"
+    },
+    {
+      "filename": "image003.png",
+      "content_type": "image/png",
+      "size_bytes": 7958,
+      "sha256": "ee2cbb91b3c808428f4195a5e71516cd740943a013461d03265c08d3f5172750",
+      "saved_path": "/home/user/phishing-project/output/attachments/phish_17/image003.png"
+    },
+    {
+      "filename": "image004.png",
+      "content_type": "image/png",
+      "size_bytes": 8111,
+      "sha256": "9c0f26b07115531d759ccc3e6d1a73537887cdc23714560be7a2efa873f9d210",
+      "saved_path": "/home/user/phishing-project/output/attachments/phish_17/image004.png"
+    }
+  ],
+  "body_text_preview": "The Few Minutes CouId SaveYou Hundreds Mail acknowledges,\nWe will share allocation details shortly.\nRegards,\nHarendra Kumar\nMob - 8383063372\nPyramid IT Consulting Pvt. Ltd.\nNetwork Management Group\nFrom:\nGuddy Kumari <guddy.kumari@pyramidconsultinginc.com>\nSent:\nThursday, July 7, 2022 6:41 PM\nTo:\nPraveen Antal <praveen.antal@pyramidconsultinginc.com>\nCc:\nNMG <nmg@pyramidconsultinginc.com>; Noida Inventory <Noida_Inventory@pyramidconsultinginc.com>; Admin. <Admin@pyramidconsultinginc.com>\nSubject:\nRe: Laptop Replacement\nHi Harendra,\nAs discussed pls Courier laptop on my current address.and collect current one as some function are not working unable to work.\nPls provide Asap.\nC/o Niraj Kumar,\nPanchsheel. Hynish,  tower 4, 106\nNear hanuman Mandir,noida extension\n201305\n8800144117\nThanks\nGuddy\nFrom:\nGuddy Kumari <\nguddy.kumari@pyramidconsultinginc.com\n>\nSent:\nSaturday, June 25, 2022 8:17 AM\nTo:\nPraveen Antal <\npraveen.antal@pyramidconsultinginc.com\n>\nCc:\nNMG <\nnmg@pyramidconsultinginc.com\n>; Noida Inventory <\nNoida_Inventory@pyramidconsultinginc.com\n>; Admin. <\nAdmin@pyramidconsultinginc.com\n>\nSubject:\nRe: Laptop Replacement\nHi sir,\nMy husband is there to pick the laptop.\nKindly handover to him.\nthanks\nGuddi\nFrom:\nPraveen Antal <\npraveen.antal@pyramidconsultinginc.com\n>\nSent:\nWednesday, June 22, 2022 5:34 AM\nTo:\nGuddy Kumari <\nguddy.kumari@pyramidconsultinginc.com\n>\nCc:\nNMG <\nnmg@pyramidconsultinginc.com\n>; Noida Inventory <\nNoida_Inventory@pyramidconsultinginc.com\n>; Admin. <\nAdmin@pyramidconsultinginc.com\n>\nSubject:\nRe: Laptop Replacement\nSure Guddy!!\nThanks & Regards,\nPraveen Antal\nGM - Administration\nPyramid IT Consulting Pvt. Ltd.\nMobile - 9999 10 6666\nFrom:\nGuddy Kumari <\nguddy.kumari@pyramidconsultinginc.com\n>\nSent:\nWednesday, June 22, 2022 9:41:48 AM\nTo:\nPraveen Antal <\npraveen.antal@pyramidconsultinginc.com\n>\nCc:\nNMG <\nnmg@pyramidconsultinginc.com\n>; Noida Inventory <\nNoida_Inventory@pyramidconsultinginc.com\n>; Admin. <\nAdmin@pyramidconsultinginc.com\n>\nSubject:\nRE: Laptop Replacement\nHi Praveen,\nRequesting here that  Can I come tomorrow as today is quite urgent work can’t come.\nPls confirm.\nWarm Regards\nGuddy N Kumar\nPyramid IT Consulting Pvt Ltd\nTeam Lead -RMG\nM:\n8800144117\nE:\nguddy.kumari@pyramidconsultinginc.com\nWeb:\nwww.pyramidci.com\nTECHNOLOGY STRENGTH YOU CAN BUILD ON\nFrom:\nGuddy Kumari\nSent:\nJune 21, 2022 5:33 PM\nTo:\nPraveen Antal <\npraveen.antal@pyramidconsultinginc.com\n>\nCc:\nNMG <\nnmg@pyramidconsultinginc.com\n>; Noida Inventory <\nNoida_Inventory@pyramidconsultinginc.com\n>; Admin. <\nAdmin@pyramidconsultinginc.com\n>\nSubject:\nRE: Laptop Replacement\nHi Praveen,\nThanks!\nWarm Regards\nGuddy N Kumar\nPyramid IT Consulting Pvt Ltd\nTeam Lead -RMG\nM:\n8800144117\nE:\nguddy.kumari@pyramidconsultinginc.com\nWeb:\nwww.pyramidci.com\nTECHNOLOGY STRENGTH YOU CAN BUILD ON\nFrom:\nPraveen Antal <\npraveen.antal@pyramidconsultinginc.com\n>\nSent:\nJune 21, 2022 5:32 PM\nTo:\nGuddy Kumari <\nguddy.kumari@pyramidconsultinginc.com\n>\nCc:\nNMG <\nnmg@pyramidconsultinginc.com\n>; Noida Inventory <\nNoida_Inventory@pyramidconsultinginc.com\n>; Admin. <\nAdmin@pyramidconsultinginc.com\n>\nSubject:\nRE: Laptop Replacement\nSure Guddy,\nNMG team has already assigned in your name.\nThanks & Regards,\n(Praveen Antal)\nGeneral Manager - Administration\nPyramid Consulting, Inc.\nO: +1 770 255 3136 (US) VOIP Extn: 6110\nM: +91 9999 10 6666  E:\npraveen.antal@pyramidconsultinginc.com\nWeb:\nwww.pyramidci.com\nFollow us on\nLinkedIn\n&\nFacebook\n!\nCELEBRATING OUR SILVER JUBILEE 1996 – 2021\n“At Pyramid Consulting, we are committed to the health and safety of our employees, contractors, clients and the communities we serve. To protect everyone, we have instituted work from home policies for\n all of our teams and encourage the practice of social distancing.”\nFrom:\nGuddy Kumari <\nguddy.kumari@pyramidconsultinginc.com\n>\nSent:\n21 June 2022 08:01\nTo:\nPraveen Antal <\npraveen.antal@pyramidconsultinginc.com\n>\nCc:\nNMG <\nnmg@pyramidconsultinginc.com\n>; Noida Inventory <\nNoida_Inventory@pyramidconsul"
+}

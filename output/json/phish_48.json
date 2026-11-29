@@ -1,0 +1,46 @@
+{
+  "file": "phish_48.eml",
+  "ground_truth": "phishing",
+  "headers": {
+    "from": "Paolo Reggiani <Paol.Reggiani@moss.it>",
+    "to": "wpx@protonmail.com",
+    "subject": "FW: Due Invoice Payment - protonmail.com - Wire Transfer Document",
+    "date": "Tue, 14 Jan 2020 00:06:05 -0800",
+    "return_path": "<Paol.Reggiani@moss.it>",
+    "reply_to": "",
+    "from_domain": "moss.it",
+    "return_path_domain": "moss.it",
+    "from_vs_return_path_mismatch": false,
+    "from_vs_reply_to_mismatch": false
+  },
+  "auth": {
+    "spf": "fail",
+    "dkim": "none",
+    "dmarc": "none",
+    "raw": [
+      "mailin004.protonmail.ch; dmarc=none (p=none dis=none) header.from=moss.it",
+      "mailin004.protonmail.ch; spf=fail smtp.mailfrom=Paol.Reggiani@moss.it",
+      "mailin004.protonmail.ch; dkim=none"
+    ]
+  },
+  "relays": {
+    "hop_count": 1,
+    "public_ips": [
+      "213.227.154.65"
+    ],
+    "received_chain": [
+      "from moss.it (unknown [213.227.154.65]) by mailin004.protonmail.ch (Postfix) with ESMTP id 82A1F401008A for <wpx@protonmail.com>; Tue, 14 Jan 2020 08:06:41 +0000 (UTC)"
+    ]
+  },
+  "urls": [],
+  "attachments": [
+    {
+      "filename": "quotation.iso",
+      "content_type": "application/octet-stream",
+      "size_bytes": 114688,
+      "sha256": "75fdb848eac332b4ca7d88f497e7ba7ebbb9a798d825b28cf1f87b9d7149e87f",
+      "saved_path": "/home/user/phishing-project/output/attachments/phish_48/quotation.iso"
+    }
+  ],
+  "body_text_preview": "Good Morning,\nPlease find the attached transfer slip from our bank and confirm receipt of the payment to your account.\nFollowing the trail mail below, our client requested from us to remit payment to your account for business you did with them.\nBased on my telephonic conversation with your colleague, kindly reconfirm that your bank details on the wire slip is correct.\nI await your kind reply and feedback.\nReceived with thanks.\nRegards,\nDejahnea\nFrom: Purchases\nSent: 09 JAN, 2020 07:20am\nTo:\nhr\nCc:\nfairview\nSubject: Proforma Invoice - protonmail.com\nGood Morning,\nPlease find the Due invoices for protonmail.com. These invoices need to be settled urgently.\nThese invoices need to be paid urgently today.\nPlease find the contact person email wpx@protonmail.com\nPlease forward the payment details directly to the email after payment.\nKindly make the wire transfer today.\nRegards"
+}

@@ -1,0 +1,53 @@
+{
+  "file": "phish_15.eml",
+  "ground_truth": "phishing",
+  "headers": {
+    "from": "\"Caine Washabaugh (via Apresentações Google)\" <drive-shares-noreply@google.com>",
+    "to": "phishing@pot",
+    "subject": "📈 Youre Entitled to a Refund: Dont Let It Slip Away! ⏰",
+    "date": "Sun, 22 Dec 2024 23:00:20 +0000",
+    "return_path": "3BJpoZxQKAB06KBO7-LA3K7L-GHK7IER9HH9E7.5HF@doclist.bounces.google.com",
+    "reply_to": "Caine Washabaugh <lomontedignann53o@fdrdgqky.tewusi.makeup>",
+    "from_domain": "google.com",
+    "return_path_domain": "doclist.bounces.google.com",
+    "from_vs_return_path_mismatch": true,
+    "from_vs_reply_to_mismatch": true
+  },
+  "auth": {
+    "spf": "pass",
+    "dkim": "pass",
+    "dmarc": "pass",
+    "raw": [
+      "spf=pass (sender IP is 209.85.160.200) smtp.mailfrom=doclist.bounces.google.com; dkim=pass (signature was verified) header.d=google.com;dmarc=pass action=none header.from=google.com;compauth=pass reason=100",
+      "Pass (protection.outlook.com: domain of doclist.bounces.google.com designates 209.85.160.200 as permitted sender) receiver=protection.outlook.com; client-ip=209.85.160.200; helo=mail-qt1-f200.google.com; pr=C"
+    ]
+  },
+  "relays": {
+    "hop_count": 5,
+    "public_ips": [
+      "209.85.160.200"
+    ],
+    "received_chain": [
+      "by mail-qt1-f200.google.com with SMTP id d75a77b69052e-4678b42cbfeso72167771cf.3        for <phishing@pot>; Sun, 22 Dec 2024 15:00:21 -0800 (PST)",
+      "from mail-qt1-f200.google.com (209.85.160.200) by SA2PEPF00003F64.mail.protection.outlook.com (10.167.248.39) with Microsoft SMTP Server (version=TLS1_3, cipher=TLS_AES_256_GCM_SHA384) id 15.20.8293.12 via Frontend Transport; Sun, 22 Dec 2024 23:00:21 +0000",
+      "from SA2PEPF00003F64.namprd04.prod.outlook.com (2603:10b6:806:f2:cafe::5b) by SN7PR04CA0029.outlook.office365.com (2603:10b6:806:f2::34) with Microsoft SMTP Server (version=TLS1_3, cipher=TLS_AES_256_GCM_SHA384) id 15.20.8272.18 via Frontend Transport; Sun, 22 Dec 2024 23:00:21 +0000",
+      "from SN7PR04CA0029.namprd04.prod.outlook.com (2603:10b6:806:f2::34) by PH0PR02MB7416.namprd02.prod.outlook.com (2603:10b6:510:18::15) with Microsoft SMTP Server (version=TLS1_2, cipher=TLS_ECDHE_RSA_WITH_AES_256_GCM_SHA384) id 15.20.8272.20; Sun, 22 Dec 2024 23:00:21 +0000",
+      "from PH0PR02MB7416.namprd02.prod.outlook.com (2603:10b6:510:18::15) by IA1PR02MB9088.namprd02.prod.outlook.com with HTTPS; Sun, 22 Dec 2024 23:00:23 +0000"
+    ]
+  },
+  "urls": [
+    "https://docs.google.com/",
+    "https://docs.google.com/drawings/d/120RNSfGAAojs9sgIdFislF_SHSIXGOMnwLUvWD5i7zs/preview",
+    "https://workspace.google.com/"
+  ],
+  "attachments": [
+    {
+      "filename": "Open 32.pdf",
+      "content_type": "application/pdf",
+      "size_bytes": 33966,
+      "sha256": "a3897283d3452c9c8d6db325856863721510861f2eb8ac1aeefcc428a13d4564",
+      "saved_path": "/home/user/phishing-project/output/attachments/phish_15/Open_32.pdf"
+    }
+  ],
+  "body_text_preview": "Anexados: Open 32.pdf\nEnviado pelo Documentos Google https://docs.google.com/\n\n\n\n   \nhttps://docs.google.com/drawings/d/120RNSfGAAojs9sgIdFislF_SHSIXGOMnwLUvWD5i7zs/preview\n\n\n\n  The following is the air sung by Mumbo Jumbo, as he enters a village had  \ninvested him with Satanic characteristics. She had not a shred of She  \nlooked at all of them with a flaming indignation. snorting, sensing  \nsomething that the girls could neither see nor hear"
+}

@@ -1,0 +1,44 @@
+{
+  "file": "ham_23.eml",
+  "ground_truth": "ham",
+  "headers": {
+    "from": "Justin MacCarthy <macarthy@iol.ie>",
+    "to": "\"Ilug@Linux.Ie\" <ilug@linux.ie>",
+    "subject": "[ILUG] Email list management howto",
+    "date": "Mon, 02 Sep 2002 11:48:22 +0100",
+    "return_path": "<ilug-admin@linux.ie>",
+    "reply_to": "macarthy@iol.ie",
+    "from_domain": "iol.ie",
+    "return_path_domain": "linux.ie",
+    "from_vs_return_path_mismatch": true,
+    "from_vs_reply_to_mismatch": false
+  },
+  "auth": {
+    "spf": "none",
+    "dkim": "none",
+    "dmarc": "none",
+    "raw": []
+  },
+  "relays": {
+    "hop_count": 7,
+    "public_ips": [
+      "194.125.130.10",
+      "194.125.133.229",
+      "194.125.145.45"
+    ],
+    "received_chain": [
+      "from unknown (HELO win2000) (194.125.130.10) by    relay05.indigo.ie (qp 99805) with SMTP; 2 Sep 2002 10:47:50 -0000",
+      "(qmail 99805 messnum 1203514 invoked from    network[194.125.130.10/unknown]); 2 Sep 2002 10:47:50 -0000",
+      "from relay05.indigo.ie (relay05.indigo.ie [194.125.133.229]) by    lugh.tuatha.org (8.9.3/8.9.3) with SMTP id LAA31465 for <ilug@linux.ie>;    Mon, 2 Sep 2002 11:47:50 +0100",
+      "from lugh (root@localhost [127.0.0.1]) by lugh.tuatha.org    (8.9.3/8.9.3) with ESMTP id LAA31509; Mon, 2 Sep 2002 11:48:02 +0100",
+      "from lugh.tuatha.org (root@lugh.tuatha.org [194.125.145.45]) by    dogma.slashnull.org (8.11.6/8.11.6) with ESMTP id g82AmlZ29246 for    <zzzz-ilug@spamassassin.taint.org>; Mon, 2 Sep 2002 11:48:47 +0100",
+      "from phobos [127.0.0.1]\tby localhost with IMAP (fetchmail-5.9.0)\tfor zzzz@localhost (single-drop); Mon, 02 Sep 2002 12:43:03 +0100 (IST)",
+      "from localhost (localhost [127.0.0.1])\tby phobos.labs.netnoteinc.com (Postfix) with ESMTP id 9A0DA47C7D\tfor <zzzz@localhost>; Mon,  2 Sep 2002 07:43:03 -0400 (EDT)"
+    ]
+  },
+  "urls": [
+    "http://www.linux.ie/mailman/listinfo/ilug"
+  ],
+  "attachments": [],
+  "body_text_preview": "I think I'll ask this question again, as I sent on friday afternoon.  :-) \n\nJustin \n\n> Hi,\n> \n> Can anyone point me to a howto on running mailing lists. Not looking for\n> anything that is  package specific, but rather something that \n> gives general\n> info on the various Email headers and dealing with returned \n> mails, errors in\n> transport etc..\n> \n> Thanks\n> \n> Justin\n\n\n-- \nIrish Linux Users' Group: ilug@linux.ie\nhttp://www.linux.ie/mailman/listinfo/ilug for (un)subscription information.\nList maintainer: listmaster@linux.ie"
+}

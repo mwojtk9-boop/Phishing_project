@@ -1,0 +1,45 @@
+{
+  "file": "ham_30.eml",
+  "ground_truth": "ham",
+  "headers": {
+    "from": "Robin Lynn Frank <rlfrank@paradigm-omega.com>",
+    "to": "razor-users@example.sourceforge.net",
+    "subject": "[Razor-users] How to test razor",
+    "date": "Tue, 10 Sep 2002 10:18:40 -0700",
+    "return_path": "<razor-users-admin@example.sourceforge.net>",
+    "reply_to": "Robin Lynn Frank <rlfrank-dated-1032110328.847247@paradigm-omega.com>",
+    "from_domain": "paradigm-omega.com",
+    "return_path_domain": "example.sourceforge.net",
+    "from_vs_return_path_mismatch": true,
+    "from_vs_reply_to_mismatch": false
+  },
+  "auth": {
+    "spf": "none",
+    "dkim": "none",
+    "dmarc": "none",
+    "raw": []
+  },
+  "relays": {
+    "hop_count": 7,
+    "public_ips": [
+      "65.91.222.124",
+      "216.136.83.202",
+      "216.136.171.252"
+    ],
+    "received_chain": [
+      "from omega.paradigm-omega.net (localhost.localdomain    [127.0.0.1]) by omega.paradigm-omega.net (Postfix) with ESMTP id    B9AB19FB5B for <razor-users@lists.sourceforge.net>; Tue, 10 Sep 2002    10:18:49 -0700 (PDT)",
+      "from ppp-65-91-222-124.mclass.broadwing.net [65.91.222.124] by    relay1 with XWall v3.21 ; Tue, 10 Sep 2002 13:18:34 -0400",
+      "from relay1.2secure.net ([216.136.83.202] helo=relay1) by    usw-sf-list1.sourceforge.net with esmtp (Cipher TLSv1:DES-CBC3-SHA:168)    (Exim 3.31-VA-mm2 #1 (Debian)) id 17oofQ-0000EJ-00 for    <razor-users@lists.sourceforge.net>; Tue, 10 Sep 2002 10:19:13 -0700",
+      "from usw-sf-list1-b.sourceforge.net ([10.3.1.13]    helo=usw-sf-list1.sourceforge.net) by usw-sf-list2.sourceforge.net with    esmtp (Exim 3.31-VA-mm2 #1 (Debian)) id 17oogF-0000Hm-00; Tue,    10 Sep 2002 10:20:03 -0700",
+      "from usw-sf-list2.sourceforge.net (usw-sf-fw2.sourceforge.net    [216.136.171.252]) by dogma.slashnull.org (8.11.6/8.11.6) with ESMTP id    g8AHRIC09121 for <jm-razor@jmason.org>; Tue, 10 Sep 2002 18:27:18 +0100",
+      "from jalapeno [127.0.0.1]\tby localhost with IMAP (fetchmail-5.9.0)\tfor jm@localhost (single-drop); Wed, 11 Sep 2002 13:41:27 +0100 (IST)",
+      "from localhost (jalapeno [127.0.0.1])\tby jmason.org (Postfix) with ESMTP id EBC1E16F17\tfor <jm@localhost>; Wed, 11 Sep 2002 13:41:27 +0100 (IST)"
+    ]
+  },
+  "urls": [
+    "https://lists.sourceforge.net/lists/listinfo/razor-users",
+    "https://www.inphonic.com/r.asp?r=sourceforge1&refcode1=vs3390"
+  ],
+  "attachments": [],
+  "body_text_preview": "I have a spamd/spamc/razor/dcc setup.\n\nMy razor logs are full of:\n\nSep 10 09:48:48.411339 check[10200]: [ 1] [bootup] Logging initiated \nLogDebugLevel=3 to file:/home/omega13/.razor/razor-agent.log\nSep 10 09:48:49.391309 check[10200]: [ 3] mail 1 is not known spam.\n\nThe problem is that all the entries show \"is not known spam\"  I can't believe \nI'm that lucky.  So, how do I test to see that my razor installation is \nworking properly.  I've been up to my ears in documentation for the past few \ndays, so, if the reference is easy, just point me to it.  Otherwise a brief \nhint on how to, would be appreciated.\n-- \nRobin Lynn Frank\nParadigm-Omega, LLC\n==================================\nGandalf fell at Khazadum.\nSheridan fell at Z'ha'dum.\nAvoid high places in \nlocations ending in \"dum\"\n\n\n-------------------------------------------------------\nThis sf.net email is sponsored by: OSDN - Tired of that same old\ncell phone?  Get a new here for FREE!\nhttps://www.inphonic.com/r.asp?r=sourceforge1&refcode1=vs3390\n_______________________________________________\nRazor-users mailing list\nRazor-users@lists.sourceforge.net\nhttps://lists.sourceforge.net/lists/listinfo/razor-users"
+}

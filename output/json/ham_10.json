@@ -1,0 +1,42 @@
+{
+  "file": "ham_10.eml",
+  "ground_truth": "ham",
+  "headers": {
+    "from": "\"Adam L. Beberg\" <beberg@mithral.com>",
+    "to": "Russell Turpin <deafbox@hotmail.com>",
+    "subject": "Re: Signers weren't angry young men  (was: Java is for kiddies)",
+    "date": "Tue, 03 Sep 2002 13:31:03 -0700",
+    "return_path": "<fork-admin@xent.com>",
+    "reply_to": "",
+    "from_domain": "mithral.com",
+    "return_path_domain": "xent.com",
+    "from_vs_return_path_mismatch": true,
+    "from_vs_reply_to_mismatch": false
+  },
+  "auth": {
+    "spf": "none",
+    "dkim": "none",
+    "dmarc": "none",
+    "raw": []
+  },
+  "relays": {
+    "hop_count": 6,
+    "public_ips": [
+      "204.153.244.1",
+      "64.161.22.236"
+    ],
+    "received_chain": [
+      "(qmail 11992 invoked by uid 1111); 3 Sep 2002 20:31:03 -0000",
+      "from mithral.com (watcher.mithral.com [204.153.244.1]) by    xent.com (Postfix) with SMTP id A10642941C4 for <fork@xent.com>;    Tue,  3 Sep 2002 13:28:41 -0700 (PDT)",
+      "from lair.xent.com (localhost [127.0.0.1]) by xent.com (Postfix)    with ESMTP id 1F4782941C7; Tue,  3 Sep 2002 13:29:02 -0700 (PDT)",
+      "from xent.com ([64.161.22.236]) by dogma.slashnull.org    (8.11.6/8.11.6) with ESMTP id g83KYLZ02183 for <jm@jmason.org>;    Tue, 3 Sep 2002 21:34:21 +0100",
+      "from jalapeno [127.0.0.1]\tby localhost with IMAP (fetchmail-5.9.0)\tfor jm@localhost (single-drop); Tue, 03 Sep 2002 22:19:54 +0100 (IST)",
+      "from localhost (jalapeno [127.0.0.1])\tby jmason.org (Postfix) with ESMTP id DC11E16F6A\tfor <jm@localhost>; Tue,  3 Sep 2002 22:19:54 +0100 (IST)"
+    ]
+  },
+  "urls": [
+    "http://www.mithral.com/~beberg/"
+  ],
+  "attachments": [],
+  "body_text_preview": "On Tue, 3 Sep 2002, Russell Turpin wrote:\n\n> For the most part, these were angry, middle-aged men. A column in this\n> table shows their age at the time:\n\nMainly they were a bunch of rich people (the white/old/male is irrelivant\nbut how it happened to be at the time) that didnt want to pay their taxes to\nda man er... king. So they had a revolution and formed a no-tax zone,\nleading to a very fast growing economy and dreams for all - amazing what\nan economy without 40% of everything disappearing to taxes. It was a great\nmany years before their were federal taxes in the US.\n\nNow we give rich men who dont want to pay any taxes corporations to run,\nwith enough writeoffs and loopholes that they dont have to pay any :)\n\n- Adam L. \"Duncan\" Beberg\n  http://www.mithral.com/~beberg/\n  beberg@mithral.com"
+}

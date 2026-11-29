@@ -1,0 +1,43 @@
+{
+  "file": "phish_06.eml",
+  "ground_truth": "phishing",
+  "headers": {
+    "from": "stockage Cloud ⚠️ <info@HO1MCS0IXYNFVECLD8PX79S1ZF81.com>",
+    "to": "phishing@pot",
+    "subject": "Votre compte est bloqué ⛔ ",
+    "date": "Mon, 04 May 2026 08:05:50 +0100",
+    "return_path": "<>",
+    "reply_to": "info@aventuraworld.com",
+    "from_domain": "ho1mcs0ixynfvecld8px79s1zf81.com",
+    "return_path_domain": "",
+    "from_vs_return_path_mismatch": false,
+    "from_vs_reply_to_mismatch": true
+  },
+  "auth": {
+    "spf": "none",
+    "dkim": "none",
+    "dmarc": "none",
+    "raw": [
+      "spf=none (sender IP is 20.17.182.36) smtp.helo=5rvz.torinotada.it; dkim=none (message not signed) header.d=none;dmarc=none action=none header.from=HO1MCS0IXYNFVECLD8PX79S1ZF81.com;compauth=fail reason=001",
+      "None (protection.outlook.com: 5rvz.torinotada.it does not designate permitted sender hosts)"
+    ]
+  },
+  "relays": {
+    "hop_count": 4,
+    "public_ips": [
+      "20.17.182.36"
+    ],
+    "received_chain": [
+      "from 5rvz.torinotada.it (20.17.182.36) by AM3PEPF0000A793.mail.protection.outlook.com (10.167.16.122) with Microsoft SMTP Server id 15.20.9891.9 via Frontend Transport; Mon, 4 May 2026 08:24:14 +0000",
+      "from AM3PEPF0000A793.eurprd04.prod.outlook.com (2603:10a6:401:5d:cafe::43) by CWLP265CA0294.outlook.office365.com (2603:10a6:401:5d::18) with Microsoft SMTP Server (version=TLS1_3, cipher=TLS_AES_256_GCM_SHA384) id 15.20.9870.25 via Frontend Transport; Mon, 4 May 2026 08:24:15 +0000",
+      "from CWLP265CA0294.GBRP265.PROD.OUTLOOK.COM (2603:10a6:401:5d::18) by DS7PR10MB5134.namprd10.prod.outlook.com (2603:10b6:5:3a1::23) with Microsoft SMTP Server (version=TLS1_2, cipher=TLS_ECDHE_RSA_WITH_AES_256_GCM_SHA384) id 15.20.9870.25; Mon, 4 May 2026 08:24:16 +0000",
+      "from DS7PR10MB5134.namprd10.prod.outlook.com (::1) by MW4PR10MB5749.namprd10.prod.outlook.com with HTTPS; Mon, 4 May 2026 08:24:18 +0000"
+    ]
+  },
+  "urls": [
+    "https://kyempapu.org/?act=cl&pid=630_rd&uid=20&cmpid=0&ofid=5003&lid=466&cid=6983baaef125cc1528f7e2f6",
+    "https://kyempapu.org/?act=un&pid=630_rd&uid=20&cmpid=0&ofid=5003&lid=466&cid=6983baaef125cc1528f7e2f6"
+  ],
+  "attachments": [],
+  "body_text_preview": "Google Cloud – Action immédiate requise\nGoogle Cloud\nSi ce message se trouve dans votre dossier spam, veuillez le marquer comme \"Non-spam\".\n⚠️\nVotre compte est bloqué.\nVotre mode de paiement n'est plus valide et les services ont été suspendus.\n✖ Votre stockage Cloud a été désactivé\nL'abonnement n'a pas pu être renouvelé.\nSans forfait de stockage actif, vous risquez la\nsuppression définitive\nde vos photos, vidéos et documents.\nDétails de l'abonnement\nForfait :\n250 Go\nService :\nCloud Storage\nDate limite :\n05 mai 2026 ⚠️\n⚠️ DERNIER AVERTISSEMENT : Vos fichiers seront irrévocablement supprimés si le forfait n'est pas activé aujourd'hui.\nRéactiver le stockage maintenant\nÉquipe d'assistance Google Cloud © 2026\nGérer les préférences d'e-mail"
+}

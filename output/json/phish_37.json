@@ -1,0 +1,50 @@
+{
+  "file": "phish_37.eml",
+  "ground_truth": "phishing",
+  "headers": {
+    "from": "Stella Schinner <stellaschinner53@gmail.com>",
+    "to": "billparduepe@gmail.com",
+    "subject": "The main thing is to have time to withdraw your +14,633$",
+    "date": "Sun, 04 Jun 2023 11:07:47 -0700",
+    "return_path": "stellaschinner53@gmail.com",
+    "reply_to": "",
+    "from_domain": "gmail.com",
+    "return_path_domain": "gmail.com",
+    "from_vs_return_path_mismatch": false,
+    "from_vs_reply_to_mismatch": false
+  },
+  "auth": {
+    "spf": "pass",
+    "dkim": "pass",
+    "dmarc": "pass",
+    "raw": [
+      "spf=pass (sender IP is 209.85.208.182) smtp.mailfrom=gmail.com; dkim=pass (signature was verified) header.d=gmail.com;dmarc=pass action=none header.from=gmail.com;compauth=pass reason=100",
+      "Pass (protection.outlook.com: domain of gmail.com designates 209.85.208.182 as permitted sender) receiver=protection.outlook.com; client-ip=209.85.208.182; helo=mail-lj1-f182.google.com; pr=C"
+    ]
+  },
+  "relays": {
+    "hop_count": 6,
+    "public_ips": [
+      "209.85.208.182"
+    ],
+    "received_chain": [
+      "by 2002:a2e:3806:0:b0:2af:2408:25a7 with HTTP; Sun, 4 Jun 2023 11:07:47 -0700 (PDT)",
+      "by mail-lj1-f182.google.com with SMTP id 38308e7fff4ca-2b1b06af50eso28551631fa.1        for <phishing@pot>; Sun, 04 Jun 2023 11:07:51 -0700 (PDT)",
+      "from mail-lj1-f182.google.com (209.85.208.182) by BN7NAM10FT098.mail.protection.outlook.com (10.13.157.20) with Microsoft SMTP Server (version=TLS1_2, cipher=TLS_ECDHE_RSA_WITH_AES_256_GCM_SHA384) id 15.20.6477.16 via Frontend Transport; Sun, 4 Jun 2023 18:07:51 +0000",
+      "from BN7NAM10FT098.eop-nam10.prod.protection.outlook.com (2603:10b6:408:138:cafe::d9) by BN9PR03CA0551.outlook.office365.com (2603:10b6:408:138::16) with Microsoft SMTP Server (version=TLS1_2, cipher=TLS_ECDHE_RSA_WITH_AES_256_GCM_SHA384) id 15.20.6455.32 via Frontend Transport; Sun, 4 Jun 2023 18:07:51 +0000",
+      "from BN9PR03CA0551.namprd03.prod.outlook.com (2603:10b6:408:138::16) by SJ0PR19MB4591.namprd19.prod.outlook.com (2603:10b6:a03:279::20) with Microsoft SMTP Server (version=TLS1_2, cipher=TLS_ECDHE_RSA_WITH_AES_256_GCM_SHA384) id 15.20.6477.12; Sun, 4 Jun 2023 18:07:51 +0000",
+      "from SJ0PR19MB4591.namprd19.prod.outlook.com (::1) by MN0PR19MB6312.namprd19.prod.outlook.com with HTTPS; Sun, 4 Jun 2023 18:07:54 +0000"
+    ]
+  },
+  "urls": [],
+  "attachments": [
+    {
+      "filename": "You_have_24_hours_to_withdraw_16.343%24-4416.pdf",
+      "content_type": "application/pdf",
+      "size_bytes": 187679,
+      "sha256": "290b152e8d0aa43415323ac98933eca7bcbf39ac8f9e493b455dfaa0cb3c7aa4",
+      "saved_path": "/home/user/phishing-project/output/attachments/phish_37/You_have_24_hours_to_withdraw_16.343_24-4416.pdf"
+    }
+  ],
+  "body_text_preview": "You've been using our platform for automatic cloud Bitcoin mining\n(collecting) for 364 days.\nYou're in for a pleasant surprise when you log into your account, as\nyou now have $25.745 in funds accumulated through automatic Bitcoin\nearnings over the past year.\nYour account is facing blockage. Withdraw your funds as soon as possible.\nYou can access your account by following the instructions provided in\nthe attached PDF."
+}

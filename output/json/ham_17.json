@@ -1,0 +1,43 @@
+{
+  "file": "ham_17.eml",
+  "ground_truth": "ham",
+  "headers": {
+    "from": "Tom <tomwhore@slack.net>",
+    "to": "\"Adam L. Beberg\" <beberg@mithral.com>",
+    "subject": "Re: The GOv gets tough on Net Users.....er Pirates..",
+    "date": "Sat, 24 Aug 2002 10:57:13 -0400",
+    "return_path": "<fork-admin@xent.com>",
+    "reply_to": "",
+    "from_domain": "slack.net",
+    "return_path_domain": "xent.com",
+    "from_vs_return_path_mismatch": true,
+    "from_vs_reply_to_mismatch": false
+  },
+  "auth": {
+    "spf": "none",
+    "dkim": "none",
+    "dmarc": "none",
+    "raw": []
+  },
+  "relays": {
+    "hop_count": 7,
+    "public_ips": [
+      "166.84.151.181",
+      "64.161.22.236"
+    ],
+    "received_chain": [
+      "from localhost (localhost [127.0.0.1]) by crank.slack.net    (Postfix) with ESMTP id CEC393EC7A; Sat, 24 Aug 2002 10:57:13 -0400 (EDT)",
+      "by crank.slack.net (Postfix, from userid 596) id D04403ECF4;    Sat, 24 Aug 2002 10:57:13 -0400 (EDT)",
+      "from crank.slack.net (slack.net [166.84.151.181]) by xent.com    (Postfix) with ESMTP id 935DE2940BF for <fork@xent.com>; Sat,    24 Aug 2002 07:53:16 -0700 (PDT)",
+      "from lair.xent.com (localhost [127.0.0.1]) by xent.com (Postfix)    with ESMTP id 258B52940EF; Sat, 24 Aug 2002 07:54:09 -0700 (PDT)",
+      "from xent.com ([64.161.22.236]) by dogma.slashnull.org    (8.11.6/8.11.6) with ESMTP id g7OEuYZ06483 for <jm@jmason.org>;    Sat, 24 Aug 2002 15:56:34 +0100",
+      "from phobos [127.0.0.1]\tby localhost with IMAP (fetchmail-5.9.0)\tfor jm@localhost (single-drop); Mon, 26 Aug 2002 15:26:03 +0100 (IST)",
+      "from localhost (localhost [127.0.0.1])\tby phobos.labs.netnoteinc.com (Postfix) with ESMTP id 8D4B94415E\tfor <jm@localhost>; Mon, 26 Aug 2002 10:26:03 -0400 (EDT)"
+    ]
+  },
+  "urls": [
+    "http://xent.com/mailman/listinfo/fork"
+  ],
+  "attachments": [],
+  "body_text_preview": "On Sat, 24 Aug 2002, Adam L. Beberg wrote:\n\n--]And yet STILL noone is out there creating _public domain_ content. Is there\n--]even one person out there can can even begin to talk without being a\n--]complete hypocrite? And no the \"open source\" people cant talk either, the\n--]GPL aint even close. I know I cant talk.\n\n\nAll my music is in the Public Domain.\n\n\nThere are others.\n\n\nhttp://xent.com/mailman/listinfo/fork"
+}

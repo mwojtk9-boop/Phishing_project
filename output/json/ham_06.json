@@ -1,0 +1,44 @@
+{
+  "file": "ham_06.eml",
+  "ground_truth": "ham",
+  "headers": {
+    "from": "Vincent Cunniffe <vincent@cunniffe.net>",
+    "to": "ilug@linux.ie",
+    "subject": "Re: [ILUG] Using Normal IDE Device with a Dell Latitude CPx laptop",
+    "date": "Tue, 27 Aug 2002 23:38:00 +0100",
+    "return_path": "<ilug-admin@linux.ie>",
+    "reply_to": "",
+    "from_domain": "cunniffe.net",
+    "return_path_domain": "linux.ie",
+    "from_vs_return_path_mismatch": true,
+    "from_vs_reply_to_mismatch": false
+  },
+  "auth": {
+    "spf": "none",
+    "dkim": "none",
+    "dmarc": "none",
+    "raw": []
+  },
+  "relays": {
+    "hop_count": 6,
+    "public_ips": [
+      "194.125.172.155",
+      "195.218.115.17",
+      "194.125.145.45"
+    ],
+    "received_chain": [
+      "from cunniffe.net (ts12-155.dublin.indigo.ie [194.125.172.155])    by claymore.diva.ie (8.9.3/8.9.3) with ESMTP id XAA11539 for    <ilug@linux.ie>; Tue, 27 Aug 2002 23:38:31 +0100",
+      "from claymore.diva.ie (diva.ie [195.218.115.17] (may be forged))    by lugh.tuatha.org (8.9.3/8.9.3) with ESMTP id XAA20655 for    <ilug@linux.ie>; Tue, 27 Aug 2002 23:38:34 +0100",
+      "from lugh (root@localhost [127.0.0.1]) by lugh.tuatha.org    (8.9.3/8.9.3) with ESMTP id XAA20690; Tue, 27 Aug 2002 23:38:51 +0100",
+      "from lugh.tuatha.org (root@lugh.tuatha.org [194.125.145.45]) by    dogma.slashnull.org (8.11.6/8.11.6) with ESMTP id g7RMdvZ28910 for    <zzzz-ilug@spamassassin.taint.org>; Tue, 27 Aug 2002 23:39:57 +0100",
+      "from phobos [127.0.0.1]\tby localhost with IMAP (fetchmail-5.9.0)\tfor zzzz@localhost (single-drop); Wed, 28 Aug 2002 10:47:43 +0100 (IST)",
+      "from localhost (localhost [127.0.0.1])\tby phobos.labs.netnoteinc.com (Postfix) with ESMTP id E908B4415B\tfor <zzzz@localhost>; Wed, 28 Aug 2002 05:47:43 -0400 (EDT)"
+    ]
+  },
+  "urls": [
+    "http://www.linux.ie/mailman/listinfo/ilug",
+    "http://www.microsense.com/USB_35_combo.asp"
+  ],
+  "attachments": [],
+  "body_text_preview": "Darren Kenny wrote:\n> Hi,\n> \n> I've got an normal 3.5\" CD-RW IDE drive that I'd like to be able to use \n> with a Dell Latitude CPx laptop that I've got. Does anyone know any way \n > enable this, for example through the use of a special cable for the\n > Modular Bay (where CD-ROM or floppy drive is normally).\n\nThere is absolutely no way to use a conventional 3.5\" drive with a\nlaptop directly. However, you can get an external firewire or USB\ncradle and attach it to the laptop like that, and any 3.5\" drive\nwill work in that case.\n\nExample :\n\nhttp://www.microsense.com/USB_35_combo.asp\n\nRegards,\n\nVin\n\n\n-- \nIrish Linux Users' Group: ilug@linux.ie\nhttp://www.linux.ie/mailman/listinfo/ilug for (un)subscription information.\nList maintainer: listmaster@linux.ie"
+}

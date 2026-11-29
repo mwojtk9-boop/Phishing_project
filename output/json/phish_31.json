@@ -1,0 +1,52 @@
+{
+  "file": "phish_31.eml",
+  "ground_truth": "phishing",
+  "headers": {
+    "from": "your bonus today! <avery.williams@uiogamerisons01.onmicrosoft.com>",
+    "to": "phishing@pot",
+    "subject": "Click here and claim your bonus today!",
+    "date": "Sun, 19 Jul 2026 15:06:25 +0000",
+    "return_path": "avery.williams@uiogamerisons01.onmicrosoft.com",
+    "reply_to": "",
+    "from_domain": "uiogamerisons01.onmicrosoft.com",
+    "return_path_domain": "uiogamerisons01.onmicrosoft.com",
+    "from_vs_return_path_mismatch": false,
+    "from_vs_reply_to_mismatch": false
+  },
+  "auth": {
+    "spf": "fail",
+    "dkim": "pass",
+    "dmarc": "none",
+    "raw": [
+      "spf=fail (sender IP is 209.85.214.180) smtp.mailfrom=uiogamerisons01.onmicrosoft.com; dkim=pass (signature was verified) header.d=uiogamerisons01-onmicrosoft-com.20251104.gappssmtp.com;dmarc=none action=none header.from=uiogamerisons01.onmicrosoft.com;",
+      "Fail (protection.outlook.com: domain of uiogamerisons01.onmicrosoft.com does not designate 209.85.214.180 as permitted sender) receiver=protection.outlook.com; client-ip=209.85.214.180; helo=mail-pl1-f180.google.com;"
+    ]
+  },
+  "relays": {
+    "hop_count": 7,
+    "public_ips": [
+      "209.85.214.180",
+      "15.21.245.5",
+      "15.21.223.16"
+    ],
+    "received_chain": [
+      "from 238021305791 named unknown by gmailapi.google.com with HTTPREST; Sun, 19 Jul 2026 15:06:25 +0000",
+      "from 238021305791 named unknown by gmailapi.google.com with HTTPREST; Sun, 19 Jul 2026 15:06:25 +0000",
+      "by mail-pl1-f180.google.com with SMTP id d9443c01a7336-2ceae1ed204so70263075ad.0        for <phishing@pot>; Sun, 19 Jul 2026 08:06:27 -0700 (PDT)",
+      "from mail-pl1-f180.google.com (209.85.214.180) by AMS1EPF00000046.mail.protection.outlook.com (10.167.16.43) with Microsoft SMTP Server (version=TLS1_3, cipher=TLS_AES_256_GCM_SHA384) id 15.21.245.5 via Frontend Transport; Sun, 19 Jul 2026 15:06:28 +0000",
+      "from AMS1EPF00000046.eurprd04.prod.outlook.com (2603:10a6:20b:540:cafe::59) by AS9PR01CA0010.outlook.office365.com (2603:10a6:20b:540::11) with Microsoft SMTP Server (version=TLS1_3, cipher=TLS_AES_256_GCM_SHA384) id 15.21.223.16 via Frontend Transport; Sun, 19 Jul 2026 15:06:28 +0000",
+      "from AS9PR01CA0010.eurprd01.prod.exchangelabs.com (2603:10a6:20b:540::11) by CH0PR10MB5018.namprd10.prod.outlook.com (2603:10b6:610:d8::10) with Microsoft SMTP Server (version=TLS1_2, cipher=TLS_ECDHE_RSA_WITH_AES_256_GCM_SHA384) id 15.21.223.16; Sun, 19 Jul 2026 15:06:28 +0000",
+      "from CH0PR10MB5018.namprd10.prod.outlook.com (::1) by MW4PR10MB5749.namprd10.prod.outlook.com with HTTPS; Sun, 19 Jul 2026 15:06:32 +0000"
+    ]
+  },
+  "urls": [
+    "http://touchdownelitein.com/index.php?search=5&d41932&dveoi=936-205&lm=164627IFUG1671438&sd=4&page=ZI023Yt4S0CPOvt",
+    "https://touchdownelitein.com/index.php?search=4&d41932&dsnch=936-205&lm=164627MWLB1671438&sd=4&page=mRgTVvcO0L92P4I",
+    "https://touchdownelitein.com/index.php?search=4&d41932&fqmdd=936-205&lm=164627PCVU1671438&sd=4&page=TiXYYwwgfqChdif",
+    "https://touchdownelitein.com/index.php?search=4&d41932&fudwk=936-205&lm=164627GHQG1671438&sd=4&page=9VC56u27cWptTQw",
+    "https://touchdownelitein.com/index.php?search=4&d41932&jbtyr=936-205&lm=164627UAVO1671438&sd=4&page=UcrHBmgLVHgwCAa",
+    "https://touchdownelitein.com/index.php?search=4&d41932&nnbus=936-205&lm=164627ATIG1671438&sd=4&page=tps5DssgE9220KM"
+  ],
+  "attachments": [],
+  "body_text_preview": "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"
+}

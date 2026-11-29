@@ -1,0 +1,45 @@
+{
+  "file": "phish_25.eml",
+  "ground_truth": "phishing",
+  "headers": {
+    "from": "\"DocuSign via files phishing@pot-f-p\" <rolf@juerss.net>",
+    "to": "phishing@pot",
+    "subject": "New app has been connected to your Microsoft account",
+    "date": "Wed, 26 Mar 2025 22:59:42 +0000",
+    "return_path": "rolf@juerss.net",
+    "reply_to": "",
+    "from_domain": "juerss.net",
+    "return_path_domain": "juerss.net",
+    "from_vs_return_path_mismatch": false,
+    "from_vs_reply_to_mismatch": false
+  },
+  "auth": {
+    "spf": "pass",
+    "dkim": "pass",
+    "dmarc": "bestguesspass",
+    "raw": [
+      "spf=pass (sender IP is 212.227.126.130) smtp.mailfrom=juerss.net; dkim=pass (signature was verified) header.d=juerss.net;dmarc=bestguesspass action=none header.from=juerss.net;compauth=pass reason=109",
+      "Pass (protection.outlook.com: domain of juerss.net designates 212.227.126.130 as permitted sender) receiver=protection.outlook.com; client-ip=212.227.126.130; helo=mout.kundenserver.de; pr=C"
+    ]
+  },
+  "relays": {
+    "hop_count": 5,
+    "public_ips": [
+      "37.19.198.45",
+      "213.165.67.97",
+      "212.227.126.130"
+    ],
+    "received_chain": [
+      "from [127.0.0.1] ([37.19.198.45]) by mrelayeu.kundenserver.de (mreue011 [213.165.67.97]) with ESMTPSA (Nemesis) id 1N79hs-1t3T0w2PNM-0182rP for <phishing@pot>; Thu, 27 Mar 2025 00:00:43 +0100",
+      "from mout.kundenserver.de (212.227.126.130) by AM4PEPF00025F9A.mail.protection.outlook.com (10.167.16.9) with Microsoft SMTP Server (version=TLS1_3, cipher=TLS_AES_256_GCM_SHA384) id 15.20.8606.2 via Frontend Transport; Wed, 26 Mar 2025 23:00:43 +0000",
+      "from AM4PEPF00025F9A.EURPRD83.prod.outlook.com (2603:10a6:102:11e:cafe::9a) by PAYP264CA0008.outlook.office365.com (2603:10a6:102:11e::13) with Microsoft SMTP Server (version=TLS1_3, cipher=TLS_AES_256_GCM_SHA384) id 15.20.8534.44 via Frontend Transport; Wed, 26 Mar 2025 23:00:43 +0000",
+      "from PAYP264CA0008.FRAP264.PROD.OUTLOOK.COM (2603:10a6:102:11e::13) by PH7PR20MB5417.namprd20.prod.outlook.com (2603:10b6:510:200::7) with Microsoft SMTP Server (version=TLS1_2, cipher=TLS_ECDHE_RSA_WITH_AES_256_GCM_SHA384) id 15.20.8534.44; Wed, 26 Mar 2025 23:00:45 +0000",
+      "from PH7PR20MB5417.namprd20.prod.outlook.com (::1) by SN7PR20MB5311.namprd20.prod.outlook.com with HTTPS; Wed, 26 Mar 2025 23:00:46 +0000"
+    ]
+  },
+  "urls": [
+    "https://app-ladioactivemail.cfd/?bjtykptv&qrc=phishing@pot"
+  ],
+  "attachments": [],
+  "body_text_preview": "Document to Sign - DocuSign\nYou have new documents to review and sign.\nREVIEW DOCUMENTS\nDocuSign\nphishing@pot\nAs we discussed, kindly review and sign the documentation using the link above.\nIf you have any questions, don't hesitate to get in touch with us.\nThank you and have a great day!\nDo Not Share This Email\nThis email contains a secure link to DocuSign. Please do not share this email, link, or access code with others.\nAbout DocuSign\nSign documents electronically in just minutes. It's safe, secure, and legally binding. Whether you're in an office, at home, on-the-go -- or even across the globe -- DocuSign provides a professional trusted solution for Digital Transaction Management™."
+}

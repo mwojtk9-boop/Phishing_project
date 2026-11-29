@@ -1,0 +1,49 @@
+{
+  "file": "phish_47.eml",
+  "ground_truth": "phishing",
+  "headers": {
+    "from": "Membership Service <dono-treply-a7ibk9slwvqlkuyhe5t1@thanhnienviet.net>",
+    "to": "indormation-info@karambian.com",
+    "subject": "Remainder : Invalid Billing Payment #4808-11142-22251 On August 23 2023",
+    "date": "Wed, 23 Aug 2023 12:58:23 -0500",
+    "return_path": "dono-treply-a7ibk9slwvqlkuyhe5t1@thanhnienviet.net",
+    "reply_to": "",
+    "from_domain": "thanhnienviet.net",
+    "return_path_domain": "thanhnienviet.net",
+    "from_vs_return_path_mismatch": false,
+    "from_vs_reply_to_mismatch": false
+  },
+  "auth": {
+    "spf": "pass",
+    "dkim": "pass",
+    "dmarc": "bestguesspass",
+    "raw": [
+      "spf=pass (sender IP is 209.85.218.42) smtp.mailfrom=thanhnienviet.net; dkim=pass (signature was verified) header.d=thanhnienviet-net.20221208.gappssmtp.com;dmarc=bestguesspass action=none header.from=thanhnienviet.net;compauth=pass reason=109",
+      "Pass (protection.outlook.com: domain of thanhnienviet.net designates 209.85.218.42 as permitted sender) receiver=protection.outlook.com; client-ip=209.85.218.42; helo=mail-ej1-f42.google.com; pr=C"
+    ]
+  },
+  "relays": {
+    "hop_count": 5,
+    "public_ips": [
+      "209.85.218.42"
+    ],
+    "received_chain": [
+      "by mail-ej1-f42.google.com with SMTP id a640c23a62f3a-99df431d4bfso769390766b.1        for <phishing@pot>; Wed, 23 Aug 2023 11:00:13 -0700 (PDT)",
+      "from mail-ej1-f42.google.com (209.85.218.42) by HE1EUR04FT006.mail.protection.outlook.com (10.152.27.20) with Microsoft SMTP Server (version=TLS1_2, cipher=TLS_ECDHE_RSA_WITH_AES_256_GCM_SHA384) id 15.20.6723.17 via Frontend Transport; Wed, 23 Aug 2023 18:00:13 +0000",
+      "from HE1EUR04FT006.eop-eur04.prod.protection.outlook.com (2a01:111:f400:7e0d::205) by GV2PEPF000000FE.outlook.office365.com (2603:1026:900::3) with Microsoft SMTP Server (version=TLS1_2, cipher=TLS_ECDHE_RSA_WITH_AES_256_GCM_SHA384) id 15.20.6631.29 via Frontend Transport; Wed, 23 Aug 2023 18:00:13 +0000",
+      "from GV2PEPF000000FE.SWEP280.PROD.OUTLOOK.COM (2603:10a6:144:1:0:1:0:b) by MW5PR19MB5577.namprd19.prod.outlook.com (2603:10b6:303:19d::6) with Microsoft SMTP Server (version=TLS1_2, cipher=TLS_ECDHE_RSA_WITH_AES_256_GCM_SHA384) id 15.20.6699.24; Wed, 23 Aug 2023 18:00:15 +0000",
+      "from MW5PR19MB5577.namprd19.prod.outlook.com (2603:10b6:303:19d::6) by MN0PR19MB6312.namprd19.prod.outlook.com with HTTPS; Wed, 23 Aug 2023 18:00:17 +0000"
+    ]
+  },
+  "urls": [],
+  "attachments": [
+    {
+      "filename": "AMGV2UG-K6EYVM.docx",
+      "content_type": "application/vnd.openxmlformats-officedocument.wordprocessingml.document",
+      "size_bytes": 30883,
+      "sha256": "60b31cf185f9dc99d768d4068844fc8e239ce8c32cb056d6b1b94c5a2147fe35",
+      "saved_path": "/home/user/phishing-project/output/attachments/phish_47/AMGV2UG-K6EYVM.docx"
+    }
+  ],
+  "body_text_preview": "Hi ,636M2G1C3J\n\n\nYour AX34QDJLJ89mazon Prime MemX34QDJLJ89bership is set to renew on August\n23 2023 .\n\n\n\nhowever, we've noticed thad the caP08X34QDJLJ89rd associated with your\nPrime membX34QDJLJ89ership is no longer vX34QDJLJ89alid.\n\nIf you don't update your card information in the next 1 days, your Am\nP08X34QDJLJ89aP08X34QDJLJ89zoP08X34QDJLJ89n Prime membership will be ca\nP08X34QDJLJ89nceP08X34QDJLJ89led. To coP08X34QDJLJ89ntinue to enjoy memb\nX34QDJLJ89ership benefits, PleaX34QDJLJ89se find the doX34QDJLJ89cument\nattached and follow the on-screen intructions.\n\n\n\nBest Regards,\n\nAX34QDJLJ89mazon TeX34QDJLJ89am Support"
+}

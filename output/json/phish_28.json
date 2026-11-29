@@ -1,0 +1,43 @@
+{
+  "file": "phish_28.eml",
+  "ground_truth": "phishing",
+  "headers": {
+    "from": "Correios <pedidos632115@correios>",
+    "to": "phishing@pot",
+    "subject": "Último Aviso: Seu pedido foi taxado pela fiscalização alfandegária!",
+    "date": "Mon, 02 Sep 2024 14:33:05 +0000",
+    "return_path": "root@twbptnfgf.oaoxkquoxdxvaa.com.br",
+    "reply_to": "",
+    "from_domain": "correios",
+    "return_path_domain": "twbptnfgf.oaoxkquoxdxvaa.com.br",
+    "from_vs_return_path_mismatch": true,
+    "from_vs_reply_to_mismatch": false
+  },
+  "auth": {
+    "spf": "none",
+    "dkim": "none",
+    "dmarc": "none",
+    "raw": [
+      "spf=none (sender IP is 164.92.106.40) smtp.mailfrom=twbptnfgf.oaoxkquoxdxvaa.com.br; dkim=none (message not signed) header.d=none;dmarc=none action=none header.from=correios;",
+      "None (protection.outlook.com: twbptnfgf.oaoxkquoxdxvaa.com.br does not designate permitted sender hosts)"
+    ]
+  },
+  "relays": {
+    "hop_count": 5,
+    "public_ips": [
+      "164.92.106.40"
+    ],
+    "received_chain": [
+      "by twbptnfgf.oaoxkquoxdxvaa.com.br (Postfix, from userid 0)\tid 37DD24262C; Mon,  2 Sep 2024 14:33:05 +0000 (UTC)",
+      "from twbptnfgf.oaoxkquoxdxvaa.com.br (164.92.106.40) by CH3PEPF0000000F.mail.protection.outlook.com (10.167.244.40) with Microsoft SMTP Server (version=TLS1_3, cipher=TLS_AES_256_GCM_SHA384) id 15.20.7918.13 via Frontend Transport; Mon, 2 Sep 2024 14:33:08 +0000",
+      "from CH3PEPF0000000F.namprd04.prod.outlook.com (2603:10b6:610:4e:cafe::14) by CH2PR02CA0001.outlook.office365.com (2603:10b6:610:4e::11) with Microsoft SMTP Server (version=TLS1_2, cipher=TLS_ECDHE_RSA_WITH_AES_256_GCM_SHA384) id 15.20.7918.25 via Frontend Transport; Mon, 2 Sep 2024 14:33:08 +0000",
+      "from CH2PR02CA0001.namprd02.prod.outlook.com (2603:10b6:610:4e::11) by SA1P223MB0632.NAMP223.PROD.OUTLOOK.COM (2603:10b6:806:25c::7) with Microsoft SMTP Server (version=TLS1_2, cipher=TLS_ECDHE_RSA_WITH_AES_256_GCM_SHA384) id 15.20.7918.24; Mon, 2 Sep 2024 14:33:08 +0000",
+      "from SA1P223MB0632.NAMP223.PROD.OUTLOOK.COM (::1) by LV3P223MB0968.NAMP223.PROD.OUTLOOK.COM with HTTPS; Mon, 2 Sep 2024 14:33:10 +0000"
+    ]
+  },
+  "urls": [
+    "https://correios-rastreamentoseguro.com.ua/rastreamento/taxa565"
+  ],
+  "attachments": [],
+  "body_text_preview": "Coloca uma mensagem opcional aqui caso o HTML não possa ser carregado"
+}

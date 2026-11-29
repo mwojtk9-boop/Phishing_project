@@ -1,0 +1,56 @@
+{
+  "file": "phish_46.eml",
+  "ground_truth": "phishing",
+  "headers": {
+    "from": "Alex Bradley <alexbradley@training-bcd.org>",
+    "to": "phishing@pot",
+    "subject": "Invitation: Receipt AHLD12306ZR9207 status confirmed. @ Sat Oct 25, 2025 10:49am (SGT) (phishing@pot)",
+    "date": "Fri, 24 Oct 2025 14:49:53 +0000",
+    "return_path": "alexbradley@training-bcd.org",
+    "reply_to": "Alex Bradley <alexbradley@training-bcd.org>",
+    "from_domain": "training-bcd.org",
+    "return_path_domain": "training-bcd.org",
+    "from_vs_return_path_mismatch": false,
+    "from_vs_reply_to_mismatch": false
+  },
+  "auth": {
+    "spf": "none",
+    "dkim": "pass",
+    "dmarc": "fail",
+    "raw": [
+      "spf=none (sender IP is 209.85.217.74) smtp.mailfrom=training-bcd.org; dkim=pass (signature was verified) header.d=google.com;dkim=pass (signature was verified) header.d=training-bcd-org.20230601.gappssmtp.com;dmarc=fail action=none header.from=training-bcd.org;",
+      "None (protection.outlook.com: training-bcd.org does not designate permitted sender hosts)"
+    ]
+  },
+  "relays": {
+    "hop_count": 5,
+    "public_ips": [
+      "209.85.217.74"
+    ],
+    "received_chain": [
+      "by mail-vs1-f74.google.com with SMTP id ada2fe7eead31-5db24afc697so4667984137.0        for <phishing@pot>; Fri, 24 Oct 2025 07:49:53 -0700 (PDT)",
+      "from mail-vs1-f74.google.com (209.85.217.74) by AM3PEPF0000A78E.mail.protection.outlook.com (10.167.16.117) with Microsoft SMTP Server (version=TLS1_3, cipher=TLS_AES_256_GCM_SHA384) id 15.20.9253.7 via Frontend Transport; Fri, 24 Oct 2025 14:49:54 +0000",
+      "from AM3PEPF0000A78E.eurprd04.prod.outlook.com (2603:10a6:102:37d:cafe::e6) by PA7P264CA0437.outlook.office365.com (2603:10a6:102:37d::19) with Microsoft SMTP Server (version=TLS1_3, cipher=TLS_AES_256_GCM_SHA384) id 15.20.9253.13 via Frontend Transport; Fri, 24 Oct 2025 14:49:51 +0000",
+      "from PA7P264CA0437.FRAP264.PROD.OUTLOOK.COM (2603:10a6:102:37d::19) by MN0PR10MB5958.namprd10.prod.outlook.com (2603:10b6:208:3ce::18) with Microsoft SMTP Server (version=TLS1_2, cipher=TLS_ECDHE_RSA_WITH_AES_256_GCM_SHA384) id 15.20.9253.13; Fri, 24 Oct 2025 14:49:55 +0000",
+      "from MN0PR10MB5958.namprd10.prod.outlook.com (::1) by MW4PR10MB5749.namprd10.prod.outlook.com with HTTPS; Fri, 24 Oct 2025 14:49:58 +0000"
+    ]
+  },
+  "urls": [
+    "https://calendar.google.com/calendar/",
+    "https://calendar.google.com/calendar/event?action=RESPOND&eid=d0h6VE9FVW4zdGpva1B2TFVOQXl6cUhVakQgcm9kcmlnby1mLXBAaG90bWFpbC5jb20&rst=1&tok=MjgjYWxleGJyYWRsZXlAdHJhaW5pbmctYmNkLm9yZzIxMWRkNWRhZTFjNTZiZGIwMDNjYjAzMWVkMzk2YjRiNjJjMTJlNTI&ctz=Asia%2FSingapore&hl=en&es=0",
+    "https://calendar.google.com/calendar/event?action=RESPOND&eid=d0h6VE9FVW4zdGpva1B2TFVOQXl6cUhVakQgcm9kcmlnby1mLXBAaG90bWFpbC5jb20&rst=2&tok=MjgjYWxleGJyYWRsZXlAdHJhaW5pbmctYmNkLm9yZzIxMWRkNWRhZTFjNTZiZGIwMDNjYjAzMWVkMzk2YjRiNjJjMTJlNTI&ctz=Asia%2FSingapore&hl=en&es=0",
+    "https://calendar.google.com/calendar/event?action=RESPOND&eid=d0h6VE9FVW4zdGpva1B2TFVOQXl6cUhVakQgcm9kcmlnby1mLXBAaG90bWFpbC5jb20&rst=3&tok=MjgjYWxleGJyYWRsZXlAdHJhaW5pbmctYmNkLm9yZzIxMWRkNWRhZTFjNTZiZGIwMDNjYjAzMWVkMzk2YjRiNjJjMTJlNTI&ctz=Asia%2FSingapore&hl=en&es=0",
+    "https://calendar.google.com/calendar/event?action=VIEW&eid=d0h6VE9FVW4zdGpva1B2TFVOQXl6cUhVakQgcm9kcmlnby1mLXBAaG90bWFpbC5jb20&tok=MjgjYWxleGJyYWRsZXlAdHJhaW5pbmctYmNkLm9yZzIxMWRkNWRhZTFjNTZiZGIwMDNjYjAzMWVkMzk2YjRiNjJjMTJlNTI&ctz=Asia%2FSingapore&hl=en&es=0",
+    "https://support.google.com/calendar/answer/37135#forwarding"
+  ],
+  "attachments": [
+    {
+      "filename": "invite.ics",
+      "content_type": "application/ics",
+      "size_bytes": 2066,
+      "sha256": "d7615035f1dfaaad7dadec7a761a386b6fe32e9cf61627aa1a6bd023567338ca",
+      "saved_path": "/home/user/phishing-project/output/attachments/phish_46/invite.ics"
+    }
+  ],
+  "body_text_preview": "Receipt AHLD12306ZR9207 status confirmed.\r\nSaturday Oct 25, 2025 ⋅ 10:49am\r\nSingapore Standard Time\r\n\r\n\r\n\r\nMcafee Receipt no: Friday, 24 October 2025Membership ID:  \r\nAHLD12306ZR9207Hello,We are writing to inform you that your membership with  \r\nMcafee is scheduled for automatic renewal today, Friday, 24 October 2025.  \r\nAn amount of $ 476.44 will be debited from your account.Account Statement  \r\nLog:- Device: 1- Product: MaxSecure Protection- Plan: 48 Months Warranty-  \r\nPayment Method: Auto Debit- Total Amount: $ 476.44Customer Information:-  \r\nClient Relationship ID: 25d310b9-33b2-4e7b-b1c0-ade6f691728cPlease note  \r\nthat your membership will renew automatically each year unless you cancel  \r\nit 48 hours before the renewal date.For any adjustments, cancellations, or  \r\ninquiries, contact our Support Center at +1 (818) 230-7583.Truly  \r\nAppreciative,,McAfeeRegional Officer: Tyra HackeContact Hours: 6 AM to 6  \r\nPMTechnical Assistance: +1 (863) 210-4557Address: 1001 Fuller Arnold Ne  \r\n69120 US\r\n\r\nOrganizer\r\nAlex Bradley\r\nalexbradley@training-bcd.org\r\n\r\nReply for rodrigo-f-p@hotmail.com and view more details  \r\nhttps://calendar.google.com/calendar/event?action=VIEW&eid=d0h6VE9FVW4zdGpva1B2TFVOQXl6cUhVakQgcm9kcmlnby1mLXBAaG90bWFpbC5jb20&tok=MjgjYWxleGJyYWRsZXlAdHJhaW5pbmctYmNkLm9yZzIxMWRkNWRhZTFjNTZiZGIwMDNjYjAzMWVkMzk2YjRiNjJjMTJlNTI&ctz=Asia%2FSingapore&hl=en&es=0\r\nYour attendance is optional.\r\n\r\n~~//~~\r\nInvitation from Google Calendar: https://calendar.google.com/calendar/\r\n\r\nYou are receiving this email because you are an attendee on the event.\r\n\r\nForwarding this invitation could allow any recipient to send a response to  \r\nthe organizer, be added to the guest list, invite others regardless of  \r\ntheir own invitation status, or modify your RSVP.\r\n\r\nLearn more https://support.google.com/calendar/answer/37135#forwarding"
+}

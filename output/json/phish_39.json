@@ -1,0 +1,49 @@
+{
+  "file": "phish_39.eml",
+  "ground_truth": "phishing",
+  "headers": {
+    "from": "Billing-Online <admin@arbe.org.uk>",
+    "to": "dd <ricardo.telles@dhmnet.com.br>",
+    "subject": "ID-125030",
+    "date": "Sun, 26 Feb 2023 01:56:32 +0000",
+    "return_path": "<admin=arbe.org.uk@bounces.elasticemail.net>",
+    "reply_to": "Billing-Online <admin@arbe.org.uk>",
+    "from_domain": "arbe.org.uk",
+    "return_path_domain": "bounces.elasticemail.net",
+    "from_vs_return_path_mismatch": true,
+    "from_vs_reply_to_mismatch": false
+  },
+  "auth": {
+    "spf": "none",
+    "dkim": "none",
+    "dmarc": "none",
+    "raw": [
+      "Pass (mailfrom) identity=mailfrom; client-ip=216.169.99.25; helo=pn25.mxout.mta2.net; envelope-from=admin=arbe.org.uk@bounces.elasticemail.net; receiver=<UNKNOWN> "
+    ]
+  },
+  "relays": {
+    "hop_count": 3,
+    "public_ips": [
+      "216.169.99.25"
+    ],
+    "received_chain": [
+      "from pn25.mxout.mta2.net (pn25.mxout.mta2.net [216.169.99.25])\t(using TLSv1.2 with cipher ECDHE-RSA-AES256-SHA384 (256/256 bits))\t(Client did not present a certificate)\tby a2-snowball1.uhserver.com (Postfix) with ESMTPS id 4PPRZF1cmNzKLKFT\tfor <ricardo.telles@dhmnet.com.br>; Sat, 25 Feb 2023 22:56:35 -0300 (-03)",
+      "from a2-sodoma2-1 ([10.81.8.148])\tby director-prod-uolhost-6 with LMTP\tid 2AhFFle8+mMdBgAAIuPpcw\t(envelope-from <admin=arbe.org.uk@bounces.elasticemail.net>)\tfor <ricardo.telles@dhmnet.dominiotemporario.com>; Sun, 26 Feb 2023 01:56:39 +0000",
+      "from director-prod-uolhost-6 ([10.81.8.246])\tby backend-m5ad-prod-uolhost-15 with LMTP\tid AP/dHVe8+mMdXAAAhT+Htg\t(envelope-from <admin=arbe.org.uk@bounces.elasticemail.net>)\tfor <ricardo.telles@dhmnet.dominiotemporario.com>; Sun, 26 Feb 2023 01:56:39 +0000"
+    ]
+  },
+  "urls": [
+    "https://17ZJK.trk.elasticemail.com/tracking/unsubscribe?d=BXQoSYYv7uIMVQ5M5O2M1Z4SiZ6rxqI2VjLoRwJd\n bAGqWb_kG388k-eZrCVS7ZYfzloC6jFuHqS3l1BwvUZER3HniCjC89kBil6_u5avKDD60",
+    "https://17ZJK.trk.elasticemail.com/tracking/unsubscribe?d=BXQoSYYv7uIMVQ5M5O2M1Z4SiZ6rxqI2VjLoRwJdbAGqWb_kG388k-eZrCVS7ZYfzloC6jFuHqS3l1BwvUZER3HniCjC89kBil6_u5avKDD60"
+  ],
+  "attachments": [
+    {
+      "filename": "HlGiLfODLD.html",
+      "content_type": "text/html",
+      "size_bytes": 56568,
+      "sha256": "b9cd6b1450e559a6560d5d0020c331f4e2700e2d4bbc367a61305db6ccec1cee",
+      "saved_path": "/home/user/phishing-project/output/attachments/phish_39/HlGiLfODLD.html"
+    }
+  ],
+  "body_text_preview": "Dear Customer.\r\n \r\nThis is a confirmation email that order has been successfully been paid for.\r\nOrder ID: \r\nCustomer Mobile: NA\r\nCustomer Email: [E-mail Address]\r\nPrice Paid: 199.0$\r\nPayment Method: Credit Card\r\nDetails.\r\n _________________\r\nStatement Date: Saturday, February 25, 2023\r\nNOTE: Download your invoice to view your order.\r\nInvoice working only on PC/Desktop  _________________\r\n We hope to see you again\r\nAccept Team.\r\n<https://17ZJK.trk.elasticemail.com/tracking/unsubscribe?d=BXQoSYYv7uIMVQ5M5O2M1Z4SiZ6rxqI2VjLoRwJdbAGqWb_kG388k-eZrCVS7ZYfzloC6jFuHqS3l1BwvUZER3HniCjC89kBil6_u5avKDD60>\r\nUNSUBSCRIBE"
+}

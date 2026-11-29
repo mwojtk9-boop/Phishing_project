@@ -1,0 +1,46 @@
+{
+  "file": "phish_33.eml",
+  "ground_truth": "phishing",
+  "headers": {
+    "from": "Typeform Notifications <notifications@typeform.com>",
+    "to": "jessicagorton87@gmail.com, johncesc123@gmail.com, phishing@pot, spartang01@gmail.com, jake871@gmail.com",
+    "subject": "Promo Code#6748 +$1,000.",
+    "date": "Fri, 05 Jul 2024 11:51:50 +0000",
+    "return_path": "bounce+2641b3.a82fe-phishing@pot=hotmail.com@typeform.com",
+    "reply_to": "no-reply@typeform.com",
+    "from_domain": "typeform.com",
+    "return_path_domain": "",
+    "from_vs_return_path_mismatch": false,
+    "from_vs_reply_to_mismatch": false
+  },
+  "auth": {
+    "spf": "pass",
+    "dkim": "pass",
+    "dmarc": "pass",
+    "raw": [
+      "spf=pass (sender IP is 159.135.229.11) smtp.mailfrom=typeform.com; dkim=pass (signature was verified) header.d=typeform.com;dmarc=pass action=none header.from=typeform.com;compauth=pass reason=100",
+      "Pass (protection.outlook.com: domain of typeform.com designates 159.135.229.11 as permitted sender) receiver=protection.outlook.com; client-ip=159.135.229.11; helo=m229-11.mailgun.net; pr=C"
+    ]
+  },
+  "relays": {
+    "hop_count": 5,
+    "public_ips": [
+      "18.210.136.162",
+      "159.135.229.11"
+    ],
+    "received_chain": [
+      "from localhost (ec2-18-210-136-162.compute-1.amazonaws.com [18.210.136.162]) by 6f044a0f45c2 with SMTP id 6687de5667e30d38cded6805 (version=TLS1.3, cipher=TLS_AES_128_GCM_SHA256); Fri, 05 Jul 2024 11:51:50 GMT",
+      "from m229-11.mailgun.net (159.135.229.11) by DM3NAM02FT044.mail.protection.outlook.com (10.13.5.98) with Microsoft SMTP Server (version=TLS1_2, cipher=TLS_ECDHE_RSA_WITH_AES_256_GCM_SHA384) id 15.20.7741.18 via Frontend Transport; Fri, 5 Jul 2024 11:51:50 +0000",
+      "from DM3NAM02FT044.eop-nam02.prod.protection.outlook.com (2603:10b6:5:1e0:cafe::cd) by DM6PR08CA0061.outlook.office365.com (2603:10b6:5:1e0::35) with Microsoft SMTP Server (version=TLS1_2, cipher=TLS_ECDHE_RSA_WITH_AES_256_GCM_SHA384) id 15.20.7741.29 via Frontend Transport; Fri, 5 Jul 2024 11:51:50 +0000",
+      "from DM6PR08CA0061.namprd08.prod.outlook.com (2603:10b6:5:1e0::35) by MW4P223MB0660.NAMP223.PROD.OUTLOOK.COM (2603:10b6:303:209::20) with Microsoft SMTP Server (version=TLS1_2, cipher=TLS_ECDHE_RSA_WITH_AES_256_GCM_SHA384) id 15.20.7719.33; Fri, 5 Jul 2024 11:51:51 +0000",
+      "from MW4P223MB0660.NAMP223.PROD.OUTLOOK.COM (::1) by LV3P223MB0968.NAMP223.PROD.OUTLOOK.COM with HTTPS; Fri, 5 Jul 2024 11:51:53 +0000"
+    ]
+  },
+  "urls": [
+    "https://admin.typeform.com/form/O2S3ED7l/create?notification-settings=show",
+    "https://translate.google.com/translate?sl=auto&tl=en&hl=en&u=dropsys.com.br/autentica/go/login.php?click=mix",
+    "https://www.typeform.com/help/report-abuse/"
+  ],
+  "attachments": [],
+  "body_text_preview": "Crypto Investment Fund\nDaily Payments from $1000 and up\nDear, User#778-286\nYou are invited to join our project for collaboration. We guarantee individual conditions and daily payments.\nYou have been granted a personal promo code worth $1000 for a one-time account top-up:\n1000$ PROMO CODE: U97SKM3EESTE\n- The promo code can only be used once.\n- The promo code can only be used with your email address.\n- Sharing the promo code with third parties is prohibited.\nJOIN NOW - https://translate.google.com/translate?sl=auto&tl=en&hl=en&u=dropsys.com.br/autentica/go/login.php?click=mix\ntn3vf4hzy6392na6gqdtn3vf4hnyj7x3\nTypeform sent you this email on behalf of a typeform creator. We aren't responsible for its content. If you suspect abuse, like suspicious links, please report it\nhere\n.\nIf you are the owner of this typeform you can edit or turn off email notifications\nhere\n."
+}

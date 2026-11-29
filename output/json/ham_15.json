@@ -1,0 +1,46 @@
+{
+  "file": "ham_15.eml",
+  "ground_truth": "ham",
+  "headers": {
+    "from": "Gary Lawrence Murphy <garym@canada.com>",
+    "to": "Bill Humphries <bill@whump.com>",
+    "subject": "Re: EBusiness Webforms: cluetrain has left the station",
+    "date": "Sat, 28 Sep 2002 19:37:42 -0400",
+    "return_path": "<fork-admin@xent.com>",
+    "reply_to": "Gary Lawrence Murphy <garym@canada.com>",
+    "from_domain": "canada.com",
+    "return_path_domain": "xent.com",
+    "from_vs_return_path_mismatch": true,
+    "from_vs_reply_to_mismatch": false
+  },
+  "auth": {
+    "spf": "none",
+    "dkim": "none",
+    "dmarc": "none",
+    "raw": []
+  },
+  "relays": {
+    "hop_count": 8,
+    "public_ips": [
+      "207.61.5.143",
+      "207.228.225.14",
+      "64.161.22.236"
+    ],
+    "received_chain": [
+      "by maya.dyndns.org (Postfix, from userid 501) id E8CB21B62C;    Sat, 28 Sep 2002 19:37:42 -0400 (EDT)",
+      "from unknown (HELO maya.dyndns.org) (207.61.5.143) by    smtp1.superb.net with SMTP; 28 Sep 2002 23:37:47 -0000",
+      "(qmail 486 invoked from network); 28 Sep 2002 23:37:47 -0000",
+      "from smtp1.superb.net (smtp1.superb.net [207.228.225.14]) by    xent.com (Postfix) with SMTP id 4AA672940C1 for <fork@xent.com>;    Sat, 28 Sep 2002 16:33:47 -0700 (PDT)",
+      "from lair.xent.com (localhost [127.0.0.1]) by xent.com (Postfix)    with ESMTP id 2EBD02940C9; Sat, 28 Sep 2002 16:34:10 -0700 (PDT)",
+      "from xent.com ([64.161.22.236]) by dogma.slashnull.org    (8.11.6/8.11.6) with ESMTP id g8SNcOg14512 for <jm@jmason.org>;    Sun, 29 Sep 2002 00:38:24 +0100",
+      "from jalapeno [127.0.0.1]\tby localhost with IMAP (fetchmail-5.9.0)\tfor jm@localhost (single-drop); Mon, 30 Sep 2002 13:49:00 +0100 (IST)",
+      "from localhost (jalapeno [127.0.0.1])\tby jmason.org (Postfix) with ESMTP id 0138E16F82\tfor <jm@localhost>; Mon, 30 Sep 2002 13:49:00 +0100 (IST)"
+    ]
+  },
+  "urls": [
+    "http://teledyn.com/",
+    "http://www.auracom.com/~teledyn"
+  ],
+  "attachments": [],
+  "body_text_preview": ">>>>> \"B\" == Bill Humphries <bill@whump.com> writes:\n\n    B> Yes, but this is what normally happened:\n\n    B> Engineer: we can put ...\n    B> Designer: there's a ...\n    B> Creative Director: I want it in blue ...\n\n\nYup, seen it happen oodles of times, only all three of those folks\nare one and the same person.  The fourth is the business manager\nwho says \"whatever, so long as you do it on your own time\"\n\n-- \nGary Lawrence Murphy - garym@teledyn.com - TeleDynamics Communications\n - blog: http://www.auracom.com/~teledyn - biz: http://teledyn.com/ -\n  \"Computers are useless. They can only give you answers.\" (Picasso)"
+}

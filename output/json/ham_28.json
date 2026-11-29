@@ -1,0 +1,44 @@
+{
+  "file": "ham_28.eml",
+  "ground_truth": "ham",
+  "headers": {
+    "from": "Sven Willenberger <sven@dmv.com>",
+    "to": "razor-users@example.sourceforge.net",
+    "subject": "[Razor-users] problems with hubris and/or discovery",
+    "date": "Thu, 03 Oct 2002 13:18:25 -0400",
+    "return_path": "<razor-users-admin@example.sourceforge.net>",
+    "reply_to": "",
+    "from_domain": "dmv.com",
+    "return_path_domain": "example.sourceforge.net",
+    "from_vs_return_path_mismatch": true,
+    "from_vs_reply_to_mismatch": false
+  },
+  "auth": {
+    "spf": "none",
+    "dkim": "none",
+    "dmarc": "none",
+    "raw": []
+  },
+  "relays": {
+    "hop_count": 6,
+    "public_ips": [
+      "64.45.129.242",
+      "64.45.128.110",
+      "216.136.171.252"
+    ],
+    "received_chain": [
+      "from landshark (landshark.dmv.com [64.45.129.242]) by    smtp-gw-cl-a.dmv.com (8.12.3/8.12.3) with SMTP id g93HI6Yl083547 for    <razor-users@lists.sourceforge.net>; Thu, 3 Oct 2002 13:18:06 -0400 (EDT)    (envelope-from sven@dmv.com)",
+      "from smtp-gw-cl-a.dmv.com ([64.45.128.110]) by    usw-sf-list1.sourceforge.net with esmtp (Cipher TLSv1:DES-CBC3-SHA:168)    (Exim 3.31-VA-mm2 #1 (Debian)) id 17x9c1-00071s-00 for    <razor-users@lists.sourceforge.net>; Thu, 03 Oct 2002 10:18:09 -0700",
+      "from usw-sf-list1-b.sourceforge.net ([10.3.1.13]    helo=usw-sf-list1.sourceforge.net) by usw-sf-list2.sourceforge.net with    esmtp (Exim 3.31-VA-mm2 #1 (Debian)) id 17x9cy-0002GM-00; Thu,    03 Oct 2002 10:19:08 -0700",
+      "from usw-sf-list2.sourceforge.net (usw-sf-fw2.sourceforge.net    [216.136.171.252]) by dogma.slashnull.org (8.11.6/8.11.6) with ESMTP id    g93HdJK07490 for <jm-razor@jmason.org>; Thu, 3 Oct 2002 18:39:19 +0100",
+      "from jalapeno [127.0.0.1]\tby localhost with IMAP (fetchmail-5.9.0)\tfor jm@localhost (single-drop); Thu, 03 Oct 2002 19:28:36 +0100 (IST)",
+      "from localhost (jalapeno [127.0.0.1])\tby jmason.org (Postfix) with ESMTP id E934A16F03\tfor <jm@localhost>; Thu,  3 Oct 2002 19:28:36 +0100 (IST)"
+    ]
+  },
+  "urls": [
+    "http://thinkgeek.com/sf",
+    "https://lists.sourceforge.net/lists/listinfo/razor-users"
+  ],
+  "attachments": [],
+  "body_text_preview": "trying to report spam [razor chooses hubris] I timeout on the connection\n(which seems to have gotten slower all morning) and receive the following\nerror message:\n\nrazor-report error: connect4: nextserver: discover1: Error reading socket\nconnect4: nextserver: discover1: Error reading socket\n\nI then try to run razor-admin -discover and receive the same error .....\nproblems with the servers today? only one discovery server?\n\nSven\n\n\n\n-------------------------------------------------------\nThis sf.net email is sponsored by:ThinkGeek\nWelcome to geek heaven.\nhttp://thinkgeek.com/sf\n_______________________________________________\nRazor-users mailing list\nRazor-users@lists.sourceforge.net\nhttps://lists.sourceforge.net/lists/listinfo/razor-users"
+}

@@ -1,0 +1,53 @@
+{
+  "file": "phish_36.eml",
+  "ground_truth": "phishing",
+  "headers": {
+    "from": "\"(Banco CentraI) - Valores a Receber - Protocolo: 782138398640256\" <dsafqw34567@gmail.com>",
+    "to": "heron_baruch@live.com",
+    "subject": "Notificação Emitida - wpsPADwQak6ANPRYv",
+    "date": "Wed, 08 Nov 2023 15:37:14 +0000",
+    "return_path": "dsafqw34567@gmail.com",
+    "reply_to": "",
+    "from_domain": "gmail.com",
+    "return_path_domain": "gmail.com",
+    "from_vs_return_path_mismatch": false,
+    "from_vs_reply_to_mismatch": false
+  },
+  "auth": {
+    "spf": "pass",
+    "dkim": "pass",
+    "dmarc": "pass",
+    "raw": [
+      "spf=pass (sender IP is 209.85.214.181) smtp.mailfrom=gmail.com; dkim=pass (signature was verified) header.d=gmail.com;dmarc=pass action=none header.from=gmail.com;compauth=pass reason=100",
+      "Pass (protection.outlook.com: domain of gmail.com designates 209.85.214.181 as permitted sender) receiver=protection.outlook.com; client-ip=209.85.214.181; helo=mail-pl1-f181.google.com; pr=C"
+    ]
+  },
+  "relays": {
+    "hop_count": 6,
+    "public_ips": [
+      "186.82.244.35",
+      "35.244.82.186",
+      "11.08.07.37",
+      "209.85.214.181"
+    ],
+    "received_chain": [
+      "from instance-templa.domain (186.82.244.35.bc.googleusercontent.com. [35.244.82.186])        by smtp.gmail.com with ESMTPSA id jk16-20020a170903331000b001b8b2b95068sm1895770plb.204.2023.11.08.07.37.16        for <heron_baruch@live.com>        (version=TLS1_2 cipher=ECDHE-ECDSA-AES128-GCM-SHA256 bits=128/128);        Wed, 08 Nov 2023 07:37:18 -0800 (PST)",
+      "by mail-pl1-f181.google.com with SMTP id d9443c01a7336-1cc1ee2d8dfso63498005ad.3        for <heron_baruch@live.com>; Wed, 08 Nov 2023 07:37:19 -0800 (PST)",
+      "from mail-pl1-f181.google.com (209.85.214.181) by BN1NAM02FT017.mail.protection.outlook.com (10.13.2.134) with Microsoft SMTP Server (version=TLS1_2, cipher=TLS_ECDHE_RSA_WITH_AES_256_GCM_SHA384) id 15.20.6977.18 via Frontend Transport; Wed, 8 Nov 2023 15:37:19 +0000",
+      "from BN1NAM02FT017.eop-nam02.prod.protection.outlook.com (2603:10b6:408:113:cafe::f3) by BN9PR03CA0429.outlook.office365.com (2603:10b6:408:113::14) with Microsoft SMTP Server (version=TLS1_2, cipher=TLS_ECDHE_RSA_WITH_AES_256_GCM_SHA384) id 15.20.6977.18 via Frontend Transport; Wed, 8 Nov 2023 15:37:20 +0000",
+      "from BN9PR03CA0429.namprd03.prod.outlook.com (2603:10b6:408:113::14) by SJ0PR05MB9885.namprd05.prod.outlook.com (2603:10b6:a03:4ee::10) with Microsoft SMTP Server (version=TLS1_2, cipher=TLS_ECDHE_RSA_WITH_AES_256_GCM_SHA384) id 15.20.6954.29; Wed, 8 Nov 2023 15:37:21 +0000",
+      "from SJ0PR05MB9885.namprd05.prod.outlook.com (2603:10b6:a03:4ee::10) by BYAPR05MB6533.namprd05.prod.outlook.com with HTTPS; Wed, 8 Nov 2023 15:37:22 +0000"
+    ]
+  },
+  "urls": [],
+  "attachments": [
+    {
+      "filename": "NlpYZCgrb0C8961.pdf",
+      "content_type": "application/pdf",
+      "size_bytes": 107701,
+      "sha256": "53643651e94f23455828fa739b29627036d2603bb3448cf4efd7c02fe382ff1b",
+      "saved_path": "/home/user/phishing-project/output/attachments/phish_36/NlpYZCgrb0C8961.pdf"
+    }
+  ],
+  "body_text_preview": "Consta valores a receber vinculado ao seu CPF/CNPJ, efetue a libera&ccedil;&atilde;o em at&eacute; 24 horas.\r\n \r\nMais informa&ccedil;&otilde;es em anexo | Senha PDF: 123\r\n \r\nProtocolo: 3562658902704 | E-mail cadastrado: heron_baruch@live.com"
+}

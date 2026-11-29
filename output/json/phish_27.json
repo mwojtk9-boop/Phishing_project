@@ -1,0 +1,40 @@
+{
+  "file": "phish_27.eml",
+  "ground_truth": "phishing",
+  "headers": {
+    "from": "\"Microsoft account team\", _ <j4dzi@r9ztfpy135.com>",
+    "to": "phishing@pot",
+    "subject": "Microsoft account unusual signin activity",
+    "date": "Thu, 28 Dec 2023 18:20:35 +0000",
+    "return_path": "bounce@ndHighlanders.com",
+    "reply_to": "secaccinf0acessesp@hotmail.com",
+    "from_domain": "",
+    "return_path_domain": "ndhighlanders.com",
+    "from_vs_return_path_mismatch": false,
+    "from_vs_reply_to_mismatch": false
+  },
+  "auth": {
+    "spf": "none",
+    "dkim": "none",
+    "dmarc": "none",
+    "raw": [
+      "spf=none (sender IP is 77.87.127.202) smtp.mailfrom=ndHighlanders.com; dkim=none (message not signed) header.d=none;dmarc=none action=none header.from=r9ztfpy135.com;compauth=fail reason=001",
+      "None (protection.outlook.com: ndHighlanders.com does not designate permitted sender hosts)"
+    ]
+  },
+  "relays": {
+    "hop_count": 4,
+    "public_ips": [
+      "77.87.127.202"
+    ],
+    "received_chain": [
+      "from ndHighlanders.com (77.87.127.202) by HE1EUR04FT063.mail.protection.outlook.com (10.152.27.52) with Microsoft SMTP Server id 15.20.6954.38 via Frontend Transport; Thu, 28 Dec 2023 18:20:35 +0000",
+      "from HE1EUR04FT063.eop-eur04.prod.protection.outlook.com (2a01:111:f400:7e0d::202) by GV3PEPF000000E1.outlook.office365.com (2603:1026:900:3::f) with Microsoft SMTP Server (version=TLS1_2, cipher=TLS_ECDHE_RSA_WITH_AES_256_GCM_SHA384) id 15.20.7135.20 via Frontend Transport; Thu, 28 Dec 2023 18:20:35 +0000",
+      "from GV3PEPF000000E1.SWEP280.PROD.OUTLOOK.COM (2603:10a6:144:1:0:2:0:10) by LV3P223MB0871.NAMP223.PROD.OUTLOOK.COM (2603:10b6:408:1d7::15) with Microsoft SMTP Server (version=TLS1_2, cipher=TLS_ECDHE_RSA_WITH_AES_256_GCM_SHA384) id 15.20.7113.18; Thu, 28 Dec 2023 18:20:36 +0000",
+      "from LV3P223MB0871.NAMP223.PROD.OUTLOOK.COM (2603:10b6:408:1d7::15) by EA2P223MB0955.NAMP223.PROD.OUTLOOK.COM with HTTPS; Thu, 28 Dec 2023 18:20:37 +0000"
+    ]
+  },
+  "urls": [],
+  "attachments": [],
+  "body_text_preview": "Microsoft account\nUnusual sign.in activity\nWe detected something unusual about a recent sign-in to the Microsoft account\nphishing@pot\n.\nSign-in details\nCountry/region:\nRussia/Moscow\nIP address:\n103.225.77.255\nDate:\nThu, 28 Dec 2023 18:20:35 +0000\nPlatform:\nWindows 10\nBrowser:\nFirefox\nA user from\nRussia/Moscow\njust logged into your account from a new device, If this wasn't you, please report the user. If this was you, we'll trust similar activity in the future.\nReport The User\nTo opt out or change where you receive security notifications,\nclick here\n.\nThanks,\nThe Microsoft account team"
+}

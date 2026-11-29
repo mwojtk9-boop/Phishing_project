@@ -1,0 +1,42 @@
+{
+  "file": "phish_07.eml",
+  "ground_truth": "phishing",
+  "headers": {
+    "from": "Correios <noreply@correios>",
+    "to": "phishing@pot",
+    "subject": "phishing@pot Ferreira Peixoto, seu pedido esta retido.",
+    "date": "Mon, 02 Dec 2024 17:14:59 +0000",
+    "return_path": "noreply@correios",
+    "reply_to": "",
+    "from_domain": "correios",
+    "return_path_domain": "correios",
+    "from_vs_return_path_mismatch": false,
+    "from_vs_reply_to_mismatch": false
+  },
+  "auth": {
+    "spf": "none",
+    "dkim": "fail",
+    "dmarc": "none",
+    "raw": [
+      "spf=none (sender IP is 172.233.183.234) smtp.mailfrom=correios; dkim=fail (no key for signature) header.d=635498.swgr4xlwpd.com;dmarc=none action=none header.from=correios;",
+      "None (protection.outlook.com: correios does not designate permitted sender hosts)"
+    ]
+  },
+  "relays": {
+    "hop_count": 4,
+    "public_ips": [
+      "172.233.183.234"
+    ],
+    "received_chain": [
+      "from 635498.swgr4xlwpd.com (172.233.183.234) by SN1PEPF0002636D.mail.protection.outlook.com (10.167.241.138) with Microsoft SMTP Server id 15.20.8230.7 via Frontend Transport; Mon, 2 Dec 2024 17:14:59 +0000",
+      "from SN1PEPF0002636D.namprd02.prod.outlook.com (2603:10b6:806:3c3:cafe::e1) by SA1P222CA0152.outlook.office365.com (2603:10b6:806:3c3::20) with Microsoft SMTP Server (version=TLS1_3, cipher=TLS_AES_256_GCM_SHA384) id 15.20.8207.18 via Frontend Transport; Mon, 2 Dec 2024 17:15:01 +0000",
+      "from SA1P222CA0152.NAMP222.PROD.OUTLOOK.COM (2603:10b6:806:3c3::20) by SJ2PR02MB9794.namprd02.prod.outlook.com (2603:10b6:a03:538::19) with Microsoft SMTP Server (version=TLS1_2, cipher=TLS_ECDHE_RSA_WITH_AES_256_GCM_SHA384) id 15.20.8207.18; Mon, 2 Dec 2024 17:15:01 +0000",
+      "from SJ2PR02MB9794.namprd02.prod.outlook.com (::1) by SN6PR02MB4112.namprd02.prod.outlook.com with HTTPS; Mon, 2 Dec 2024 17:15:03 +0000"
+    ]
+  },
+  "urls": [
+    "https://juliodedansk.icu"
+  ],
+  "attachments": [],
+  "body_text_preview": "Email de Notificação - Correios\nUre, Philosophie des manufactures Paris, 1836, t\nCorreios\nNo entanto,\nAo longo desse processo, involuntária e inconscientemente, omitimos detalhes cruciais e adicionamos outros, alterando constantemente o conteúdo da lembrança armazenada\nrecentemente, nas vésperas\nAssim como na relatividade especial, não há uma percepção certa ou errada\nda perestróika\nUma vez que não foi observado qualquer decaimento espontâneo durante a experiência, podemos calcular que a vida provável do protão deve ser maior que dez milhões de milhões de milhões de milhões de milhões de anos 1 seguido de trinta e um zeros\nde Gorbachev,\nDesse modo, o ser e o fazer dos sistemas vivos são inseparáveis, e esse é o seu modo específico de organização.7 A autopoiese, ou autocriação, é um padrão de rede no qual a função de cada componente consiste em participar da produção ou da transformação dos outros componentes da rede\nos escritos de\nA ciência tateia e cambaleia em busca de melhor compreensão\nBogdanov receberam grande atenção\nGrande indústria e agricultura A revolução que a grande indústria acarreta na agricultura e nas condições sociais de seus agentes de produção só será examinada mais adiante\npor parte\nEnquanto o indivíduo se estiver desenvolvendo fisicamente, este desenvolvimento deve ser dirigido de modo que se torne para ele uma bênção futura\nde cientistas e\nOra é difícil, senão impossível, citar um caso bem estabelecido tendente a provar que os des- cendentes híbridos provindos de duas espécies de animais nitidamente distintos são completamente fecundos\nde\nUtilize o seguinte processo de dois tempos para curar o medo e adquirir confiança 1\nfilósofos\nFogo e Trovão MORDER 21\nrussos\nPortanto, é inútil concentrarmos a atenção nos frutos que já estão maduros\nRodrigo Ferreira Peixoto,\nComo mais tarde Marx procurou demonstrar no seu livro O capital, o dinheiro era o trabalho transformado em commodity, o excedente gerado pela labuta honesta, apropriado, e depois coisificado para satisfazer a luxúria insaciável da classe capitalista pelo acúmulo de riquezas\nA\nAssim ficava, realmente, no meio do público\npartir desse\nOs Vestiges of Creation apareceram em 1844\nmomento,\nPeople should always be kind to others\nos trabalhos privados dos produtores assumem, de fato, um duplo\nMesmo que os pais não queiram mostrar favoritismo entre seus filhos, poderia ocorrer que esses obtivessem um tratamento favorecido para si\ncaráter\nEle contém a resposta para aumentar a qualidade e a quantidade dos serviços públicos, ao mesmo tempo em que pode cortar seus custos\nsocial\n122 Em contraste com o grande fato de a limitação do trabalho feminino e infantil nas fábricas inglesas ter sido conquistada ao capital pelos trabalhadores masculinos adultos, ainda se leem nos relatórios mais recentes da Childrens Employment Commission atitudes verdadeiramente revoltantes, próprias de comerciantes 13071493 de escravos, por parte de pais trabalhadores, no que concerne ao tráfico de crianças\nDescobrimos\nO Princípio\nO piloto manda Klotz pedir outro padrão de tráfego\n8020\nEle se recordará de que a dieta de uma grande parcela das famílias de trabalhadores rurais encontra-se abaixo do mínimo necessário à prevenção de doenças ocasionadas pela fome\nafirma\nEle me contou que, quando era garoto, a sua mãe costumava dizer Os ricos são gananciosos\nque, quando dois\nTrate-se com carinho\nconjuntos\nEm outras palavras, quanto mais nos identificamos com as nossas mentes, mais sofremos\nde\nSistemas de Aprendizagem Adaptativos ALS 5 Os ALS segundo, Sampson, 2002, Brusilovsky e Peylo, 2003 constituem uma das áreas principais onde as tecnologias de adaptação da web são utilizadas\ndados\nSerá que os Estados Unidos como um todo estariam melhor hoje\nreferentes a\nEu fiz isso utilizando May bugs, ou June bugs May bugs ou June Bugs são besouros e era uma praga periódica no tempo Tesla\ncausas e\nAssim como as três linhas inferiores sobem juntas, as três superiores descem juntas, batendo as asas\nresultado"
+}

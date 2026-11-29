@@ -1,0 +1,53 @@
+{
+  "file": "phish_38.eml",
+  "ground_truth": "phishing",
+  "headers": {
+    "from": "💳 Fatura Porto Seguro <AustinMartin2014285@hotmail.com>",
+    "to": "phishing@pot",
+    "subject": "Fatura Porto Seguro - J93PRUC7",
+    "date": "Tue, 03 Sep 2024 16:12:45 +0000",
+    "return_path": "AustinMartin2014285@hotmail.com",
+    "reply_to": "",
+    "from_domain": "hotmail.com",
+    "return_path_domain": "hotmail.com",
+    "from_vs_return_path_mismatch": false,
+    "from_vs_reply_to_mismatch": false
+  },
+  "auth": {
+    "spf": "pass",
+    "dkim": "pass",
+    "dmarc": "pass",
+    "raw": [
+      "spf=pass (sender IP is 40.92.91.70) smtp.mailfrom=hotmail.com; dkim=pass (signature was verified) header.d=hotmail.com;dmarc=pass action=none header.from=hotmail.com;compauth=pass reason=100",
+      "Pass (protection.outlook.com: domain of hotmail.com designates 40.92.91.70 as permitted sender) receiver=protection.outlook.com; client-ip=40.92.91.70; helo=EUR05-AM6-obe.outbound.protection.outlook.com; pr=C"
+    ]
+  },
+  "relays": {
+    "hop_count": 6,
+    "public_ips": [
+      "40.92.91.70"
+    ],
+    "received_chain": [
+      "from PAXP193MB2362.EURP193.PROD.OUTLOOK.COM ([fe80::da89:7bd5:256:1fdd]) by PAXP193MB2362.EURP193.PROD.OUTLOOK.COM ([fe80::da89:7bd5:256:1fdd%4]) with mapi id 15.20.7918.024; Tue, 3 Sep 2024 16:12:49 +0000",
+      "from PAXP193MB2362.EURP193.PROD.OUTLOOK.COM (2603:10a6:102:232::15) by PR3P193MB0684.EURP193.PROD.OUTLOOK.COM (2603:10a6:102:24::11) with Microsoft SMTP Server (version=TLS1_2, cipher=TLS_ECDHE_RSA_WITH_AES_256_GCM_SHA384) id 15.20.7918.25; Tue, 3 Sep 2024 16:12:49 +0000",
+      "from EUR05-AM6-obe.outbound.protection.outlook.com (40.92.91.70) by DU6PEPF0000B61C.mail.protection.outlook.com (10.167.8.135) with Microsoft SMTP Server (version=TLS1_2, cipher=TLS_ECDHE_RSA_WITH_AES_256_GCM_SHA384) id 15.20.7918.13 via Frontend Transport; Tue, 3 Sep 2024 16:12:50 +0000",
+      "from DU6PEPF0000B61C.eurprd02.prod.outlook.com (2603:10a6:10:4bb:cafe::e6) by DUZPR01CA0102.outlook.office365.com (2603:10a6:10:4bb::9) with Microsoft SMTP Server (version=TLS1_2, cipher=TLS_ECDHE_RSA_WITH_AES_256_GCM_SHA384) id 15.20.7918.27 via Frontend Transport; Tue, 3 Sep 2024 16:12:50 +0000",
+      "from DUZPR01CA0102.eurprd01.prod.exchangelabs.com (2603:10a6:10:4bb::9) by SJ2P223MB1103.NAMP223.PROD.OUTLOOK.COM (2603:10b6:a03:582::21) with Microsoft SMTP Server (version=TLS1_2, cipher=TLS_ECDHE_RSA_WITH_AES_256_GCM_SHA384) id 15.20.7918.25; Tue, 3 Sep 2024 16:12:51 +0000",
+      "from SJ2P223MB1103.NAMP223.PROD.OUTLOOK.COM (::1) by LV3P223MB0968.NAMP223.PROD.OUTLOOK.COM with HTTPS; Tue, 3 Sep 2024 16:12:57 +0000"
+    ]
+  },
+  "urls": [
+    "http://get.adobe.com/br/reader",
+    "http://www.portoseguro.com.br/cliente-cartao"
+  ],
+  "attachments": [
+    {
+      "filename": "fatura.pdf",
+      "content_type": "application/pdf",
+      "size_bytes": 307576,
+      "sha256": "4cbed4f4b5199e3e4a4126580af8a4d07f155faa4038de920f9d6d18fe0f0e27",
+      "saved_path": "/home/user/phishing-project/output/attachments/phish_38/fatura.pdf"
+    }
+  ],
+  "body_text_preview": "Untitled Document\nSetembro de 2024\nPrezado(a),\nEsta é a fatura do seu\nCartão Porto Seguro\n, com vencimento em\n05/09/2024\nCom o cartão Porto Seguro você pode parcelar o saldo da fatura e continuar utilizando seu cartão normalmente.\nCaso tenha contratado débito automático, o valor total da fatura será descontado de sua conta corrente na data do vencimento.\nClique no arquivo anexo e siga a orientação abaixo para visualizar sua fatura e imprimir o boleto de pagamento:\nImportante:\nPara visualizar sua fatura é preciso ter o programa Adobe Acrobat Reader no seu computador. Para fazer o donwload gratuito do software acesse:\nhttp://get.adobe.com/br/reader\nAinda não tem acesso ao Portal do Cliente?\nConheça os serviços disponíveis para você\nAcompanhe o saldo da sua fatura, consulte o limite e confira sua pontuação no programa de relacionamento.\nConfira também:\nSaldo da fatura\nVocê tem a sua disposição as informações da fatura atual e da anterior.\nConsulte o limite disponível\nO Limite disponível é atualizado de acordo com as transações realizadas.\nVai viajar para o exterior?\nAntes de viajar cadastre-se no Aviso de Viagem.\nPrograma de Relacionamento\nConfira sua pontuação e os descontos disponíveis para a renovação do Porto Seguro Auto e solicite o resgate de prêmios.\nSaiba mais:\nwww.portoseguro.com.br/cliente-cartao\ne aproveite.\nCentral de Relacionamento:\n4004 3600 (Capitais e regiões metropolitanas)\n0800 727 7477 (Demais localidades)\n0800 701 5582 (Atendimento exclusivo para deficientes auditivos)\n0800 727 2769 (SAC: cancelamentos, reclamações e informações)\nOuvidoria:\n0800 727 1184 (das 8h15 às 18h30, de segunda a sexta-feira, exceto feriados)\nPortoseg S.A - Crédito, Financiamento e Investimento. CNPJ: 04-862.600/0001-10\n\"O emitente desta mensagem é responsável por seu conteúdo e endereçamento, sendo de responsabilidade do destinatário a sua administração. É expressamente proibida a divulgação, reprodução, distribuição ou qualquer outra ação que possa implicar no compartilhamento do conteúdo dessa mensagem, sob pena de arcar com as sanções previstas em lei.\"\n\"The sender of this message is responsible for its content and addressing. Its responsibility of the recipient your administration. Is forbidden the disclosure, reproduction, distribution or the performance of any other action that may involve the sharing of the content of this message, otherwise afford the penalties provided by law.\"\n←↑→↓"
+}

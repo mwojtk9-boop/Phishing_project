@@ -1,0 +1,43 @@
+{
+  "file": "ham_26.eml",
+  "ground_truth": "ham",
+  "headers": {
+    "from": "Gianni Ponzi <g.ponzi@epa.ie>",
+    "to": "\"'ILUG@linux.ie'\" <ILUG@linux.ie>",
+    "subject": "[ILUG] Linux Install",
+    "date": "Wed, 04 Dec 2002 11:36:16 -0000",
+    "return_path": "<ilug-admin@linux.ie>",
+    "reply_to": "",
+    "from_domain": "epa.ie",
+    "return_path_domain": "linux.ie",
+    "from_vs_return_path_mismatch": true,
+    "from_vs_reply_to_mismatch": false
+  },
+  "auth": {
+    "spf": "none",
+    "dkim": "none",
+    "dmarc": "none",
+    "raw": []
+  },
+  "relays": {
+    "hop_count": 7,
+    "public_ips": [
+      "193.1.210.22",
+      "194.125.145.45"
+    ],
+    "received_chain": [
+      "by exchcl.epa.ie with Internet Mail Service (5.5.2653.19) id    <V0QGX6RR>; Wed, 4 Dec 2002 11:36:19 -0000",
+      "from EXCHCL.epa.ie (unverified) by epa.ie (Content Technologies    SMTPRS 4.2.1) with ESMTP id <T5ef5bd32c1c0a80603318@epa.ie> for    <ILUG@linux.ie>; Wed, 4 Dec 2002 11:35:43 +0000",
+      "from epa.ie (mail.epa.ie [193.1.210.22]) by lugh.tuatha.org    (Postfix) with ESMTP id 03B8434233 for <ILUG@linux.ie>; Wed,    4 Dec 2002 11:35:50 +0000 (GMT)",
+      "from lugh.tuatha.org (localhost [127.0.0.1]) by lugh.tuatha.org    (Postfix) with ESMTP id A749A34237; Wed,  4 Dec 2002 11:36:09 +0000 (GMT)",
+      "from lugh.tuatha.org (postfix@lugh.tuatha.org [194.125.145.45])    by dogma.slashnull.org (8.11.6/8.11.6) with ESMTP id gB4BYa812645 for    <jm-ilug@jmason.org>; Wed, 4 Dec 2002 11:34:36 GMT",
+      "from jalapeno [127.0.0.1]\tby localhost with IMAP (fetchmail-5.9.0)\tfor jm@localhost (single-drop); Wed, 04 Dec 2002 11:52:58 +0000 (GMT)",
+      "from localhost (jalapeno [127.0.0.1])\tby jmason.org (Postfix) with ESMTP id 0AA0316F16\tfor <jm@localhost>; Wed,  4 Dec 2002 11:52:58 +0000 (GMT)"
+    ]
+  },
+  "urls": [
+    "http://www.linux.ie/mailman/listinfo/ilug"
+  ],
+  "attachments": [],
+  "body_text_preview": "Hi all\n\n\nI have a prob when trying to install Linux (tried RedHat, Suse) on my\nlaptop. I can start the install but after about 2min, the whole pc just\ndies.\nI know it's not a Linux prob and here is what I have encountered:\n\nI had the same problem when installing Win on it and eventually sorted it\nout by disabling the infrared port. I'm guessing this might be same prob\nalthough I'm not sure. I am very new to Linux so it's not that easy for me\nto work it out. I did manage to follow the setup procedure at one stage\n(using images on disks) and it cuts out either as it's trying to verify what\nCD-Rom I have or just after (hence my suspicion of the infrared port again).\n\ncan anyone help ?\n\nthanks\nGianni\n\n\n************************************************************************\nThis e-mail and any files transmitted with it are confidential\nand intended solely for the use of the individual or entity to\nwhich they are addressed. If you have received this e-mail\nin error, please notify the EPA postmaster - postmaster@epa.ie\n\nThe opinions contained within are personal to the sender and \ndo not necessarily reflect the policy of the Environmental \nProtection Agency.\n\nThis footnote also confirms that this e-mail message has been\nswept by MIMEsweeper for the presence of computer viruses.\n\n************************************************************************\n-- \nIrish Linux Users' Group: ilug@linux.ie\nhttp://www.linux.ie/mailman/listinfo/ilug for (un)subscription information.\nList maintainer: listmaster@linux.ie"
+}

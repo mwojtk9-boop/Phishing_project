@@ -1,0 +1,49 @@
+{
+  "file": "phish_45.eml",
+  "ground_truth": "phishing",
+  "headers": {
+    "from": "E-Receipt Notice <189.152.152.123.peyja@neo.karenphillips.com>",
+    "to": "noreply_emails01062002520@bill.norton-us.com",
+    "subject": "Your Norton Order Confirmation For Order #NP00X01062020",
+    "date": "Wed, 20 Aug 2025 01:06:47 +0700",
+    "return_path": "189.152.152.123.peyja@neo.karenphillips.com",
+    "reply_to": "",
+    "from_domain": "neo.karenphillips.com",
+    "return_path_domain": "neo.karenphillips.com",
+    "from_vs_return_path_mismatch": false,
+    "from_vs_reply_to_mismatch": false
+  },
+  "auth": {
+    "spf": "pass",
+    "dkim": "pass",
+    "dmarc": "pass",
+    "raw": [
+      "spf=pass (sender IP is 209.85.216.67) smtp.mailfrom=neo.karenphillips.com; dkim=pass (signature was verified) header.d=neo-karenphillips-com.20230601.gappssmtp.com;dmarc=pass action=none header.from=neo.karenphillips.com;compauth=pass reason=100",
+      "Pass (protection.outlook.com: domain of neo.karenphillips.com designates 209.85.216.67 as permitted sender) receiver=protection.outlook.com; client-ip=209.85.216.67; helo=mail-pj1-f67.google.com; pr=C"
+    ]
+  },
+  "relays": {
+    "hop_count": 5,
+    "public_ips": [
+      "209.85.216.67"
+    ],
+    "received_chain": [
+      "by mail-pj1-f67.google.com with SMTP id 98e67ed59e1d1-32326e05b3eso3979012a91.2        for <phishing@pot>; Tue, 19 Aug 2025 11:07:04 -0700 (PDT)",
+      "from mail-pj1-f67.google.com (209.85.216.67) by SJ1PEPF000023CC.mail.protection.outlook.com (10.167.244.6) with Microsoft SMTP Server (version=TLS1_3, cipher=TLS_AES_256_GCM_SHA384) id 15.20.9052.8 via Frontend Transport; Tue, 19 Aug 2025 18:07:04 +0000",
+      "from SJ1PEPF000023CC.namprd02.prod.outlook.com (2603:10b6:a03:330:cafe::29) by SJ0PR05CA0183.outlook.office365.com (2603:10b6:a03:330::8) with Microsoft SMTP Server (version=TLS1_3, cipher=TLS_AES_256_GCM_SHA384) id 15.20.9052.13 via Frontend Transport; Tue, 19 Aug 2025 18:07:04 +0000",
+      "from SJ0PR05CA0183.namprd05.prod.outlook.com (2603:10b6:a03:330::8) by BLAPR10MB4916.namprd10.prod.outlook.com (2603:10b6:208:326::20) with Microsoft SMTP Server (version=TLS1_2, cipher=TLS_ECDHE_RSA_WITH_AES_256_GCM_SHA384) id 15.20.9031.25; Tue, 19 Aug 2025 18:07:05 +0000",
+      "from BLAPR10MB4916.namprd10.prod.outlook.com (2603:10b6:208:326::20) by MW4PR10MB5749.namprd10.prod.outlook.com with HTTPS; Tue, 19 Aug 2025 18:07:08 +0000"
+    ]
+  },
+  "urls": [],
+  "attachments": [
+    {
+      "filename": "Billing-Details#NP0045698791324.docx",
+      "content_type": "application/vnd.openxmlformats-officedocument.wordprocessingml.document",
+      "size_bytes": 28635,
+      "sha256": "2dbb5c169577e34b15a5ea589e877862a599bdfefca9d6978b769f3c0b77aa57",
+      "saved_path": "/home/user/phishing-project/output/attachments/phish_45/Billing-Details_NP0045698791324.docx"
+    }
+  ],
+  "body_text_preview": "Hello,\n\nThis invoice confirms the renewal of your Norton Ultimate Plus (1 Year)\nsubscription. Your payment has been processed successfully, and your\naccount is now active with full protection. Please keep this receipt for\nyour financial records.\n\nOrder details:\nReceipt Number: NP00X01062020\nPlan: Norton Ultimate Plus – 12 Months\nTotal Paid: $299.00\nInvoice Date: Tuesday, 19 August 2025\n\nIf you have any questions about this invoice or wish to request a refund,\nplease contact our Billing Department at +1 818-282-0908 within 24 hours.\n\nWe appreciate your continued trust in Norton.\n\nSincerely,\nNorton Renewal Services"
+}

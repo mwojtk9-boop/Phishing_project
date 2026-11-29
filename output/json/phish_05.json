@@ -1,0 +1,47 @@
+{
+  "file": "phish_05.eml",
+  "ground_truth": "phishing",
+  "headers": {
+    "from": "\"Ihre Julia Weber (Kundenbetreuung)\" <noreply@𝗸𝗮𝘂𝗳𝗹𝗮𝗻𝗱-𝗺𝗮𝗿𝗸𝘁𝗽𝗹𝗮𝘁𝘇.𝗱𝗲>",
+    "to": "phishing@pot",
+    "subject": "We’ve reserved a special shopping treat for you",
+    "date": "Wed, 14 Jan 2026 09:54:38 +0000",
+    "return_path": "info@impresschannel.com",
+    "reply_to": "",
+    "from_domain": "𝗸𝗮𝘂𝗳𝗹𝗮𝗻𝗱-𝗺𝗮𝗿𝗸𝘁𝗽𝗹𝗮𝘁𝘇.𝗱𝗲",
+    "return_path_domain": "impresschannel.com",
+    "from_vs_return_path_mismatch": true,
+    "from_vs_reply_to_mismatch": false
+  },
+  "auth": {
+    "spf": "pass",
+    "dkim": "fail",
+    "dmarc": "fail",
+    "raw": [
+      "spf=pass (sender IP is 5.196.36.99) smtp.mailfrom=impresschannel.com; dkim=fail (no key for signature) header.d=kaufland-marktplatz.de;dmarc=fail action=quarantine header.from=𝗸𝗮𝘂𝗳𝗹𝗮𝗻𝗱-𝗺𝗮𝗿𝗸𝘁𝗽𝗹𝗮𝘁𝘇.𝗱𝗲;compauth=fail reason=000",
+      "Pass (protection.outlook.com: domain of impresschannel.com designates 5.196.36.99 as permitted sender) receiver=protection.outlook.com; client-ip=5.196.36.99; helo=cbactivewear.edu; pr=E"
+    ]
+  },
+  "relays": {
+    "hop_count": 4,
+    "public_ips": [
+      "5.196.36.99"
+    ],
+    "received_chain": [
+      "from cbactivewear.edu (5.196.36.99) by CH1PEPF0000AD7F.mail.protection.outlook.com (10.167.244.88) with Microsoft SMTP Server id 15.20.9520.1 via Frontend Transport; Wed, 14 Jan 2026 14:53:42 +0000",
+      "from CH1PEPF0000AD7F.namprd04.prod.outlook.com (2603:10b6:610:74:cafe::c4) by CH0PR04CA0079.outlook.office365.com (2603:10b6:610:74::24) with Microsoft SMTP Server (version=TLS1_3, cipher=TLS_AES_256_GCM_SHA384) id 15.20.9520.6 via Frontend Transport; Wed, 14 Jan 2026 14:53:41 +0000",
+      "from CH0PR04CA0079.namprd04.prod.outlook.com (2603:10b6:610:74::24) by MN2PR10MB4144.namprd10.prod.outlook.com (2603:10b6:208:1d6::11) with Microsoft SMTP Server (version=TLS1_2, cipher=TLS_ECDHE_RSA_WITH_AES_256_GCM_SHA384) id 15.20.9520.5; Wed, 14 Jan 2026 14:53:43 +0000",
+      "from MN2PR10MB4144.namprd10.prod.outlook.com (::1) by MW4PR10MB5749.namprd10.prod.outlook.com with HTTPS; Wed, 14 Jan 2026 14:53:44 +0000"
+    ]
+  },
+  "urls": [
+    "http://emailservicesnetau.com/4Cofaz677blQW2jcjempqxdj25ISVYAQXILYGBTXK1758866WKKO147U1",
+    "http://emailservicesnetau.com/4FtYbZ677vGMO2rnfrdrtbpr25CYDWXANWEBHKPCH1758866HFXZ147I1",
+    "http://emailservicesnetau.com/4IKjAy677dlcY2tbfzjewhne25JCHWKGBROXIJAMP1758866LZEI147i1",
+    "http://emailservicesnetau.com/4TpIdq677fUyh2seeluurspe25ESYQSQQRKYTOQRM1758866WAHO147E1",
+    "http://emailservicesnetau.com/4ZoRqm677KyIU2agewcfvfvy25FLJXZVGKKHQSCIO1758866BFYI147c1",
+    "http://emailservicesnetau.com/5XgPvL677ZLre2dadptubvnb25GKMEGZGDSHUIAAI1758866JILP147B1"
+  ],
+  "attachments": [],
+  "body_text_preview": "Kaufland feiert Geburtstag\nKaufland feiert Geburtstag mit Ihnen – Einkaufsgutschein 500 €\nMeine Bestellungen\n|\nHilfe\nKunden-Nr.: 8048798708\nKaufland feiert Geburtstag mit Ihnen\nHallo phishing@pot,\nIch war der 10. Gewinner dieses Monats zum Geburtstag von Kaufland.\nDas Geschenk\nKaufland-Einkaufsgutschein im Wert von 500 €!\nHolen Sie sich jetzt Ihren Gutschein\nHerzliche Grüße\nDein Kaufland-Marktplatz-Team\nKaufland Marketplace GmbH\nStiftsbergstraße 1, 74172 Neckarsulm\nHRB 774318, Amtsgericht Stuttgart\nUSt-IdNr.: DE340451093\nGeschäftsführer: Gerald Schönbucher, Claudia Bolten, Sebastian Schork\n© Kaufland Marketplace GmbH\nDies ist eine automatische E-Mail, auf die du nicht antworten kannst. Aber du kannst uns jederzeit Nachrichten über dein\nKaufland.de Kundenkonto\nschicken.\nWenn Sie keine weiteren E-Mails erhalten möchten, klicken Sie bitte\nhier\n."
+}

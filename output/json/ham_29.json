@@ -1,0 +1,43 @@
+{
+  "file": "ham_29.eml",
+  "ground_truth": "ham",
+  "headers": {
+    "from": "Lucas Gonze <lgonze@panix.com>",
+    "to": "",
+    "subject": "Re: The case for spam",
+    "date": "Sat, 24 Aug 2002 11:26:34 -0400",
+    "return_path": "<fork-admin@xent.com>",
+    "reply_to": "",
+    "from_domain": "panix.com",
+    "return_path_domain": "xent.com",
+    "from_vs_return_path_mismatch": true,
+    "from_vs_reply_to_mismatch": false
+  },
+  "auth": {
+    "spf": "none",
+    "dkim": "none",
+    "dmarc": "none",
+    "raw": []
+  },
+  "relays": {
+    "hop_count": 6,
+    "public_ips": [
+      "166.84.159.98",
+      "166.84.1.73",
+      "64.161.22.236"
+    ],
+    "received_chain": [
+      "from 159-98.nyc.dsl.access.net (159-98.nyc.dsl.access.net    [166.84.159.98]) by mail2.panix.com (Postfix) with ESMTP id 972AC91F0 for    <fork@xent.com>; Sat, 24 Aug 2002 11:34:12 -0400 (EDT)",
+      "from mail2.panix.com (mail2.panix.com [166.84.1.73]) by xent.com    (Postfix) with ESMTP id D8F952940BF for <fork@xent.com>; Sat,    24 Aug 2002 08:32:22 -0700 (PDT)",
+      "from lair.xent.com (localhost [127.0.0.1]) by xent.com (Postfix)    with ESMTP id 2BA432940DA; Sat, 24 Aug 2002 08:33:09 -0700 (PDT)",
+      "from xent.com ([64.161.22.236]) by dogma.slashnull.org    (8.11.6/8.11.6) with ESMTP id g7OFZXZ07798 for <jm@jmason.org>;    Sat, 24 Aug 2002 16:35:34 +0100",
+      "from phobos [127.0.0.1]\tby localhost with IMAP (fetchmail-5.9.0)\tfor jm@localhost (single-drop); Mon, 26 Aug 2002 15:26:12 +0100 (IST)",
+      "from localhost (localhost [127.0.0.1])\tby phobos.labs.netnoteinc.com (Postfix) with ESMTP id 291E04415F\tfor <jm@localhost>; Mon, 26 Aug 2002 10:26:12 -0400 (EDT)"
+    ]
+  },
+  "urls": [
+    "http://xent.com/mailman/listinfo/fork"
+  ],
+  "attachments": [],
+  "body_text_preview": "Russell Turpin wrote:\n> On the receiving side,\n> my email client distinguishes between messages\n> that are read, and messages that are not. I like\n> to mark or save messages that are particularly\n> interresting or important to me. And even if I\n> make a point to delete \"suspicious material\"\n> immediately upon reading it, even THAT might\n> leave an interesting kind of trace on my machine.\n\nYou choose to have your email client do that.  You don't have to.  Short\nof Palladium, you can do whatever you want with bytes you hold, including\nreading messages and erasing the traces.  I'll buy a chocolate sundae for\nanyone who can show otherwise.\n\nAn attacker might be able to verify that you *have* read a message (e.g.  \nby seeing that you saved and edited a copy) but not that you *haven't*.  \nIf your email client was compromised you could put a packet sniffer on the\nline before downloading mail.  If an attacker installed a packet sniffer\nsniffer, you could run it in a spoofing VM.\n\nThe only exception to the rule that your machine belongs to you is --\nmaybe -- Palladium.\n\n- Lucas\n\n\nhttp://xent.com/mailman/listinfo/fork"
+}

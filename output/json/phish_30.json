@@ -1,0 +1,67 @@
+{
+  "file": "phish_30.eml",
+  "ground_truth": "phishing",
+  "headers": {
+    "from": "Sketchfab <community@sketchfab.com>",
+    "to": "phish.me.again@gmail.com",
+    "subject": "Sketchfab is joining KitBash ",
+    "date": "Tue, 11 Aug 2026 11:04:57 +0000",
+    "return_path": "phish.me.again+caf_=phishing@pot=hotmail.com@gmail.com",
+    "reply_to": "community@sketchfab.com",
+    "from_domain": "sketchfab.com",
+    "return_path_domain": "",
+    "from_vs_return_path_mismatch": false,
+    "from_vs_reply_to_mismatch": false
+  },
+  "auth": {
+    "spf": "pass",
+    "dkim": "pass",
+    "dmarc": "pass",
+    "raw": [
+      "spf=pass (sender IP is 209.85.218.52) smtp.mailfrom=gmail.com; dkim=pass (signature was verified) header.d=sketchfab.com;dkim=pass (signature was verified) header.d=sendib.com;dmarc=pass action=none header.from=sketchfab.com;compauth=pass reason=100",
+      "Pass (protection.outlook.com: domain of gmail.com designates 209.85.218.52 as permitted sender) receiver=protection.outlook.com; client-ip=209.85.218.52; helo=mail-ej1-f52.google.com; pr=C",
+      "pass (google.com: domain of noreply@email1.sketchfab.com designates 77.32.148.42 as permitted sender) client-ip=77.32.148.42;"
+    ]
+  },
+  "relays": {
+    "hop_count": 7,
+    "public_ips": [
+      "77.32.148.42",
+      "08.11.17.48",
+      "209.85.218.52",
+      "15.21.315.6",
+      "15.21.315.13",
+      "15.21.315.11"
+    ],
+    "received_chain": [
+      "from hp.d.sender-sib.com (hp.d.sender-sib.com. [77.32.148.42])        by mx.google.com with ESMTPS id ffacd0b85a97d-48150da21e2si1636684f8f.460.2026.08.11.17.48.41        for <phish.me.again@gmail.com>        (version=TLS1_3 cipher=TLS_AES_256_GCM_SHA384 bits=256/256);        Tue, 11 Aug 2026 17:48:41 -0700 (PDT)",
+      "by 2002:a98:c20f:0:20b0:274:26be:8104 with SMTP id el15-n2csp1282266eib;        Tue, 11 Aug 2026 17:48:41 -0700 (PDT)",
+      "by mail-ej1-f52.google.com with SMTP id a640c23a62f3a-c160420289bso42208366b.0        for <phishing@pot>; Tue, 11 Aug 2026 17:48:43 -0700 (PDT)",
+      "from mail-ej1-f52.google.com (209.85.218.52) by AMS1EPF00000044.mail.protection.outlook.com (10.167.16.41) with Microsoft SMTP Server (version=TLS1_3, cipher=TLS_AES_256_GCM_SHA384) id 15.21.315.6 via Frontend Transport; Wed, 12 Aug 2026 00:48:43 +0000",
+      "from AMS1EPF00000044.eurprd04.prod.outlook.com (2603:10a6:20b:65a:cafe::3e) by AS4P195CA0052.outlook.office365.com (2603:10a6:20b:65a::12) with Microsoft SMTP Server (version=TLS1_3, cipher=TLS_AES_256_GCM_SHA384) id 15.21.315.13 via Frontend Transport; Wed, 12 Aug 2026 00:48:43 +0000",
+      "from AS4P195CA0052.EURP195.PROD.OUTLOOK.COM (2603:10a6:20b:65a::12) by BN0PR10MB4984.namprd10.prod.outlook.com (2603:10b6:408:128::19) with Microsoft SMTP Server (version=TLS1_2, cipher=TLS_ECDHE_RSA_WITH_AES_256_GCM_SHA384) id 15.21.315.11; Wed, 12 Aug 2026 00:48:43 +0000",
+      "from BN0PR10MB4984.namprd10.prod.outlook.com (::1) by MW4PR10MB5749.namprd10.prod.outlook.com with HTTPS; Wed, 12 Aug 2026 00:48:45 +0000"
+    ]
+  },
+  "urls": [
+    "https://r.email1.sketchfab.com/mk/cl/f/sh/28xHLtxYQ4yZ42Tb46Eoa0MratOsXEkMfS/I9qBi6sGp_p-",
+    "https://r.email1.sketchfab.com/mk/cl/f/sh/28xHLtxYQ4z5Ed8jpdRR6TVS1ngk7BaS6U/kJOsjllLmLDT",
+    "https://r.email1.sketchfab.com/mk/cl/f/sh/28xHLtxYQ4zbPDnsbAe3cwe2Shybh8QXXW/RR8xq4VBfB3r",
+    "https://r.email1.sketchfab.com/mk/cl/f/sh/28xHLtxYQ507ZoT1Mhqg9PmctcGTH5GcyY/y2Hbvg3QQUT7",
+    "https://r.email1.sketchfab.com/mk/cl/f/sh/28xHLtxYQ50dkP8A8F3IfsvDKWYKr26iPa/CpSvKdYPj8cJ",
+    "https://r.email1.sketchfab.com/mk/cl/f/sh/28xHLtxYQ519uznItmFvCM3nlQqCQywnqc/cRbpwne0GUIN",
+    "https://r.email1.sketchfab.com/mk/cl/f/sh/28xHLtxYQ51g5aSRfJSXipCOCL840vmtHe/_UZgKs0p1JiH",
+    "https://r.email1.sketchfab.com/mk/cl/f/sh/28xHLtxYQ52CGB7aQqfAFIKydFPvascyig/9DmKPmTmW_PE",
+    "https://r.email1.sketchfab.com/mk/cl/f/sh/28xHLtxYQ52iQlmjCNrmllTZ49hnApT49i/l-Rar_TVz0zV",
+    "https://r.email1.sketchfab.com/mk/cl/f/sh/28xHLtxYQ53EbMRrxv4PIEc9V3zekmJ9ak/KkNPqv3bk4Vd",
+    "https://r.email1.sketchfab.com/mk/cl/f/sh/8qyleR3u7gYC13mijrxuDZh2ga6B0qvTLkI/f1AauvaJ06Fg",
+    "https://r.email1.sketchfab.com/mk/cl/f/sh/8qyleR3u7gaKqnAaw941He0V7gVwFHsXnMY/nZ0VNbig2UDN",
+    "https://r.email1.sketchfab.com/mk/cl/f/sh/8qyleR3u7gcTgWYT8QA8LiJxYmvhTipcEyo/rRRgxJOZsHDc",
+    "https://r.email1.sketchfab.com/mk/cl/f/sh/8qyleR3u7gecWFwLKhGFPmdPztLSi9mggb4/hKGIvvzXW-ba",
+    "https://r.email1.sketchfab.com/mk/cl/f/sh/8qyleR3u7gglLzKDWyMMTqwsQzlDwajl8DK/7vYJxoNZwD9i",
+    "https://r.email1.sketchfab.com/mk/op/sh/28xHBT3ZS8YPOPjrUuvEuajuOFykxkUUi2/nHTLMG9VWCtV",
+    "https://r.email1.sketchfab.com/mk/un/v2/sh/28xHBT2yvSJzuehxiGJZ29kezBMn13WMhW/mubkNlY3CsNK"
+  ],
+  "attachments": [],
+  "body_text_preview": "<https://r.email1.sketchfab.com/mk/op/sh/28xHBT3ZS8YPOPjrUuvEuajuOFykxkUUi2/nHTLMG9VWCtV> \n <https://r.email1.sketchfab.com/mk/cl/f/sh/28xHLtxYQ4yZ42Tb46Eoa0MratOsXEkMfS/I9qBi6sGp_p->  \t\n\nWe’re excited to share that KitBash, the company behind 3D art platforms KitBash3D <https://r.email1.sketchfab.com/mk/cl/f/sh/28xHLtxYQ4z5Ed8jpdRR6TVS1ngk7BaS6U/kJOsjllLmLDT>  and Greyscalegorilla <https://r.email1.sketchfab.com/mk/cl/f/sh/28xHLtxYQ4zbPDnsbAe3cwe2Shybh8QXXW/RR8xq4VBfB3r> , has acquired Sketchfab and ArtStation. \n\n\n\n\nArtists and studios use KitBash3D and Greyscalegorilla to access extensive libraries of 3D assets and materials, professional design and animation tools, educational resources, and workflow technology that is integrated directly into leading creative applications. Together, KitBash3D, Greyscalegorilla, Sketchfab, and ArtStation will support artists at every stage of the creative process from bringing ideas to life to sharing their work and building their careers.  \n\n\n\n\nThis community is central to what makes Sketchfab great and as part of KitBash we will continue to create opportunities for artists to come together, collaborate, share and learn. There are no changes to how you access or use Sketchfab and your portfolios, models, embeds, and existing workflows will continue to operate as they do today. \n\n\n\n\nCheck out the full announcement over on the Sketchfab blog <https://r.email1.sketchfab.com/mk/cl/f/sh/28xHLtxYQ507ZoT1Mhqg9PmctcGTH5GcyY/y2Hbvg3QQUT7> . \n\n\n\n\nWe’re grateful to the artists and creators who have shaped Sketchfab over the years, and we look forward to this next chapter with KitBash.\n\n\n\n\nThe Sketchfab Team\n\n <https://r.email1.sketchfab.com/mk/cl/f/sh/28xHLtxYQ50dkP8A8F3IfsvDKWYKr26iPa/CpSvKdYPj8cJ>  \t­ \t\n <https://r.email1.sketchfab.com/mk/cl/f/sh/28xHLtxYQ519uznItmFvCM3nlQqCQywnqc/cRbpwne0GUIN>  \t­ \t\n <https://r.email1.sketchfab.com/mk/cl/f/sh/28xHLtxYQ51g5aSRfJSXipCOCL840vmtHe/_UZgKs0p1JiH>  \t­ \t\n <https://r.email1.sketchfab.com/mk/cl/f/sh/28xHLtxYQ52CGB7aQqfAFIKydFPvascyig/9DmKPmTmW_PE>  \t­ \t\n <https://r.email1.sketchfab.com/mk/cl/f/sh/28xHLtxYQ52iQlmjCNrmllTZ49hnApT49i/l-Rar_TVz0zV>  \t­ \t\n <https://r.email1.sketchfab.com/mk/cl/f/sh/28xHLtxYQ53EbMRrxv4PIEc9V3zekmJ9ak/KkNPqv3bk4Vd>  \t\n\nKitBash LLC, 8605 Santa Monica Blvd, PMB 90726, West Hollywood, CA 90069\n\nThis email was sent to phish.me.again@gmail.com because you are a registered Sketchfab user.\n\nUnsubscribe <https://r.email1.sketchfab.com/mk/un/v2/sh/28xHBT2yvSJzuehxiGJZ29kezBMn13WMhW/mubkNlY3CsNK>     Manage Preferences <https://r.email1.sketchfab.com/mk/cl/f/sh/8qyleR3u7gYC13mijrxuDZh2ga6B0qvTLkI/f1AauvaJ06Fg>     Terms of Use <https://r.email1.sketchfab.com/mk/cl/f/sh/8qyleR3u7gaKqnAaw941He0V7gVwFHsXnMY/nZ0VNbig2UDN>     Privacy Policy <https://r.email1.sketchfab.com/mk/cl/f/sh/8qyleR3u7gcTgWYT8QA8LiJxYmvhTipcEyo/rRRgxJOZsHDc>     Website <https://r.email1.sketchfab.com/mk/cl/f/sh/8qyleR3u7gecWFwLKhGFPmdPztLSi9mggb4/hKGIvvzXW-ba> \n\n <https://r.email1.sketchfab.com/mk/cl/f/sh/8qyleR3u7gglLzKDWyMMTqwsQzlDwajl8DK/7vYJxoNZwD9i>  \t\n\n©2026, KitBash LLC. All rights reserved."
+}

@@ -1,0 +1,44 @@
+{
+  "file": "phish_20.eml",
+  "ground_truth": "phishing",
+  "headers": {
+    "from": "Tikitaka <noreply@trent11-27c37.firebaseapp.com>",
+    "to": "phishing@pot",
+    "subject": "Wir haben eine Überraschung auf Ihrem Konto hinterlassen... 🎁",
+    "date": "Thu, 26 Feb 2026 22:49:09 +0000",
+    "return_path": "noreply@trent11-27c37.firebaseapp.com",
+    "reply_to": "no-reply@example.com",
+    "from_domain": "trent11-27c37.firebaseapp.com",
+    "return_path_domain": "trent11-27c37.firebaseapp.com",
+    "from_vs_return_path_mismatch": false,
+    "from_vs_reply_to_mismatch": true
+  },
+  "auth": {
+    "spf": "pass",
+    "dkim": "pass",
+    "dmarc": "permerror",
+    "raw": [
+      "spf=pass (sender IP is 209.85.210.71) smtp.mailfrom=trent11-27c37.firebaseapp.com; dkim=pass (signature was verified) header.d=firebaseapp.com;dmarc=permerror action=none header.from=trent11-27c37.firebaseapp.com;compauth=pass reason=111",
+      "Pass (protection.outlook.com: domain of trent11-27c37.firebaseapp.com designates 209.85.210.71 as permitted sender) receiver=protection.outlook.com; client-ip=209.85.210.71; helo=mail-ot1-f71.google.com; pr=C"
+    ]
+  },
+  "relays": {
+    "hop_count": 5,
+    "public_ips": [
+      "209.85.210.71"
+    ],
+    "received_chain": [
+      "by mail-ot1-f71.google.com with SMTP id 46e09a7af769-7d4c3d9dd70so59912186a34.1        for <phishing@pot>; Sat, 28 Feb 2026 02:29:52 -0800 (PST)",
+      "from mail-ot1-f71.google.com (209.85.210.71) by AM1PEPF000252DC.mail.protection.outlook.com (10.167.16.54) with Microsoft SMTP Server (version=TLS1_3, cipher=TLS_AES_256_GCM_SHA384) id 15.20.9654.16 via Frontend Transport; Sat, 28 Feb 2026 10:29:52 +0000",
+      "from AM1PEPF000252DC.eurprd07.prod.outlook.com (2603:10a6:20b:5da:cafe::34) by AS4P192CA0012.outlook.office365.com (2603:10a6:20b:5da::20) with Microsoft SMTP Server (version=TLS1_3, cipher=TLS_AES_256_GCM_SHA384) id 15.20.9654.16 via Frontend Transport; Sat, 28 Feb 2026 10:29:52 +0000",
+      "from AS4P192CA0012.EURP192.PROD.OUTLOOK.COM (2603:10a6:20b:5da::20) by SA1PR10MB7663.namprd10.prod.outlook.com (2603:10b6:806:38e::16) with Microsoft SMTP Server (version=TLS1_2, cipher=TLS_ECDHE_RSA_WITH_AES_256_GCM_SHA384) id 15.20.9654.14; Sat, 28 Feb 2026 10:29:53 +0000",
+      "from SA1PR10MB7663.namprd10.prod.outlook.com (::1) by MW4PR10MB5749.namprd10.prod.outlook.com with HTTPS; Sat, 28 Feb 2026 10:29:55 +0000"
+    ]
+  },
+  "urls": [
+    "https://worldwidesupp.com/4trpoe46721UARfV966ErZV0BSA0jrbv0WGqH4",
+    "https://worldwidesupp.com/6OhEIf46721BhFRX966QIDF0FSz0WIsr0rXeV4"
+  ],
+  "attachments": [],
+  "body_text_preview": "EXKLUSIVER VIP-ZUGANG: VERIFIZIERT\r\n\r\n\r\nTIKITAKA\r\n\r\n\r\n\r\n\r\nHERZLICHEN GLÜCKWUNSCH, SPIELER\r\n\r\nDein Kontostatus wurde auf Elite-Level erhöht. Dein persönliches Bonuspaket  \r\nsteht zur Auszahlung bereit.\r\n\r\n\r\n\r\n\r\n\r\nGESAMTGUTHABEN VERFÜGBAR\r\n\r\n€ 50.000,00\r\n\r\n+ 200 ROYAL SPINS\r\n\r\n\r\n\r\nVERIFIZIERUNG: 85% ABGESCHLOSSEN\r\n\r\n\r\n\r\n\r\n\r\nAls ausgewählter VIP-Gast bei TikiTaka hast du sofort Anspruch auf unser  \r\nexklusivstes Willkommensangebot. Keine versteckten Gebühren, keine  \r\nEinzahlung bei der Registrierung erforderlich.\r\n\r\n\r\nMEIN GUTHABEN ANFORDERN ➔\r\n\r\n\r\n⚠️ DIESER LINK LÄUFT HEUTE AB\r\n\r\n\r\n\r\n\r\n\r\n✔ Schnelle Auszahlungen\r\n\r\n✔ 24/7 VIP-Support\r\n\r\n✔ Krypto & Banküberweisung\r\n\r\n\r\n\r\n\r\n\r\nMöchten Sie keine Nachrichten und Promotionen mehr erhalten? Abmelden"
+}

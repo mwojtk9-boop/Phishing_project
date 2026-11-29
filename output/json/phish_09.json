@@ -1,0 +1,48 @@
+{
+  "file": "phish_09.eml",
+  "ground_truth": "phishing",
+  "headers": {
+    "from": "Rate Kick Home <l422xyao1llw@crown.smarthouseer.co>",
+    "to": "phishing@pot",
+    "subject": "Your Neighbors Are Saving on Home Insurance – Join Them!",
+    "date": "Tue, 03 Feb 2026 00:50:48 +0000",
+    "return_path": "27yqtq2x4pm9@crown.smarthouseer.co",
+    "reply_to": "",
+    "from_domain": "crown.smarthouseer.co",
+    "return_path_domain": "crown.smarthouseer.co",
+    "from_vs_return_path_mismatch": false,
+    "from_vs_reply_to_mismatch": false
+  },
+  "auth": {
+    "spf": "pass",
+    "dkim": "none",
+    "dmarc": "pass",
+    "raw": [
+      "spf=pass (sender IP is 40.107.44.94) smtp.mailfrom=crown.smarthouseer.co; dkim=none (message not signed) header.d=none;dmarc=pass action=none header.from=crown.smarthouseer.co;compauth=pass reason=100",
+      "Pass (protection.outlook.com: domain of crown.smarthouseer.co designates 40.107.44.94 as permitted sender) receiver=protection.outlook.com; client-ip=40.107.44.94; helo=SEYPR02CU001.outbound.protection.outlook.com; pr=C",
+      "Fail (protection.outlook.com: domain of crown.smarthouseer.co does not designate 184.107.178.50 as permitted sender) receiver=protection.outlook.com; client-ip=184.107.178.50; helo=crown.smarthouseer.co;"
+    ]
+  },
+  "relays": {
+    "hop_count": 7,
+    "public_ips": [
+      "184.107.178.50",
+      "40.107.44.94"
+    ],
+    "received_chain": [
+      "from crown.smarthouseer.co (184.107.178.50) by TY2PEPF0000AB83.mail.protection.outlook.com (10.167.253.4) with Microsoft SMTP Server (version=TLS1_2, cipher=TLS_ECDHE_RSA_WITH_AES_256_GCM_SHA384) id 15.20.9587.10 via Frontend Transport; Tue, 3 Feb 2026 00:50:49 +0000",
+      "from TY2PEPF0000AB83.apcprd03.prod.outlook.com (2603:1096:300:5a:cafe::9a) by PS2PR02CA0068.outlook.office365.com (2603:1096:300:5a::32) with Microsoft SMTP Server (version=TLS1_3, cipher=TLS_AES_256_GCM_SHA384) id 15.20.9564.16 via Frontend Transport; Tue, 3 Feb 2026 00:50:46 +0000",
+      "from PS2PR02CA0068.apcprd02.prod.outlook.com (2603:1096:300:5a::32) by TYPPR02MB8769.apcprd02.prod.outlook.com (2603:1096:405:2c0::8) with Microsoft SMTP Server (version=TLS1_2, cipher=TLS_ECDHE_RSA_WITH_AES_256_GCM_SHA384) id 15.20.9564.16; Tue, 3 Feb 2026 00:50:50 +0000",
+      "from SEYPR02CU001.outbound.protection.outlook.com (40.107.44.94) by DS3PEPF000099E1.mail.protection.outlook.com (10.167.17.196) with Microsoft SMTP Server (version=TLS1_3, cipher=TLS_AES_256_GCM_SHA384) id 15.20.9587.10 via Frontend Transport; Tue, 3 Feb 2026 00:50:56 +0000",
+      "from DS3PEPF000099E1.namprd04.prod.outlook.com (2603:10b6:610:ef:cafe::a3) by CH0P220CA0018.outlook.office365.com (2603:10b6:610:ef::30) with Microsoft SMTP Server (version=TLS1_3, cipher=TLS_AES_256_GCM_SHA384) id 15.20.9564.16 via Frontend Transport; Tue, 3 Feb 2026 00:50:50 +0000",
+      "from CH0P220CA0018.NAMP220.PROD.OUTLOOK.COM (2603:10b6:610:ef::30) by LV0PR10MB997614.namprd10.prod.outlook.com (2603:10b6:408:33d::15) with Microsoft SMTP Server (version=TLS1_2, cipher=TLS_ECDHE_RSA_WITH_AES_256_GCM_SHA384) id 15.20.9564.16; Tue, 3 Feb 2026 00:50:56 +0000",
+      "from LV0PR10MB997614.namprd10.prod.outlook.com (::1) by MW4PR10MB5749.namprd10.prod.outlook.com with HTTPS; Tue, 3 Feb 2026 00:50:58 +0000"
+    ]
+  },
+  "urls": [
+    "https://crown.smarthouseer.co/4zHCbz2332yNMj260pogfxgwquc551ZJMIUSBEXJSQWVQ26NAON11720b9",
+    "https://crown.smarthouseer.co/5TpoPo2332XWrb260jysyneculj551SOKNXUZVADWADYS26ALIG11720f9"
+  ],
+  "attachments": [],
+  "body_text_preview": "Compare Rates in Minutes\nCompare Rates in Minutes\nMany homeowners are surprised to find out how much they can save just by comparing insurance quotes. RateKick make it easy.\nAnswer a few questions and see competitive offers from top home insurance companies.\nCheck Your Home Insurance Rates\nThis is a marketing message. If you no longer wish to receive messages from us, please\nclick here\nto unsubscribe.\nYou may also write to us at: 157 Yesler Way, Ste 400, Seattle, WA 98104"
+}

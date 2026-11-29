@@ -1,0 +1,54 @@
+{
+  "file": "phish_50.eml",
+  "ground_truth": "phishing",
+  "headers": {
+    "from": "Cointracker <cointracker@email.salonized.com>",
+    "to": "phishing@pot",
+    "subject": "RE: It's Annual Rewards Day !",
+    "date": "Sat, 25 Nov 2023 04:47:38 +0000",
+    "return_path": "bounce+130bbd.4046be-phishing@pot=hotmail.com@email.salonized.com",
+    "reply_to": "Cointracker <sudoku212@outlook.fr>",
+    "from_domain": "email.salonized.com",
+    "return_path_domain": "",
+    "from_vs_return_path_mismatch": false,
+    "from_vs_reply_to_mismatch": true
+  },
+  "auth": {
+    "spf": "pass",
+    "dkim": "pass",
+    "dmarc": "pass",
+    "raw": [
+      "spf=pass (sender IP is 69.72.41.27) smtp.mailfrom=email.salonized.com; dkim=pass (signature was verified) header.d=email.salonized.com;dmarc=pass action=none header.from=email.salonized.com;compauth=pass reason=100",
+      "Pass (protection.outlook.com: domain of email.salonized.com designates 69.72.41.27 as permitted sender) receiver=protection.outlook.com; client-ip=69.72.41.27; helo=m41-27.mailgun.net; pr=C"
+    ]
+  },
+  "relays": {
+    "hop_count": 5,
+    "public_ips": [
+      "69.72.41.27"
+    ],
+    "received_chain": [
+      "from <unknown> (<unknown> []) by cf2346b7a37d with HTTP id 65617c6a2a31ac89f6f13744; Sat, 25 Nov 2023 04:47:38 GMT",
+      "from m41-27.mailgun.net (69.72.41.27) by VI1EUR06FT057.mail.protection.outlook.com (10.13.6.165) with Microsoft SMTP Server (version=TLS1_2, cipher=TLS_ECDHE_RSA_WITH_AES_256_GCM_SHA384) id 15.20.7046.15 via Frontend Transport; Sat, 25 Nov 2023 04:47:38 +0000",
+      "from VI1EUR06FT057.eop-eur06.prod.protection.outlook.com (2603:10a6:d10:95:cafe::f0) by FR3P281CA0145.outlook.office365.com (2603:10a6:d10:95::8) with Microsoft SMTP Server (version=TLS1_2, cipher=TLS_ECDHE_RSA_WITH_AES_256_GCM_SHA384) id 15.20.7046.16 via Frontend Transport; Sat, 25 Nov 2023 04:47:38 +0000",
+      "from FR3P281CA0145.DEUP281.PROD.OUTLOOK.COM (2603:10a6:d10:95::8) by BL3P223MB0082.NAMP223.PROD.OUTLOOK.COM (2603:10b6:208:34f::7) with Microsoft SMTP Server (version=TLS1_2, cipher=TLS_ECDHE_RSA_WITH_AES_256_GCM_SHA384) id 15.20.7025.24; Sat, 25 Nov 2023 04:47:39 +0000",
+      "from BL3P223MB0082.NAMP223.PROD.OUTLOOK.COM (2603:10b6:208:34f::7) by LV3P223MB0968.NAMP223.PROD.OUTLOOK.COM with HTTPS; Sat, 25 Nov 2023 04:47:40 +0000"
+    ]
+  },
+  "urls": [
+    "http://tutorcruncher.com",
+    "https://login.cointracker.io/u/email-verification?ticket=p07AtjtjSXL8TGEl9uxBGFmMkSWxXYkh#",
+    "https://secure.tutorcruncher.com/",
+    "https://u30897028.ct.sendgrid.net/ls/click?upn=5e8pkuLLOVey2yXMU-2FBnBrQ7aM8Wld7FYjKBScoJhUT3-2B-2B4e5yDN0nh95XNj1nsC9TPf_YdCLMySP4kmMY-2Ba7kRYiTn4CQgtPhHTpTnhgUidRkj4RBPyVMV-2FwHyoBcYrClD82SthyDW5W8xTuZCigwW7iziC-2FP7-2FVxcvh8Z8z6yJn0gJAzdIOx-2BXUSjgWOqb-2Fl9jBBu-2BOq5hWjLe6TB3zaaetV8vRr-2BKdpVf2GDIpsfyII-2B9EBZgQfX6Jb-2B7om8Jxlxd2Uq26XDuONmpLgwyUK1d-2FTQ-3D-3D"
+  ],
+  "attachments": [
+    {
+      "filename": "Appointment.ics",
+      "content_type": "text/calendar",
+      "size_bytes": 679,
+      "sha256": "658ef7702cabad78f2921b6942579f0bcc583b660f1c4618f8c43ea9e0e7eb78",
+      "saved_path": "/home/user/phishing-project/output/attachments/phish_50/Appointment.ics"
+    }
+  ],
+  "body_text_preview": "Please use a HTML enabled email client to view this message."
+}

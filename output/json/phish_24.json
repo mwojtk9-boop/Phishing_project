@@ -1,0 +1,44 @@
+{
+  "file": "phish_24.eml",
+  "ground_truth": "phishing",
+  "headers": {
+    "from": "Deutsche Bahn <phishing@pot>, Deutsche Bahn <service@stayfriends.de>",
+    "to": "phishing@pot",
+    "subject": "phishing@pot, herzlichen Glückwunsch! Sie wurden ausgewählt!",
+    "date": "Wed, 18 Dec 2024 09:02:14 +0000",
+    "return_path": "service@stayfriends.de",
+    "reply_to": "",
+    "from_domain": "",
+    "return_path_domain": "stayfriends.de",
+    "from_vs_return_path_mismatch": false,
+    "from_vs_reply_to_mismatch": false
+  },
+  "auth": {
+    "spf": "fail",
+    "dkim": "none",
+    "dmarc": "none",
+    "raw": [
+      "spf=fail (sender IP is 45.132.19.208) smtp.mailfrom=stayfriends.de; dkim=none (message not signed) header.d=none;dmarc=none action=none header.from=stayfriends.de;",
+      "Fail (protection.outlook.com: domain of stayfriends.de does not designate 45.132.19.208 as permitted sender) receiver=protection.outlook.com; client-ip=45.132.19.208; helo=mwx.com;"
+    ]
+  },
+  "relays": {
+    "hop_count": 4,
+    "public_ips": [
+      "45.132.19.208"
+    ],
+    "received_chain": [
+      "from mwx.com (45.132.19.208) by DB1PEPF000509E2.mail.protection.outlook.com (10.167.242.52) with Microsoft SMTP Server id 15.20.8251.15 via Frontend Transport; Wed, 18 Dec 2024 09:03:21 +0000",
+      "from DB1PEPF000509E2.eurprd03.prod.outlook.com (2603:10a6:10:3c3:cafe::ae) by DUZPR01CA0013.outlook.office365.com (2603:10a6:10:3c3::6) with Microsoft SMTP Server (version=TLS1_3, cipher=TLS_AES_256_GCM_SHA384) id 15.20.8251.23 via Frontend Transport; Wed, 18 Dec 2024 09:03:21 +0000",
+      "from DUZPR01CA0013.eurprd01.prod.exchangelabs.com (2603:10a6:10:3c3::6) by SA6PR02MB10480.namprd02.prod.outlook.com (2603:10b6:806:402::19) with Microsoft SMTP Server (version=TLS1_2, cipher=TLS_ECDHE_RSA_WITH_AES_256_GCM_SHA384) id 15.20.8272.13; Wed, 18 Dec 2024 09:03:22 +0000",
+      "from SA6PR02MB10480.namprd02.prod.outlook.com (::1) by SN6PR02MB4112.namprd02.prod.outlook.com with HTTPS; Wed, 18 Dec 2024 09:03:23 +0000"
+    ]
+  },
+  "urls": [
+    "http://nyooase.clientmagic.de/R2g0b0ZtWXN6dElpK0FZbGtpT2hwRUNlWTU5N2V1dEdhK2dDLzRkTUJwbDErQVVjM3dtWHJIdEdNOUFVZkZuNEozVXRiMU94SnVXbjFUeVdKRTRnM1E9PQ__",
+    "https://homerchandising.com/?a=8616&oc=21925&c=58106&m=3&s1=",
+    "https://whispeechless.com/?a=8616&oc=21925&c=58105&m=3&s1="
+  ],
+  "attachments": [],
+  "body_text_preview": "Deutsche Bahn\nDeutsche Bahn\nIst diese E-Mail nicht richtig lesbar? Hier geht es\nzur Online Version »\nHallo phishing@pot,\nherzlichen Glückwunsch! Sie wurden ausgewählt!\nMit etwas Glück können Sie einen\nGutschein für die Deutsche Bahn  \n\t\t\tim Wert von\n100 Euro\ngewinnen!!\nSie können den Gutschein Europaweit nutzen.\nBitte bestätigen Sie nur noch Ihre Angaben:\nIhre Angaben:\nVorname:\nphishing@pot\nMailer:\nphishing@pot\nWir wünschen Ihnen eine gute Reise!\nJetzt mitmachen!\nIf you no longer wish to receive these emails, you may unsubscribe by clicking\nhere"
+}

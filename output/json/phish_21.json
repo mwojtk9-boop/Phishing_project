@@ -1,0 +1,44 @@
+{
+  "file": "phish_21.eml",
+  "ground_truth": "phishing",
+  "headers": {
+    "from": "bericht van de Gamma <𝘀𝘂𝗽𝗽𝗼𝗿𝘁@𝗚𝗮𝗺𝗺𝗮.𝗻𝗹>",
+    "to": "phishing@pot",
+    "subject": "Vraag nu uw gratis Brandveiligheidsset aan!",
+    "date": "Thu, 29 Jan 2026 13:49:50 +0000",
+    "return_path": "info@guwu.live",
+    "reply_to": "",
+    "from_domain": "𝗚𝗮𝗺𝗺𝗮.𝗻𝗹",
+    "return_path_domain": "guwu.live",
+    "from_vs_return_path_mismatch": true,
+    "from_vs_reply_to_mismatch": false
+  },
+  "auth": {
+    "spf": "temperror",
+    "dkim": "fail",
+    "dmarc": "fail",
+    "raw": [
+      "spf=temperror (sender IP is 5.135.42.43) smtp.mailfrom=guwu.live; dkim=fail (no key for signature) header.d=gamma.nl;dmarc=fail action=quarantine header.from=𝗚𝗮𝗺𝗺𝗮.𝗻𝗹;compauth=fail reason=000",
+      "TempError (protection.outlook.com: error in processing during lookup of guwu.live: DNS Timeout)"
+    ]
+  },
+  "relays": {
+    "hop_count": 4,
+    "public_ips": [
+      "5.135.42.43"
+    ],
+    "received_chain": [
+      "from site181.edu (5.135.42.43) by MN1PEPF0000F0E5.mail.protection.outlook.com (10.167.242.43) with Microsoft SMTP Server id 15.20.9564.3 via Frontend Transport; Thu, 29 Jan 2026 13:50:05 +0000",
+      "from MN1PEPF0000F0E5.namprd04.prod.outlook.com (2603:10b6:208:234:cafe::62) by MN2PR16CA0043.outlook.office365.com (2603:10b6:208:234::12) with Microsoft SMTP Server (version=TLS1_3, cipher=TLS_AES_256_GCM_SHA384) id 15.20.9564.10 via Frontend Transport; Thu, 29 Jan 2026 13:50:05 +0000",
+      "from MN2PR16CA0043.namprd16.prod.outlook.com (2603:10b6:208:234::12) by IA3PR10MB7996.namprd10.prod.outlook.com (2603:10b6:208:506::7) with Microsoft SMTP Server (version=TLS1_2, cipher=TLS_ECDHE_RSA_WITH_AES_256_GCM_SHA384) id 15.20.9564.7; Thu, 29 Jan 2026 13:50:07 +0000",
+      "from IA3PR10MB7996.namprd10.prod.outlook.com (::1) by MW4PR10MB5749.namprd10.prod.outlook.com with HTTPS; Thu, 29 Jan 2026 13:50:13 +0000"
+    ]
+  },
+  "urls": [
+    "http://emailservicesnetau.com/4jrzdf925WgXM93dzbaxduagn19EBQPFBNVXIQRLSM127587SNCV93r1",
+    "http://emailservicesnetau.com/4pECaY925LAOp93mlcpzksxpm19RQMWORCBROXURIG127587WWUE93p1",
+    "http://emailservicesnetau.com/6jbrzh925NeqW93trzwzfayzb19DRZYJPQUXRCPANU127587OHJE93e1"
+  ],
+  "attachments": [],
+  "body_text_preview": "Gratis Brandveiligheidsset Aanbieding\nVraag nu uw gratis Brandveiligheidsset aan!\nGeachte Gamma-lid,\nIn het kader van onze inzet voor uw veiligheid en welzijn bieden wij al onze gewaardeerde leden in  een\ngratis Brandveiligheidsset\naan. Dit pakket bevat een schuimblusser, een blusdeken, een EHBO-koffer en zowel rook- als CO-melders — alles wat u nodig heeft om uw gezin te beschermen.\nHoe kunt u uw gratis pakket aanvragen:\nLog in op uw\nGamma-account\n.\nGa naar het gedeelte \"Aanbiedingen\".\nKlik op de knop \"Gratis Brandveiligheidsset aanvragen\" en bevestig uw gegevens.\nPakket nu aanvragen\nAls u vragen heeft, kunt u contact opnemen met ons ondersteuningsteam via\nsupport@Gamma.nl\nof ons bellen op\n+31 65 59 48 68 322\n.\nGamma(Centraal Beheer), Voor een veilige rit in Nederland.\nAls u geen verdere e-mails wilt ontvangen, klik dan\nhier\n."
+}

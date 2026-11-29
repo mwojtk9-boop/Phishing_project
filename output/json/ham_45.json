@@ -1,0 +1,44 @@
+{
+  "file": "ham_45.eml",
+  "ground_truth": "ham",
+  "headers": {
+    "from": "\"John P. Looney\" <valen@tuatha.org>",
+    "to": "Irish LUG list <ilug@linux.ie>",
+    "subject": "[ILUG] cups question",
+    "date": "Tue, 08 Oct 2002 14:27:40 +0100",
+    "return_path": "<ilug-admin@linux.ie>",
+    "reply_to": "ilug@linux.ie",
+    "from_domain": "tuatha.org",
+    "return_path_domain": "linux.ie",
+    "from_vs_return_path_mismatch": true,
+    "from_vs_reply_to_mismatch": true
+  },
+  "auth": {
+    "spf": "none",
+    "dkim": "none",
+    "dmarc": "none",
+    "raw": []
+  },
+  "relays": {
+    "hop_count": 7,
+    "public_ips": [
+      "193.120.171.2",
+      "193.120.171.3",
+      "194.125.145.45"
+    ],
+    "received_chain": [
+      "from john by barney with local (Exim 3.35 #1 (Debian)) id    17yuOi-0006Yc-00 for <ilug@linux.ie>; Tue, 08 Oct 2002 14:27:40 +0100",
+      "from barney (fw.jinny.ie [193.120.171.2]) by homer.jinny.ie    (Postfix) with ESMTP id 505297FC46 for <ilug@linux.ie>; Tue,    8 Oct 2002 14:27:39 +0100 (IST)",
+      "from homer.jinny.ie (homer.jinny.ie [193.120.171.3]) by    lugh.tuatha.org (Postfix) with ESMTP id 7F96E340A2 for <ilug@linux.ie>;    Tue,  8 Oct 2002 14:27:40 +0100 (IST)",
+      "from lugh.tuatha.org (localhost [127.0.0.1]) by lugh.tuatha.org    (Postfix) with ESMTP id 13280341E1; Tue,  8 Oct 2002 14:28:11 +0100 (IST)",
+      "from lugh.tuatha.org (postfix@lugh.tuatha.org [194.125.145.45])    by dogma.slashnull.org (8.11.6/8.11.6) with ESMTP id g98DRQK17284 for    <zzzz-ilug@spamassassin.taint.org>; Tue, 8 Oct 2002 14:27:26 +0100",
+      "from jalapeno [127.0.0.1]\tby localhost with IMAP (fetchmail-5.9.0)\tfor zzzz@localhost (single-drop); Tue, 08 Oct 2002 14:39:36 +0100 (IST)",
+      "from localhost (jalapeno [127.0.0.1])\tby spamassassin.taint.org (Postfix) with ESMTP id 8E9EA16F1E\tfor <zzzz@localhost>; Tue,  8 Oct 2002 14:39:36 +0100 (IST)"
+    ]
+  },
+  "urls": [
+    "http://www.linux.ie/mailman/listinfo/ilug"
+  ],
+  "attachments": [],
+  "body_text_preview": "I seem to be having a little trouble with it. My printers.conf is:\n\n<DefaultPrinter lp>\nInfo Hp4050\nLocation locals\nDeviceURI ipp://192.168.2.90:9100/\nState Idle\nAccepting Yes\nJobSheets none none\nQuotaPeriod 0\nPageLimit 0\nKLimit 0\n</Printer>\n\n and cupds uses that to make a printcap of:\n\nlp:\n\n Sounds dodgy to me. If someone has an example printers.conf/printcap for\na JetDirect printer, I'd appreciate it if they sent it on.\n\nJohn\n\n-- \nIrish Linux Users' Group: ilug@linux.ie\nhttp://www.linux.ie/mailman/listinfo/ilug for (un)subscription information.\nList maintainer: listmaster@linux.ie"
+}

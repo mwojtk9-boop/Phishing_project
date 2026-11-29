@@ -1,0 +1,52 @@
+{
+  "file": "phish_12.eml",
+  "ground_truth": "phishing",
+  "headers": {
+    "from": "\"🌟 Viagra/Cialis-0,36$/0,54$\" <ex.pharmacy.online8@hotmail.com>",
+    "to": "Undisclosed recipients:;",
+    "subject": "Alert: New Message Arrived",
+    "date": "Thu, 01 Aug 2024 03:51:47 +0200",
+    "return_path": "ex.pharmacy.online8@hotmail.com",
+    "reply_to": "",
+    "from_domain": "hotmail.com",
+    "return_path_domain": "hotmail.com",
+    "from_vs_return_path_mismatch": false,
+    "from_vs_reply_to_mismatch": false
+  },
+  "auth": {
+    "spf": "fail",
+    "dkim": "none",
+    "dmarc": "fail",
+    "raw": [
+      "spf=fail (sender IP is 119.235.210.178) smtp.mailfrom=hotmail.com; dkim=none (message not signed) header.d=none;dmarc=fail action=none header.from=hotmail.com;compauth=fail reason=001",
+      "Fail (protection.outlook.com: domain of hotmail.com does not designate 119.235.210.178 as permitted sender) receiver=protection.outlook.com; client-ip=119.235.210.178; helo=hotmail.com;"
+    ]
+  },
+  "relays": {
+    "hop_count": 11,
+    "public_ips": [
+      "75.250.169.192",
+      "207.145.133.75",
+      "57.166.241.18",
+      "119.235.210.178"
+    ],
+    "received_chain": [
+      "from smtp-server1.cfdenselr.com [75.250.169.192] by smtp18.yenddx.com with SMTP; Thu, 01 Aug 2024 03:51:47 +0200",
+      "from mtu67.syds.piswix.net ([Thu, 01 Aug 2024 04:10:08 +0200])\tby smtp.doneohx.com with LOCAL; Thu, 01 Aug 2024 04:10:08 +0200",
+      "from [207.145.133.75] by public.micromail.com.au with SMTP; Thu, 01 Aug 2024 04:22:25 +0200",
+      "from unknown (HELO smtp.endend.nl) (Thu, 01 Aug 2024 04:35:23 +0200)\tby mts.locks.grgtween.net with SMTP; Thu, 01 Aug 2024 04:35:23 +0200",
+      "from [57.166.241.18] by asx121.turbo-inline.com with ASMTP; Thu, 01 Aug 2024 04:43:46 +0200",
+      "from hotmail.com (119.235.210.178) by CH3PEPF0000000B.mail.protection.outlook.com (10.167.244.38) with Microsoft SMTP Server id 15.20.7828.19 via Frontend Transport; Thu, 1 Aug 2024 03:00:57 +0000",
+      "from CH3PEPF0000000B.namprd04.prod.outlook.com (2603:10b6:610:33:cafe::87) by CH0PR08CA0029.outlook.office365.com (2603:10b6:610:33::34) with Microsoft SMTP Server (version=TLS1_2, cipher=TLS_ECDHE_RSA_WITH_AES_256_GCM_SHA384) id 15.20.7784.35 via Frontend Transport; Thu, 1 Aug 2024 03:01:21 +0000",
+      "from CH0PR08CA0029.namprd08.prod.outlook.com (2603:10b6:610:33::34) by MW5PR84MB1843.NAMPRD84.PROD.OUTLOOK.COM (2603:10b6:303:1c5::8) with Microsoft SMTP Server (version=TLS1_2, cipher=TLS_ECDHE_RSA_WITH_AES_256_GCM_SHA384) id 15.20.7807.27; Thu, 1 Aug 2024 03:01:22 +0000",
+      "from MW5PR84MB1843.NAMPRD84.PROD.OUTLOOK.COM (2603:10b6:a03:338:cafe::98) by SJ0PR03CA0164.outlook.office365.com (2603:10b6:a03:338::19) with Microsoft SMTP Server (version=TLS1_2, cipher=TLS_ECDHE_RSA_WITH_AES_256_GCM_SHA384) id 15.20.7784.34 via Frontend Transport; Thu, 1 Aug 2024 03:01:24 +0000",
+      "from SJ0PR03CA0164.namprd03.prod.outlook.com (2603:10b6:a03:338::19) by SJ1P223MB0508.NAMP223.PROD.OUTLOOK.COM (2603:10b6:a03:459::6) with Microsoft SMTP Server (version=TLS1_2, cipher=TLS_ECDHE_RSA_WITH_AES_256_GCM_SHA384) id 15.20.7828.22; Thu, 1 Aug 2024 03:01:24 +0000",
+      "from SJ1P223MB0508.NAMP223.PROD.OUTLOOK.COM (::1) by LV3P223MB0968.NAMP223.PROD.OUTLOOK.COM with HTTPS; Thu, 1 Aug 2024 03:01:25 +0000"
+    ]
+  },
+  "urls": [
+    "http://zcweight.com/f.html"
+  ],
+  "attachments": [],
+  "body_text_preview": "SALE\nSave 5-10% at Express Pharmacy\nDear customer, here is the price of our drugs with coupon:\nMedication\nPrice:\nCialis\n$0.54 / pill\nViagra\n$0.36 / pill\nLevitra\n$0.99 / pill\nFemale Viagra\n$0.76 / pill\nAntibiotics/Anti-Depressant/Allergies/Acne\nAnd other medications\nVisit website\nYes, I want a 5-10% discount\nNo\n© 2024 Express Pharmacy. All rights reserved."
+}

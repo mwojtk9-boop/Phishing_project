@@ -1,0 +1,49 @@
+{
+  "file": "phish_43.eml",
+  "ground_truth": "phishing",
+  "headers": {
+    "from": "E-Receipt Confirmation <w3.premium@w3.fusionenergycanada.ca>",
+    "to": "no-reply09312121-emails@immanuelschool.ca",
+    "subject": "Your Norton Order Confirmation for Order #NP09312186721",
+    "date": "Thu, 10 Apr 2025 21:33:28 +0700",
+    "return_path": "w3.premium@w3.fusionenergycanada.ca",
+    "reply_to": "",
+    "from_domain": "w3.fusionenergycanada.ca",
+    "return_path_domain": "w3.fusionenergycanada.ca",
+    "from_vs_return_path_mismatch": false,
+    "from_vs_reply_to_mismatch": false
+  },
+  "auth": {
+    "spf": "pass",
+    "dkim": "pass",
+    "dmarc": "pass",
+    "raw": [
+      "spf=pass (sender IP is 209.85.167.49) smtp.mailfrom=w3.fusionenergycanada.ca; dkim=pass (signature was verified) header.d=w3.fusionenergycanada.ca;dmarc=pass action=none header.from=w3.fusionenergycanada.ca;compauth=pass reason=100",
+      "Pass (protection.outlook.com: domain of w3.fusionenergycanada.ca designates 209.85.167.49 as permitted sender) receiver=protection.outlook.com; client-ip=209.85.167.49; helo=mail-lf1-f49.google.com; pr=C"
+    ]
+  },
+  "relays": {
+    "hop_count": 5,
+    "public_ips": [
+      "209.85.167.49"
+    ],
+    "received_chain": [
+      "by mail-lf1-f49.google.com with SMTP id 2adb3069b0e04-54298ec925bso1332315e87.3        for <phishing@pot>; Thu, 10 Apr 2025 07:33:43 -0700 (PDT)",
+      "from mail-lf1-f49.google.com (209.85.167.49) by CY4PEPF0000FCC4.mail.protection.outlook.com (10.167.242.106) with Microsoft SMTP Server (version=TLS1_3, cipher=TLS_AES_256_GCM_SHA384) id 15.20.8632.13 via Frontend Transport; Thu, 10 Apr 2025 14:33:43 +0000",
+      "from CY4PEPF0000FCC4.namprd03.prod.outlook.com (2603:10b6:5:80:cafe::99) by DM6PR08CA0008.outlook.office365.com (2603:10b6:5:80::21) with Microsoft SMTP Server (version=TLS1_3, cipher=TLS_AES_256_GCM_SHA384) id 15.20.8632.24 via Frontend Transport; Thu, 10 Apr 2025 14:33:43 +0000",
+      "from DM6PR08CA0008.namprd08.prod.outlook.com (2603:10b6:5:80::21) by LV8PR20MB7291.namprd20.prod.outlook.com (2603:10b6:408:232::18) with Microsoft SMTP Server (version=TLS1_2, cipher=TLS_ECDHE_RSA_WITH_AES_256_GCM_SHA384) id 15.20.8606.34; Thu, 10 Apr 2025 14:33:43 +0000",
+      "from LV8PR20MB7291.namprd20.prod.outlook.com (2603:10b6:408:232::18) by SN7PR20MB5311.namprd20.prod.outlook.com with HTTPS; Thu, 10 Apr 2025 14:33:45 +0000"
+    ]
+  },
+  "urls": [],
+  "attachments": [
+    {
+      "filename": "INVTRXID351627453.docx",
+      "content_type": "application/vnd.openxmlformats-officedocument.wordprocessingml.document",
+      "size_bytes": 15273,
+      "sha256": "18c295840642ecb775b1268d8ce353ed88f2a7b784c77231e4bf80a9bb216273",
+      "saved_path": "/home/user/phishing-project/output/attachments/phish_43/INVTRXID351627453.docx"
+    }
+  ],
+  "body_text_preview": "*Hello Valued Customer,*\n\nWe’re writing to confirm that your Norton Ultimate Plus subscription has\nbeen successfully renewed. Please find the details of your membership below:\n\n*Invoice Number:* #NP09312145621\n*Date:* April 10, 2025\n\n*Subscription Details:*\n\n   - *Plan:* Ultimate Plus (1 Year)\n   - *Devices Covered:* 5 (Windows / macOS / iOS / Android)\n   - *Next Renewal Date:* April 10, 2026\n\n*Payment Summary:*\n\n   - *Total Amount:* $299.99 USD\n   - *Payment Method:* Direct Bank Transfer\n   - *Status:* Processed Successfully\n\n*Support Contact:*\n📞 +1 843-602-3984\n\nThank you for continuing to trust Norton for your digital protection.\n\n*© 2025 Gen Digital Inc.* – All rights reserved."
+}

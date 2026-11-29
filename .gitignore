@@ -1,0 +1,20 @@
+# Środowisko Pythona
+.venv/
+__pycache__/
+*.pyc
+
+# Sekrety i klucze API (VirusTotal, MISP, OpenAI itp.)
+.env
+
+# Ciężkie surowe zbiory i potencjalnie złośliwe załączniki
+data/raw/
+data/spam/
+data/phishing_modern/
+data/ham/
+output/attachments/
+
+# Pliki tymczasowe i systemowe
+*.tar.bz2
+*.zip
+*.iso
+.DS_Store

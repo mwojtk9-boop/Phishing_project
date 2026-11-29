@@ -1,0 +1,42 @@
+{
+  "file": "phish_29.eml",
+  "ground_truth": "phishing",
+  "headers": {
+    "from": "khan Faizullah <travel@tedulous.com>",
+    "to": "phishing@pot",
+    "subject": "Bom dia",
+    "date": "Sun, 04 Aug 2024 12:46:20 +0100",
+    "return_path": "purchase-travel@tedulous.com",
+    "reply_to": "faizulliah_68@yahoo.com",
+    "from_domain": "tedulous.com",
+    "return_path_domain": "tedulous.com",
+    "from_vs_return_path_mismatch": false,
+    "from_vs_reply_to_mismatch": true
+  },
+  "auth": {
+    "spf": "pass",
+    "dkim": "none",
+    "dmarc": "pass",
+    "raw": [
+      "spf=pass (sender IP is 124.217.246.87) smtp.mailfrom=tedulous.com; dkim=none (message not signed) header.d=none;dmarc=pass action=none header.from=tedulous.com;compauth=pass reason=100",
+      "Pass (protection.outlook.com: domain of tedulous.com designates 124.217.246.87 as permitted sender) receiver=protection.outlook.com; client-ip=124.217.246.87; helo=mail.tedulous.com; pr=C"
+    ]
+  },
+  "relays": {
+    "hop_count": 5,
+    "public_ips": [
+      "197.210.227.218",
+      "124.217.246.87"
+    ],
+    "received_chain": [
+      "from [197.210.227.218] (port=11131)\tby xof2JtsvZy with esmtpsa  (TLS1.2) tls TLS_ECDHE_RSA_WITH_AES_256_GCM_SHA384\t(Exim 4.96.2)\t(envelope-from <purchase-travel@tedulous.com>)\tid 1saZgn-0006WW-2S\tfor phishing@pot;\tSun, 04 Aug 2024 19:46:18 +0800",
+      "from mail.tedulous.com (124.217.246.87) by BN2PEPF000044A9.mail.protection.outlook.com (10.167.243.103) with Microsoft SMTP Server (version=TLS1_2, cipher=TLS_ECDHE_RSA_WITH_AES_256_GCM_SHA384) id 15.20.7849.8 via Frontend Transport; Sun, 4 Aug 2024 11:46:22 +0000",
+      "from BN2PEPF000044A9.namprd04.prod.outlook.com (2603:10b6:208:2c2:cafe::fa) by BL1PR13CA0411.outlook.office365.com (2603:10b6:208:2c2::26) with Microsoft SMTP Server (version=TLS1_2, cipher=TLS_ECDHE_RSA_WITH_AES_256_GCM_SHA384) id 15.20.7849.7 via Frontend Transport; Sun, 4 Aug 2024 11:46:23 +0000",
+      "from BL1PR13CA0411.namprd13.prod.outlook.com (2603:10b6:208:2c2::26) by MN0P223MB0535.NAMP223.PROD.OUTLOOK.COM (2603:10b6:208:3c5::15) with Microsoft SMTP Server (version=TLS1_2, cipher=TLS_ECDHE_RSA_WITH_AES_256_GCM_SHA384) id 15.20.7828.25; Sun, 4 Aug 2024 11:46:23 +0000",
+      "from MN0P223MB0535.NAMP223.PROD.OUTLOOK.COM (::1) by LV3P223MB0968.NAMP223.PROD.OUTLOOK.COM with HTTPS; Sun, 4 Aug 2024 11:46:24 +0000"
+    ]
+  },
+  "urls": [],
+  "attachments": [],
+  "body_text_preview": "Atenção: Prezado,\nIsto é para notificá-lo de que todos os esforços para contatá-lo, mas todos os esforços foram infrutíferos. Enviei e-mails também, mas nenhuma confirmação; Estou escrevendo para notificá-lo do relatório progressivo referente aos seus fundos não reclamados seguindo as diretrizes das observações iniciais do Diretor-Geral na coletiva de imprensa sobre a COVID-19 - segunda-feira, julho de 2024.\nFomos instruídos pelas Nações Unidas e pelo Governo dos Estados Unidos a liberar todos os fundos não reclamados/cartões ATM aos beneficiários para conter a recessão devido ao surto do Coronavírus \"COVID-19\".\nTodos os nossos esforços para liberar seus fundos não reclamados para sua conta bancária foram infrutíferos. Várias tentativas foram feitas pelo nosso departamento de cartões ATM para autorizar seu cartão conforme as instruções, mas a restauração do sistema não foi concluída com sucesso. Foi uma grande surpresa receber uma carta de autorização esta manhã dando permissão para a \nSra. Amy Barthel reivindicar seus fundos, a carta identificou a Sra. Amy Barthel como seus parentes, declararam que você morreu meses atrás como resultado do Coronavírus \"Covid-19\" e você a autorizou a receber seus fundos de pagamento de compensação avaliados em US$ 5,5 milhões.\nPor gentileza, mas urgentemente, confirme a autenticidade da carta de autorização enviada por seu parente, como você pode ver abaixo os detalhes bancários que ela enviou para a transferência de fundos para evitar remeter seus fundos para uma pessoa errada, e por favor nos atualize com sua conta bancária atual onde você deseja receber os fundos imediatamente.\nEndereço do banco: 9724 BAY SIDE CT... SPRING HILL FL 34608\nEndereço residencial: 13527 NW 147TH AVE ALACHUA FL 32615\nNome do titular da conta: AMY BARTHEL\nNúmero da conta: 76875994746\nNúmeros de roteamento: UD5653\nID do usuário da conta on-line: VP167\nSenha de acesso on-line: 71104.\nPor favor, se você foi a pessoa que enviou esta Sra. Amy Barthel para vir e reivindicar seu fundo, gentilmente reconfirme suas informações para nós\n1) Nome completo:..................\n2) Endereço residencial:...............\n3) Ocupação e cargo:...........\n4) País:...................\n5) Telefone direto e número de celular:..............\n6) Idade e estado civil:............\n7) Uma cópia do seu passaporte, carteira de motorista OU carteira de identidade:\nPor favor, trate este assunto como extremamente urgente e responda o mais breve possível.\nAtenciosamente;\nDr. Khan Faizullah\nDiretor-gerente\nFundo Monetário Internacional"
+}

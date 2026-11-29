@@ -1,0 +1,56 @@
+{
+  "file": "phish_42.eml",
+  "ground_truth": "phishing",
+  "headers": {
+    "from": "Jennifer Aguirre <jennifer.aguirremz@ugelilo.moqueguaeduca.edu.pe>",
+    "to": "phishing@pot",
+    "subject": "Invitación: Confirmation Notice for Receipt LNHH78398 vie 7 nov 2025 11:35pm (GMT-5) (phishing@pot-f-p@hotmail.com)",
+    "date": "Fri, 07 Nov 2025 16:35:14 +0000",
+    "return_path": "jennifer.aguirremz@ugelilo.moqueguaeduca.edu.pe",
+    "reply_to": "Jennifer Aguirre <jennifer.aguirremz@ugelilo.moqueguaeduca.edu.pe>",
+    "from_domain": "ugelilo.moqueguaeduca.edu.pe",
+    "return_path_domain": "ugelilo.moqueguaeduca.edu.pe",
+    "from_vs_return_path_mismatch": false,
+    "from_vs_reply_to_mismatch": false
+  },
+  "auth": {
+    "spf": "none",
+    "dkim": "pass",
+    "dmarc": "none",
+    "raw": [
+      "spf=none (sender IP is 209.85.219.74) smtp.mailfrom=ugelilo.moqueguaeduca.edu.pe; dkim=pass (signature was verified) header.d=google.com;dkim=pass (signature was verified) header.d=ugelilo-moqueguaeduca-edu-pe.20230601.gappssmtp.com;dmarc=none action=none header.from=ugelilo.moqueguaeduca.edu.pe;",
+      "None (protection.outlook.com: ugelilo.moqueguaeduca.edu.pe does not designate permitted sender hosts)"
+    ]
+  },
+  "relays": {
+    "hop_count": 5,
+    "public_ips": [
+      "209.85.219.74"
+    ],
+    "received_chain": [
+      "by mail-qv1-f74.google.com with SMTP id 6a1803df08f44-87bf4ed75beso23618166d6.3        for <phishing@pot>; Fri, 07 Nov 2025 08:35:14 -0800 (PST)",
+      "from mail-qv1-f74.google.com (209.85.219.74) by DS3PEPF0000C37F.mail.protection.outlook.com (10.167.23.9) with Microsoft SMTP Server (version=TLS1_3, cipher=TLS_AES_256_GCM_SHA384) id 15.20.9298.6 via Frontend Transport; Fri, 7 Nov 2025 16:35:14 +0000",
+      "from DS3PEPF0000C37F.namprd04.prod.outlook.com (2603:10b6:610:74:cafe::f2) by CH0PR04CA0065.outlook.office365.com (2603:10b6:610:74::10) with Microsoft SMTP Server (version=TLS1_3, cipher=TLS_AES_256_GCM_SHA384) id 15.20.9298.13 via Frontend Transport; Fri, 7 Nov 2025 16:35:11 +0000",
+      "from CH0PR04CA0065.namprd04.prod.outlook.com (2603:10b6:610:74::10) by CO1PR10MB4772.namprd10.prod.outlook.com (2603:10b6:303:94::11) with Microsoft SMTP Server (version=TLS1_2, cipher=TLS_ECDHE_RSA_WITH_AES_256_GCM_SHA384) id 15.20.9298.12; Fri, 7 Nov 2025 16:35:15 +0000",
+      "from CO1PR10MB4772.namprd10.prod.outlook.com (::1) by MW4PR10MB5749.namprd10.prod.outlook.com with HTTPS; Fri, 7 Nov 2025 16:35:16 +0000"
+    ]
+  },
+  "urls": [
+    "https://calendar.google.com/calendar/",
+    "https://calendar.google.com/calendar/event?action=RESPOND&eid=Y21VVFhyNXN2UTQ4VEw0TUp3Y3VPdDJnY0wgcm9kcmlnby1mLXBAaG90bWFpbC5jb20&rst=1&tok=NDcjamVubmlmZXIuYWd1aXJyZW16QHVnZWxpbG8ubW9xdWVndWFlZHVjYS5lZHUucGUyNjU1MjkyZDk0YzI2ODNmZWZiYzM2NGU2N2ZlZGJjNmRhYTk4NWI5&ctz=America%2FLima&hl=es_419&es=0",
+    "https://calendar.google.com/calendar/event?action=RESPOND&eid=Y21VVFhyNXN2UTQ4VEw0TUp3Y3VPdDJnY0wgcm9kcmlnby1mLXBAaG90bWFpbC5jb20&rst=2&tok=NDcjamVubmlmZXIuYWd1aXJyZW16QHVnZWxpbG8ubW9xdWVndWFlZHVjYS5lZHUucGUyNjU1MjkyZDk0YzI2ODNmZWZiYzM2NGU2N2ZlZGJjNmRhYTk4NWI5&ctz=America%2FLima&hl=es_419&es=0",
+    "https://calendar.google.com/calendar/event?action=RESPOND&eid=Y21VVFhyNXN2UTQ4VEw0TUp3Y3VPdDJnY0wgcm9kcmlnby1mLXBAaG90bWFpbC5jb20&rst=3&tok=NDcjamVubmlmZXIuYWd1aXJyZW16QHVnZWxpbG8ubW9xdWVndWFlZHVjYS5lZHUucGUyNjU1MjkyZDk0YzI2ODNmZWZiYzM2NGU2N2ZlZGJjNmRhYTk4NWI5&ctz=America%2FLima&hl=es_419&es=0",
+    "https://calendar.google.com/calendar/event?action=VIEW&eid=Y21VVFhyNXN2UTQ4VEw0TUp3Y3VPdDJnY0wgcm9kcmlnby1mLXBAaG90bWFpbC5jb20&tok=NDcjamVubmlmZXIuYWd1aXJyZW16QHVnZWxpbG8ubW9xdWVndWFlZHVjYS5lZHUucGUyNjU1MjkyZDk0YzI2ODNmZWZiYzM2NGU2N2ZlZGJjNmRhYTk4NWI5&ctz=America%2FLima&hl=es_419&es=0",
+    "https://support.google.com/calendar/answer/37135#forwarding"
+  ],
+  "attachments": [
+    {
+      "filename": "invite.ics",
+      "content_type": "application/ics",
+      "size_bytes": 1932,
+      "sha256": "efbec98065f13c21fb3bb36e767556fab3820713cf287813d0981820050a7eed",
+      "saved_path": "/home/user/phishing-project/output/attachments/phish_42/invite.ics"
+    }
+  ],
+  "body_text_preview": "Confirmation Notice for Receipt LNHH78398\r\nviernes 7 nov 2025 ⋅ 11:35pm\r\nHora estándar de Perú\r\n\r\n\r\n\r\nReceipt date:- Friday, 07 November 2025Receipt no:- LNHH78398HI0586Customer  \r\nHotline: +1 (805) 670-2199Coverage remains intact.Hello,This is a reminder  \r\nthat your Premium Membership is set for automatic renewal. An amount of  \r\n$427.55 will be debited within 24 hours.Receipt Copy for Your AccountItem:  \r\nPlus AntivirusTenure: 48 MonthsAmount: $ 427.55Registered ID:  \r\nAT2I6YPWMembership ID: 20495328-ea22-4e34-9933-40e92a42cca9For help,  \r\ncontact 859 489-9247. Replies to this email are not  \r\nmonitored.Cordially,,Norton Life Lock PC SupportAccounts head: Ona  \r\nSeebergerContact Hours: 6 AM to 6 PMCustomer Help Number 859  \r\n489-9247Address: 48 Four Season Ln Trumbull Ct 6611 USACopyright &copy;2025  \r\nNorton Life Lock PC Support, All rights reserved.\r\n\r\nOrganizador\r\nJennifer Aguirre\r\njennifer.aguirremz@ugelilo.moqueguaeduca.edu.pe\r\n\r\nResponder por rodrigo-f-p@hotmail.com y ver más detalles  \r\nhttps://calendar.google.com/calendar/event?action=VIEW&eid=Y21VVFhyNXN2UTQ4VEw0TUp3Y3VPdDJnY0wgcm9kcmlnby1mLXBAaG90bWFpbC5jb20&tok=NDcjamVubmlmZXIuYWd1aXJyZW16QHVnZWxpbG8ubW9xdWVndWFlZHVjYS5lZHUucGUyNjU1MjkyZDk0YzI2ODNmZWZiYzM2NGU2N2ZlZGJjNmRhYTk4NWI5&ctz=America%2FLima&hl=es_419&es=0\r\nTu asistencia es opcional.\r\n\r\n~~//~~\r\nInvitación de Calendario de Google: https://calendar.google.com/calendar/\r\n\r\nRecibiste este correo electrónico porque figuras entre los asistentes al  \r\nevento.\r\n\r\nSi reenvías esta invitación, los destinatarios podrán enviar una respuesta  \r\nal organizador, ser agregados a la lista de invitados, invitar a otras  \r\npersonas independientemente del estado de su propia invitación o modificar  \r\ntu confirmación de asistencia.\r\n\r\nMás información https://support.google.com/calendar/answer/37135#forwarding"
+}

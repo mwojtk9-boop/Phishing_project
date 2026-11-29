@@ -1,0 +1,40 @@
+{
+  "file": "ham_16.eml",
+  "ground_truth": "ham",
+  "headers": {
+    "from": "Luis Villa <louie@ximian.com>",
+    "to": "fork@spamassassin.taint.org",
+    "subject": "Re: Slaughter in the Name of God",
+    "date": "Tue, 17 Sep 2002 13:36:49 -0400",
+    "return_path": "<fork-admin@xent.com>",
+    "reply_to": "",
+    "from_domain": "ximian.com",
+    "return_path_domain": "xent.com",
+    "from_vs_return_path_mismatch": true,
+    "from_vs_reply_to_mismatch": false
+  },
+  "auth": {
+    "spf": "none",
+    "dkim": "none",
+    "dmarc": "none",
+    "raw": []
+  },
+  "relays": {
+    "hop_count": 6,
+    "public_ips": [
+      "141.154.95.125",
+      "64.161.22.236"
+    ],
+    "received_chain": [
+      "(from louie@localhost) by towel.boston.ximian.com    (8.11.6/8.11.6) id g8HHaok02484 for fork@xent.com; Tue, 17 Sep 2002    13:36:50 -0400",
+      "from towel.boston.ximian.com (gateway.ximian.com    [141.154.95.125]) by xent.com (Postfix) with ESMTP id 7BBA729409F for    <fork@xent.com>; Tue, 17 Sep 2002 10:33:37 -0700 (PDT)",
+      "from lair.xent.com (localhost [127.0.0.1]) by xent.com (Postfix)    with ESMTP id 2C8212940E8; Tue, 17 Sep 2002 10:34:05 -0700 (PDT)",
+      "from xent.com ([64.161.22.236]) by dogma.slashnull.org    (8.11.6/8.11.6) with ESMTP id g8HHbbC20660 for <jm@jmason.org>;    Tue, 17 Sep 2002 18:37:37 +0100",
+      "from jalapeno [127.0.0.1]\tby localhost with IMAP (fetchmail-5.9.0)\tfor jm@localhost (single-drop); Tue, 17 Sep 2002 18:42:39 +0100 (IST)",
+      "from localhost (jalapeno [127.0.0.1])\tby jmason.org (Postfix) with ESMTP id 6B71216F03\tfor <jm@localhost>; Tue, 17 Sep 2002 18:42:39 +0100 (IST)"
+    ]
+  },
+  "urls": [],
+  "attachments": [],
+  "body_text_preview": "On Tue, 2002-09-17 at 12:50, Justin Mason wrote:\n> What about Tibetan Buddhism BTW?  They seem like an awfully nice bunch\n> of chaps (and chapesses).\n\nThey were the ruling class of a feudal, farming society for quite some\ntime; I believe there were more than a few issues there. Certainly, not\neveryone in Tibet is as excited about the Dalai Lama as Hollywood\nappears to be. [Not that the Chinese are much better rights-wise, but\nthey've actually built roads and such, which led to the creation of\nmerchant classes and the like that never existed under the Tibetans.]\n\nLuis"
+}

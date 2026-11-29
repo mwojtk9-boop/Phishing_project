@@ -1,0 +1,45 @@
+{
+  "file": "phish_32.eml",
+  "ground_truth": "phishing",
+  "headers": {
+    "from": "\"Daniel Kroll ( FTX )\" <claims-cxqoz@cpms.iceapple.tech>",
+    "to": "phishing@pot",
+    "subject": "Case Success: Your Assets Are Approved",
+    "date": "Thu, 21 Sep 2023 13:29:29 +0000",
+    "return_path": "0100018ab7ee66af-7f1a3dc2-c6f1-4049-8f2f-8028c87043d8-000000@bojs.iceapple.tech",
+    "reply_to": "",
+    "from_domain": "cpms.iceapple.tech",
+    "return_path_domain": "bojs.iceapple.tech",
+    "from_vs_return_path_mismatch": true,
+    "from_vs_reply_to_mismatch": false
+  },
+  "auth": {
+    "spf": "pass",
+    "dkim": "pass",
+    "dmarc": "bestguesspass",
+    "raw": [
+      "spf=pass (sender IP is 54.240.8.23) smtp.mailfrom=bojs.iceapple.tech; dkim=pass (signature was verified) header.d=amazonses.com;dmarc=bestguesspass action=none header.from=cpms.iceapple.tech;compauth=pass reason=109",
+      "Pass (protection.outlook.com: domain of bojs.iceapple.tech designates 54.240.8.23 as permitted sender) receiver=protection.outlook.com; client-ip=54.240.8.23; helo=a8-23.smtp-out.amazonses.com; pr=C"
+    ]
+  },
+  "relays": {
+    "hop_count": 4,
+    "public_ips": [
+      "54.240.8.23",
+      "100.127.140.93"
+    ],
+    "received_chain": [
+      "from a8-23.smtp-out.amazonses.com (54.240.8.23) by AM7EUR03FT036.mail.protection.outlook.com (100.127.140.93) with Microsoft SMTP Server (version=TLS1_2, cipher=TLS_ECDHE_RSA_WITH_AES_256_GCM_SHA384) id 15.20.6813.20 via Frontend Transport; Thu, 21 Sep 2023 13:29:29 +0000",
+      "from AM7EUR03FT036.eop-EUR03.prod.protection.outlook.com (2603:10a6:20b:46d:cafe::6e) by AS9P194CA0020.outlook.office365.com (2603:10a6:20b:46d::20) with Microsoft SMTP Server (version=TLS1_2, cipher=TLS_ECDHE_RSA_WITH_AES_256_GCM_SHA384) id 15.20.6792.29 via Frontend Transport; Thu, 21 Sep 2023 13:29:29 +0000",
+      "from AS9P194CA0020.EURP194.PROD.OUTLOOK.COM (2603:10a6:20b:46d::20) by DS7PR19MB4389.namprd19.prod.outlook.com (2603:10b6:5:2d3::6) with Microsoft SMTP Server (version=TLS1_2, cipher=TLS_ECDHE_RSA_WITH_AES_256_GCM_SHA384) id 15.20.6792.28; Thu, 21 Sep 2023 13:29:29 +0000",
+      "from DS7PR19MB4389.namprd19.prod.outlook.com (2603:10b6:5:2d3::6) by DM4PR19MB6317.namprd19.prod.outlook.com with HTTPS; Thu, 21 Sep 2023 13:29:32 +0000"
+    ]
+  },
+  "urls": [
+    "https://generalpaulochagas.com.br/b",
+    "https://oxfambelgique.be/sites/default/files/2022-08/In%C3%A9galit%C3%A9s%20de%20Carbone%202030%20FR.pdf",
+    "https://www.lesechos.fr/industrie-services/automobile/la-start-up-francaise-hopium-devisse-apres-son-placement-en-redressement-judiciaire-1964213"
+  ],
+  "attachments": [],
+  "body_text_preview": "Withdrawals are now available\n\n\nDear customer,\n\n\nYou have been identified as an eligible client to begin \nwithdrawing digital assets from your FTX account.\n\n\nWithdrawals will be processed in USD-C, matching the balance of \ndigital assets you have in your Wallet account at the moment the \nplatform paused. You now have the option to withdraw to an \nexternal ERC-20 wallet by simply clicking the 'Withdraw Now' \nbutton below.\n\n\nYour Wallet account's balance has been calculated based on the \ndigital assets held when the platform paused.\nIf you initiated any trades, transfers, or withdrawal requests \nafter the platform pause, you can review the updated details in \nthe 'Transaction History' section on your account dashboard.\n\n\nPlease note that, due to the high volume of requests, withdrawals \nmay take 90 days or more to process once submitted. FTX will \nprocess withdrawals as quickly as possible while maintaining \nsecurity protocols. You can check the status of your withdrawal \nrequest in the Transaction History section of your FTX account \ndashboard page upon connecting an ERC-20 wallet. Additionally, \nwithdrawals are subject to any applicable third-party transaction \nfees and/or withdrawal fees, which are based on transaction \nprocessing costs and may be adjusted from time to time based on \nmarket conditions, as set forth in the FTX Terms of Service.\n\n \n\nWithdraw Now ( https://generalpaulochagas.com.br/b )\n\n\nWe appreciate your understanding and cooperation in following \nthis process. If you have any questions or need further \nclarification, our customer support team is ready to assist you. \nThank you for your attention to this matter.\n\n\nBest regards,\n\n\nFTX.\n\n\nFTX EU Ltd (ex.K-DNA Financial Services Ltd) is a company \nauthorized and regulated by the Cyprus Securities and Exchange \nCommission (license no. 273/15) with Registered Office at 23 \nSpyrou Kyprianou Protopapas Building 3rd floor 4001, Limassol, \nCyprus\n\n\n\n\n\n\n\n\n\n\n\nNous vivons une époque d'inégalités extrêmes. Il est encore temps \nde remettre les « privilèges carbone » en question. C’est ce qui \nressort du dernier rapport Oxfam  « Les inégalités des émissions \nen 2030 » \n( https://oxfambelgique.be/sites/default/files/2022-08/In%C3%A9galit%C3%A9s%20de%20Carbone%202030%20FR.pdf ) \n.\nUn fondateur qui s'éclipse, une direction resserrée, et de \nnouvelles suppressions de postes : Hopium, la jeune pousse qui \nambitionnait de lancer une berline carburant à l'hydrogène, \npoursuit son combat pour la survie après  son placement en \nredressement judiciaire \n( https://www.lesechos.fr/industrie-services/automobile/la-start-up-francaise-hopium-devisse-apres-son-placement-en-redressement-judiciaire-1964213 ) \n en juillet dernier."
+}

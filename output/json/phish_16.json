@@ -1,0 +1,43 @@
+{
+  "file": "phish_16.eml",
+  "ground_truth": "phishing",
+  "headers": {
+    "from": "NunaWave Health <NEW_OFFRE_1_26212@monkey21.de-nofisa.cloud>",
+    "to": "<>",
+    "subject": "Join the NunaWave Movement for Better Health!",
+    "date": "Tue, 02 Apr 2024 07:23:11 +0000",
+    "return_path": "NEW_OFFRE_1_26212@monkey21.de-nofisa.cloud",
+    "reply_to": "",
+    "from_domain": "monkey21.de-nofisa.cloud",
+    "return_path_domain": "monkey21.de-nofisa.cloud",
+    "from_vs_return_path_mismatch": false,
+    "from_vs_reply_to_mismatch": false
+  },
+  "auth": {
+    "spf": "pass",
+    "dkim": "none",
+    "dmarc": "bestguesspass",
+    "raw": [
+      "spf=pass (sender IP is 40.107.8.134) smtp.mailfrom=monkey21.de-nofisa.cloud; dkim=none (message not signed) header.d=none;dmarc=bestguesspass action=none header.from=monkey21.de-nofisa.cloud;compauth=pass reason=109",
+      "Pass (protection.outlook.com: domain of monkey21.de-nofisa.cloud designates 40.107.8.134 as permitted sender) receiver=protection.outlook.com; client-ip=40.107.8.134; helo=EUR04-VI1-obe.outbound.protection.outlook.com; pr=C"
+    ]
+  },
+  "relays": {
+    "hop_count": 4,
+    "public_ips": [
+      "40.107.8.134"
+    ],
+    "received_chain": [
+      "from EUR04-VI1-obe.outbound.protection.outlook.com (40.107.8.134) by DM6NAM12FT071.mail.protection.outlook.com (10.13.179.129) with Microsoft SMTP Server (version=TLS1_2, cipher=TLS_ECDHE_RSA_WITH_AES_256_GCM_SHA384) id 15.20.7452.25 via Frontend Transport; Tue, 2 Apr 2024 07:24:15 +0000",
+      "from DM6NAM12FT071.eop-nam12.prod.protection.outlook.com (2603:10b6:5:3bb:cafe::13) by DS7PR03CA0073.outlook.office365.com (2603:10b6:5:3bb::18) with Microsoft SMTP Server (version=TLS1_2, cipher=TLS_ECDHE_RSA_WITH_AES_256_GCM_SHA384) id 15.20.7409.46 via Frontend Transport; Tue, 2 Apr 2024 07:24:15 +0000",
+      "from DS7PR03CA0073.namprd03.prod.outlook.com (2603:10b6:5:3bb::18) by LV8P223MBphishing@pot3.NAMP223.PROD.OUTLOOK.COM (2603:10b6:408:1ce::17) with Microsoft SMTP Server (version=TLS1_2, cipher=TLS_ECDHE_RSA_WITH_AES_256_GCM_SHA384) id 15.20.7409.46; Tue, 2 Apr 2024 07:24:16 +0000",
+      "from LV8P223MBphishing@pot3.NAMP223.PROD.OUTLOOK.COM (2603:10b6:408:1ce::17) by EA2P223MB0955.NAMP223.PROD.OUTLOOK.COM with HTTPS; Tue, 2 Apr 2024 07:24:17 +0000"
+    ]
+  },
+  "urls": [
+    "https://storage.googleapis.com/ahouf/algonquincollege.html#4KIqHm3464XrHe106fsumeapxnk257QOSBJPGMPZJFXNA28RAZP1243013Q9",
+    "https://storage.googleapis.com/ahouf/algonquincollege.html#5moKCP3464Sxvg106oypmnzxoqq257XYGCAOGZWYVMIWJ28SFVM1243013e9"
+  ],
+  "attachments": [],
+  "body_text_preview": "Experience Wellness with NunaWave Health Solutions!\nunsbscribe"
+}

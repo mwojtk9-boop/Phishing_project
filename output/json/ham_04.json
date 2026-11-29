@@ -1,0 +1,40 @@
+{
+  "file": "ham_04.eml",
+  "ground_truth": "ham",
+  "headers": {
+    "from": "\"Mr. FoRK\" <fork_list@hotmail.com>",
+    "to": "FoRK <fork@spamassassin.taint.org>",
+    "subject": "Re: Goodbye Global Warming",
+    "date": "Mon, 23 Sep 2002 17:38:08 -0700",
+    "return_path": "<fork-admin@xent.com>",
+    "reply_to": "",
+    "from_domain": "hotmail.com",
+    "return_path_domain": "xent.com",
+    "from_vs_return_path_mismatch": true,
+    "from_vs_reply_to_mismatch": false
+  },
+  "auth": {
+    "spf": "none",
+    "dkim": "none",
+    "dmarc": "none",
+    "raw": []
+  },
+  "relays": {
+    "hop_count": 6,
+    "public_ips": [
+      "64.4.22.93",
+      "64.161.22.236"
+    ],
+    "received_chain": [
+      "from mail pickup service by hotmail.com with Microsoft SMTPSVC;    Mon, 23 Sep 2002 17:33:23 -0700",
+      "from hotmail.com (dav36.law15.hotmail.com [64.4.22.93]) by    xent.com (Postfix) with ESMTP id 2307929422D for <fork@xent.com>;    Mon, 23 Sep 2002 17:29:44 -0700 (PDT)",
+      "from lair.xent.com (localhost [127.0.0.1]) by xent.com (Postfix)    with ESMTP id 91FC7294230; Mon, 23 Sep 2002 17:30:08 -0700 (PDT)",
+      "from xent.com ([64.161.22.236]) by dogma.slashnull.org    (8.11.6/8.11.6) with ESMTP id g8O0irC13647 for <jm@jmason.org>;    Tue, 24 Sep 2002 01:44:54 +0100",
+      "from jalapeno [127.0.0.1]\tby localhost with IMAP (fetchmail-5.9.0)\tfor jm@localhost (single-drop); Tue, 24 Sep 2002 10:48:51 +0100 (IST)",
+      "from localhost (jalapeno [127.0.0.1])\tby jmason.org (Postfix) with ESMTP id AEA8F16F03\tfor <jm@localhost>; Tue, 24 Sep 2002 10:48:51 +0100 (IST)"
+    ]
+  },
+  "urls": [],
+  "attachments": [],
+  "body_text_preview": "Of the three lying politicians, which liar would you take?\n\n----- Original Message ----- \nFrom: \"John Hall\" <johnhall@evergo.net>\nTo: \"FoRK\" <fork@spamassassin.taint.org>\nSent: Monday, September 23, 2002 2:23 PM\nSubject: RE: Goodbye Global Warming\n\n\n> \"I did not have sex with that woman.\"\n> \n> > -----Original Message-----\n> > From: fork-admin@xent.com [mailto:fork-admin@xent.com] On Behalf Of\n> Mr.\n> > FoRK\n> > Sent: Monday, September 23, 2002 2:12 PM\n> > To: FoRK\n> > Subject: Re: Goodbye Global Warming\n> > \n> > \n> > ----- Original Message -----\n> > From: \"John Hall\" <johnhall@evergo.net>\n> > \n> > > A Green once said that if the Spotted Owl hadn't existed they\n> > > would have had to invent it.\n> > A Republican once said \"I am not a crook\".\n>"
+}

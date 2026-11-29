@@ -1,0 +1,47 @@
+{
+  "file": "phish_26.eml",
+  "ground_truth": "phishing",
+  "headers": {
+    "from": "phishing@pot",
+    "to": "\"phish.me.again@gmail.com\" <Phish.me.again@gmail.com>",
+    "subject": "Fw: I wish to aggressive talk:) My excellent Attractive.",
+    "date": "Mon, 01 May 2023 17:37:14 +0000",
+    "return_path": "phish.me.again+caf_=phishing@pot=hotmail.com@gmail.com",
+    "reply_to": "",
+    "from_domain": "pot",
+    "return_path_domain": "",
+    "from_vs_return_path_mismatch": false,
+    "from_vs_reply_to_mismatch": false
+  },
+  "auth": {
+    "spf": "pass",
+    "dkim": "pass",
+    "dmarc": "pass",
+    "raw": [
+      "spf=pass (sender IP is 209.85.222.49) smtp.mailfrom=gmail.com; dkim=pass (signature was verified) header.d=hotmail.com;dmarc=pass action=none header.from=hotmail.com;compauth=pass reason=100",
+      "Pass (protection.outlook.com: domain of gmail.com designates 209.85.222.49 as permitted sender) receiver=protection.outlook.com; client-ip=209.85.222.49; helo=mail-ua1-f49.google.com; pr=C",
+      "pass (google.com: domain of phishing@pot designates 2a01:111:f400:7e88::810 as permitted sender) client-ip=2a01:111:f400:7e88::810;"
+    ]
+  },
+  "relays": {
+    "hop_count": 9,
+    "public_ips": [
+      "05.01.10.37",
+      "209.85.222.49"
+    ],
+    "received_chain": [
+      "from SA0PR04MB7370.namprd04.prod.outlook.com ([fe80::db92:cf33:b50:9f7c]) by SA0PR04MB7370.namprd04.prod.outlook.com ([fe80::db92:cf33:b50:9f7c%3]) with mapi id 15.20.6340.030; Mon, 1 May 2023 17:37:15 +0000",
+      "from SA0PR04MB7370.namprd04.prod.outlook.com (2603:10b6:806:e5::23) by SA2PR04MB7642.namprd04.prod.outlook.com (2603:10b6:806:144::14) with Microsoft SMTP Server (version=TLS1_2, cipher=TLS_ECDHE_RSA_WITH_AES_256_GCM_SHA384) id 15.20.6340.29; Mon, 1 May 2023 17:37:15 +0000",
+      "from NAM10-DM6-obe.outbound.protection.outlook.com (mail-dm6nam10olkn20810.outbound.protection.outlook.com. [2a01:111:f400:7e88::810])        by mx.google.com with ESMTPS id g25-20020aa7c859000000b005048bdaa403si19184032edt.655.2023.05.01.10.37.16        for <Phish.me.again@gmail.com>        (version=TLS1_2 cipher=ECDHE-ECDSA-AES128-GCM-SHA256 bits=128/128);        Mon, 01 May 2023 10:37:16 -0700 (PDT)",
+      "by 2002:a59:cd47:0:b0:3b8:6e6:9345 with SMTP id z7csp80659vqw;        Mon, 1 May 2023 10:37:16 -0700 (PDT)",
+      "by mail-ua1-f49.google.com with SMTP id a1e0cc1a2514c-76d846a4b85so813472241.1        for <phishing@pot>; Mon, 01 May 2023 10:37:18 -0700 (PDT)",
+      "from mail-ua1-f49.google.com (209.85.222.49) by BN1NAM02FT040.mail.protection.outlook.com (10.13.2.151) with Microsoft SMTP Server (version=TLS1_2, cipher=TLS_ECDHE_RSA_WITH_AES_256_GCM_SHA384) id 15.20.6363.20 via Frontend Transport; Mon, 1 May 2023 17:37:18 +0000",
+      "from BN1NAM02FT040.eop-nam02.prod.protection.outlook.com (2603:10b6:408:ff:cafe::99) by BN9PR03CA0249.outlook.office365.com (2603:10b6:408:ff::14) with Microsoft SMTP Server (version=TLS1_2, cipher=TLS_ECDHE_RSA_WITH_AES_256_GCM_SHA384) id 15.20.6340.30 via Frontend Transport; Mon, 1 May 2023 17:37:18 +0000",
+      "from BN9PR03CA0249.namprd03.prod.outlook.com (2603:10b6:408:ff::14) by SA0PR19MB4173.namprd19.prod.outlook.com (2603:10b6:806:85::10) with Microsoft SMTP Server (version=TLS1_2, cipher=TLS_ECDHE_RSA_WITH_AES_256_GCM_SHA384) id 15.20.6363.19; Mon, 1 May 2023 17:37:18 +0000",
+      "from SA0PR19MB4173.namprd19.prod.outlook.com (2603:10b6:806:85::10) by MN0PR19MB6312.namprd19.prod.outlook.com with HTTPS; Mon, 1 May 2023 17:37:19 +0000"
+    ]
+  },
+  "urls": [],
+  "attachments": [],
+  "body_text_preview": "________________________________\nDe: Laura <contact@ciziu.com>\nEnviado: domingo, 30 de abril de 2023 00:00\nPara: phishing@pot <merciayanmact@hotmail.com>\nAssunto: I wish to aggressive talk:) My excellent Attractive.\n\nciao!\n\nat present Im searching for yummy male) Write to: lencinuckols321@gmail.com ,\n\nI'm going to send You my photo attach)\nTalk to you later"
+}

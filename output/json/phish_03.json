@@ -1,0 +1,49 @@
+{
+  "file": "phish_03.eml",
+  "ground_truth": "phishing",
+  "headers": {
+    "from": "Bath Savings <TSgBsjq@eaux.smedialy.com>",
+    "to": "phishing@pot",
+    "subject": "No Payments for 12 Months*",
+    "date": "Fri, 13 Feb 2026 21:24:07 +0000",
+    "return_path": "LXtwAozQ@eaux.smedialy.com",
+    "reply_to": "",
+    "from_domain": "eaux.smedialy.com",
+    "return_path_domain": "eaux.smedialy.com",
+    "from_vs_return_path_mismatch": false,
+    "from_vs_reply_to_mismatch": false
+  },
+  "auth": {
+    "spf": "pass",
+    "dkim": "pass",
+    "dmarc": "pass",
+    "raw": [
+      "spf=pass (sender IP is 52.102.171.62) smtp.mailfrom=eaux.smedialy.com; dkim=pass (signature was verified) header.d=Jas19904493.onmicrosoft.com;dmarc=pass action=none header.from=eaux.smedialy.com;compauth=pass reason=100",
+      "Pass (protection.outlook.com: domain of eaux.smedialy.com designates 52.102.171.62 as permitted sender) receiver=protection.outlook.com; client-ip=52.102.171.62; helo=TYDPR03CU002.outbound.protection.outlook.com; pr=C",
+      "Fail (protection.outlook.com: domain of eaux.smedialy.com does not designate 23.81.33.37 as permitted sender) receiver=protection.outlook.com; client-ip=23.81.33.37; helo=eaux.smedialy.com;"
+    ]
+  },
+  "relays": {
+    "hop_count": 7,
+    "public_ips": [
+      "23.81.33.37",
+      "52.102.171.62"
+    ],
+    "received_chain": [
+      "from eaux.smedialy.com (23.81.33.37) by SG2PEPF000B66CB.mail.protection.outlook.com (10.167.240.24) with Microsoft SMTP Server (version=TLS1_2, cipher=TLS_ECDHE_RSA_WITH_AES_256_GCM_SHA384) id 15.20.9611.8 via Frontend Transport; Sat, 14 Feb 2026 01:50:00 +0000",
+      "from SG2PEPF000B66CB.apcprd03.prod.outlook.com (2603:1096:4:1f7:cafe::f7) by SI1PR02CA0015.outlook.office365.com (2603:1096:4:1f7::18) with Microsoft SMTP Server (version=TLS1_3, cipher=TLS_AES_256_GCM_SHA384) id 15.20.9611.14 via Frontend Transport; Sat, 14 Feb 2026 01:49:58 +0000",
+      "from SI1PR02CA0015.apcprd02.prod.outlook.com (2603:1096:4:1f7::18) by OSNPR01MB7270.apcprd01.prod.exchangelabs.com (2603:1096:604:31c::8) with Microsoft SMTP Server (version=TLS1_2, cipher=TLS_ECDHE_RSA_WITH_AES_256_GCM_SHA384) id 15.20.9611.10; Sat, 14 Feb 2026 01:50:01 +0000",
+      "from TYDPR03CU002.outbound.protection.outlook.com (52.102.171.62) by AM3PEPF00009B9C.mail.protection.outlook.com (10.167.16.21) with Microsoft SMTP Server (version=TLS1_3, cipher=TLS_AES_256_GCM_SHA384) id 15.20.9611.8 via Frontend Transport; Sat, 14 Feb 2026 01:50:15 +0000",
+      "from AM3PEPF00009B9C.eurprd04.prod.outlook.com (2603:10a6:20b:659:cafe::fd) by AS4P189CA0052.outlook.office365.com (2603:10a6:20b:659::21) with Microsoft SMTP Server (version=TLS1_3, cipher=TLS_AES_256_GCM_SHA384) id 15.20.9611.14 via Frontend Transport; Sat, 14 Feb 2026 01:50:10 +0000",
+      "from AS4P189CA0052.EURP189.PROD.OUTLOOK.COM (2603:10a6:20b:659::21) by IA0PR10MB7545.namprd10.prod.outlook.com (2603:10b6:208:491::8) with Microsoft SMTP Server (version=TLS1_2, cipher=TLS_ECDHE_RSA_WITH_AES_256_GCM_SHA384) id 15.20.9611.14; Sat, 14 Feb 2026 01:50:16 +0000",
+      "from IA0PR10MB7545.namprd10.prod.outlook.com (::1) by MW4PR10MB5749.namprd10.prod.outlook.com with HTTPS; Sat, 14 Feb 2026 01:50:17 +0000"
+    ]
+  },
+  "urls": [
+    "https://eaux.smedialy.com/4AGAGW2560GINN259dpsxskkkel551KJJYBSBHBVRLKMM26VMXJ11951f9",
+    "https://eaux.smedialy.com/5pEbks2560mZTr259cvlhilsysx551YMWZAAEHTFXRGYH26ULIY11951h9",
+    "https://truspeed.io/jacuzzi/media/jbr_warranty_ra07jdc19dcjm41n2yyh1.pdf"
+  ],
+  "attachments": [],
+  "body_text_preview": "Template\nNo Payments for 12 Months*\n**Limited Lifetime Warranty\n*With purchase and installation of any complete bath/shower system from participating third-party Jacuzzi Bath Remodel dealer in your area (\"Dealer\"). Offer and options will vary by Dealer/location. Not combinable with other offers. Add’l terms apply. Subject to change. Expires December 27, 2026.\n†Financing offer available through third-party lenders under terms of applicable loan program. No interest for 12 months if paid in full within 12 months. Interest will be charged to you from purchase date if purchase balance is not paid in full within 12 months. Subject to credit approval—not all buyers will qualify. Add’l terms apply. See or call Dealer for details.\n          If you wish to unsubscribe from future mailings, please click\nhere\nor write to:\n950 Tower Lane Suite 1200, Foster City, CA 94404\nThis is an advertisement."
+}

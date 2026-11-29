@@ -1,0 +1,43 @@
+{
+  "file": "phish_34.eml",
+  "ground_truth": "phishing",
+  "headers": {
+    "from": "Mercado Pago <aviso@%atendimento.com>",
+    "to": "phishing@pot",
+    "subject": "Parabéns, um novo limite de crédito te espera(515).",
+    "date": "Fri, 25 Oct 2024 22:41:42 +0800",
+    "return_path": "root@0bq6nrsh.vm",
+    "reply_to": "",
+    "from_domain": "%atendimento.com",
+    "return_path_domain": "0bq6nrsh.vm",
+    "from_vs_return_path_mismatch": true,
+    "from_vs_reply_to_mismatch": false
+  },
+  "auth": {
+    "spf": "none",
+    "dkim": "none",
+    "dmarc": "none",
+    "raw": [
+      "spf=none (sender IP is 156.244.37.187) smtp.mailfrom=0bq6nrsh.vm; dkim=none (message not signed) header.d=none;dmarc=none action=none header.from=;",
+      "None (protection.outlook.com: 0bq6nrsh.vm does not designate permitted sender hosts)"
+    ]
+  },
+  "relays": {
+    "hop_count": 5,
+    "public_ips": [
+      "156.244.37.187"
+    ],
+    "received_chain": [
+      "by 0bq6nrsh.vm (Postfix, from userid 0)\tid 00AE34D9DF9; Fri, 25 Oct 2024 22:41:42 +0800 (CST)",
+      "from 0bq6nrsh.vm (156.244.37.187) by SN1PEPF0002636B.mail.protection.outlook.com (10.167.241.136) with Microsoft SMTP Server id 15.20.8093.14 via Frontend Transport; Fri, 25 Oct 2024 17:40:26 +0000",
+      "from SN1PEPF0002636B.namprd02.prod.outlook.com (2603:10b6:806:2d3:cafe::2b) by SA1PR03CA0009.outlook.office365.com (2603:10b6:806:2d3::20) with Microsoft SMTP Server (version=TLS1_2, cipher=TLS_ECDHE_RSA_WITH_AES_256_GCM_SHA384) id 15.20.8093.22 via Frontend Transport; Fri, 25 Oct 2024 17:40:26 +0000",
+      "from SA1PR03CA0009.namprd03.prod.outlook.com (2603:10b6:806:2d3::20) by SA1P223MB0629.NAMP223.PROD.OUTLOOK.COM (2603:10b6:806:259::22) with Microsoft SMTP Server (version=TLS1_2, cipher=TLS_ECDHE_RSA_WITH_AES_256_GCM_SHA384) id 15.20.8069.28; Fri, 25 Oct 2024 17:40:26 +0000",
+      "from SA1P223MB0629.NAMP223.PROD.OUTLOOK.COM (::1) by LV3P223MB0968.NAMP223.PROD.OUTLOOK.COM with HTTPS; Fri, 25 Oct 2024 17:41:03 +0000"
+    ]
+  },
+  "urls": [
+    "https://wa.me/+5511919219501?text=Olá%20estou%20interessado%20no%20aumento%20de%20crédito%20aprovado"
+  ],
+  "attachments": [],
+  "body_text_preview": "25 Anos de Mercado Pago | Aniversário com Crédito Aprovado\n25 Anos de Mercado Pago!\nParabéns rodrigo-f-p@hotmail.com\n,\nEstamos comemorando 25 anos de Mercado Pago e quem ganha é você! Seu crédito de até\nR$ 15.000\nfoi aprovado.\n\n                Aproveite essa oportunidade para realizar suas compras, pagar suas contas ou investir no que quiser.\nNosso crédito é rápido, fácil e pensado para você. Consulte seu limite e fale diretamente conosco para mais informações.\nConsulte no WhatsApp\nSe precisar de mais informações, acesse nossa\nCentral de Ajuda\n.\n© 2024 Mercado Pago. Todos os direitos reservados."
+}

@@ -1,0 +1,55 @@
+{
+  "file": "phish_44.eml",
+  "ground_truth": "phishing",
+  "headers": {
+    "from": "\"no-reply@notifications.app.Mrv\" <nicoles@wmiworldwide.com>",
+    "to": "Junia Galvão <junia@mrv.com.br>",
+    "subject": "📑Monthly Payable Summaries Now Available Thursday, March 16, 2023",
+    "date": "Fri, 17 Mar 2023 08:44:59 +0000",
+    "return_path": "",
+    "reply_to": "",
+    "from_domain": "wmiworldwide.com",
+    "return_path_domain": "",
+    "from_vs_return_path_mismatch": false,
+    "from_vs_reply_to_mismatch": false
+  },
+  "auth": {
+    "spf": "fail",
+    "dkim": "pass",
+    "dmarc": "none",
+    "raw": [
+      "spf=fail (sender IP is 195.245.230.41) smtp.mailfrom=wmiworldwide.com; dkim=pass (signature was verified) header.d=WarnerMarketingInc.onmicrosoft.com;dmarc=none action=none header.from=wmiworldwide.com;compauth=pass reason=115",
+      "Fail (protection.outlook.com: domain of wmiworldwide.com does not designate 103.114.217.89 as permitted sender) receiver=protection.outlook.com; client-ip=103.114.217.89; helo=[127.0.0.1];"
+    ]
+  },
+  "relays": {
+    "hop_count": 9,
+    "public_ips": [
+      "103.114.217.89",
+      "40.107.243.72",
+      "195.245.230.41"
+    ],
+    "received_chain": [
+      "from [127.0.0.1] (103.114.217.89) by BN7NAM10FT068.mail.protection.outlook.com (10.13.156.85) with Microsoft SMTP Server (version=TLS1_2, cipher=TLS_ECDHE_RSA_WITH_AES_256_GCM_SHA384) id 15.20.6199.18 via Frontend Transport; Fri, 17 Mar 2023 00:45:06 +0000",
+      "from BN7NAM10FT068.eop-nam10.prod.protection.outlook.com (2603:10b6:408:130:cafe::27) by BN9PR03CA0500.outlook.office365.com (2603:10b6:408:130::25) with Microsoft SMTP Server (version=TLS1_2, cipher=TLS_ECDHE_RSA_WITH_AES_256_GCM_SHA384) id 15.20.6178.30 via Frontend Transport; Fri, 17 Mar 2023 00:45:06 +0000",
+      "from BN9PR03CA0500.namprd03.prod.outlook.com (2603:10b6:408:130::25) by BL3PR17MB6188.namprd17.prod.outlook.com (2603:10b6:208:38f::7) with Microsoft SMTP Server (version=TLS1_2, cipher=TLS_ECDHE_RSA_WITH_AES_256_GCM_SHA384) id 15.20.6178.24; Fri, 17 Mar 2023 00:45:06 +0000",
+      "from mail-dm6nam12on2072.outbound.protection.outlook.com (HELO NAM12-DM6-obe.outbound.protection.outlook.com) (40.107.243.72)  by server-12.tower-581.messagelabs.com with ECDHE-RSA-AES256-GCM-SHA384 encrypted SMTP; 17 Mar 2023 00:45:14 -0000",
+      "(qmail 18250 invoked from network); 17 Mar 2023 00:45:14 -0000",
+      "from mail6.bemta32.messagelabs.com (195.245.230.41) by MW2NAM10FT089.mail.protection.outlook.com (10.13.155.239) with Microsoft SMTP Server (version=TLS1_2, cipher=TLS_ECDHE_RSA_WITH_AES_256_GCM_SHA384) id 15.20.6199.11 via Frontend Transport; Fri, 17 Mar 2023 00:45:32 +0000",
+      "from MW2NAM10FT089.eop-nam10.prod.protection.outlook.com (2603:10b6:303:b7:cafe::65) by MW4PR03CA0102.outlook.office365.com (2603:10b6:303:b7::17) with Microsoft SMTP Server (version=TLS1_2, cipher=TLS_ECDHE_RSA_WITH_AES_256_GCM_SHA384) id 15.20.6178.33 via Frontend Transport; Fri, 17 Mar 2023 00:45:32 +0000",
+      "from MW4PR03CA0102.namprd03.prod.outlook.com (2603:10b6:303:b7::17) by CPWPR80MB7349.lamprd80.prod.outlook.com (2603:10d6:103:247::11) with Microsoft SMTP Server (version=TLS1_2, cipher=TLS_ECDHE_RSA_WITH_AES_256_GCM_SHA384) id 15.20.6178.29; Fri, 17 Mar 2023 00:45:34 +0000",
+      "from CPWPR80MB7349.lamprd80.prod.outlook.com (2603:10d6:103:247::11) by RO2PR80MB6499.lamprd80.prod.outlook.com with HTTPS; Fri, 17 Mar 2023 00:45:41 +0000"
+    ]
+  },
+  "urls": [],
+  "attachments": [
+    {
+      "filename": "📑Monthly Payable.htm",
+      "content_type": "application/octet-stream",
+      "size_bytes": 3079266,
+      "sha256": "b1b5ae6e1c3d59191dc3a4eb0f3532e3c6a9c64b1723a0f910cb149b8c311e2d",
+      "saved_path": "/home/user/phishing-project/output/attachments/phish_44/_Monthly_Payable.htm"
+    }
+  ],
+  "body_text_preview": "Atenção: Este e-mail foi enviado de fora da nossa empresa. Não abra anexos ou clique em links a menos que você conheça o remetente e saiba que o conteúdo é confiável. Em caso de qualquer suspeita, encaminhe o e-mail como anexo para spam@mrv.com.br<mailto:spam@mrv.com.br>\r\n\r\nThis e-mail transmission contains information intended only for the use of the recipient(s) named above. Further, it contains information that may be privileged and confidential. If you are not the intended recipient, you are hereby notified that any dissemination, distribution, or copying of this message (including any attachments) is strictly prohibited. If you have received this e-mail in error, please notify the sender by reply e-mail and then delete this message from your mail system. Thank you for your compliance."
+}

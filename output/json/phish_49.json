@@ -1,0 +1,56 @@
+{
+  "file": "phish_49.eml",
+  "ground_truth": "phishing",
+  "headers": {
+    "from": "Joyce Mullen <joyce.mul891@sskhamiton.cfd>",
+    "to": "phishing@pot",
+    "subject": "Invitation: Hi, delivery approved for Shipment @ Thu Nov 20, 2025 9:56am (SGT) (phishing@pot)",
+    "date": "Wed, 19 Nov 2025 13:56:13 +0000",
+    "return_path": "joyce.mul891@sskhamiton.cfd",
+    "reply_to": "Joyce Mullen <joyce.mul891@sskhamiton.cfd>",
+    "from_domain": "sskhamiton.cfd",
+    "return_path_domain": "sskhamiton.cfd",
+    "from_vs_return_path_mismatch": false,
+    "from_vs_reply_to_mismatch": false
+  },
+  "auth": {
+    "spf": "none",
+    "dkim": "pass",
+    "dmarc": "none",
+    "raw": [
+      "spf=none (sender IP is 209.85.166.201) smtp.mailfrom=sskhamiton.cfd; dkim=pass (signature was verified) header.d=google.com;dkim=pass (signature was verified) header.d=sskhamiton-cfd.20230601.gappssmtp.com;dmarc=none action=none header.from=sskhamiton.cfd;",
+      "None (protection.outlook.com: sskhamiton.cfd does not designate permitted sender hosts)"
+    ]
+  },
+  "relays": {
+    "hop_count": 5,
+    "public_ips": [
+      "209.85.166.201"
+    ],
+    "received_chain": [
+      "by mail-il1-f201.google.com with SMTP id e9e14a558f8ab-434a83cd402so38504925ab.3        for <phishing@pot>; Wed, 19 Nov 2025 05:56:13 -0800 (PST)",
+      "from mail-il1-f201.google.com (209.85.166.201) by DU6PEPF0000B61B.mail.protection.outlook.com (10.167.8.132) with Microsoft SMTP Server (version=TLS1_3, cipher=TLS_AES_256_GCM_SHA384) id 15.20.9343.9 via Frontend Transport; Wed, 19 Nov 2025 13:56:13 +0000",
+      "from DU6PEPF0000B61B.eurprd02.prod.outlook.com (2603:10a6:10:4b7:cafe::9) by DUZPR01CA0290.outlook.office365.com (2603:10a6:10:4b7::28) with Microsoft SMTP Server (version=TLS1_3, cipher=TLS_AES_256_GCM_SHA384) id 15.20.9343.10 via Frontend Transport; Wed, 19 Nov 2025 13:56:13 +0000",
+      "from DUZPR01CA0290.eurprd01.prod.exchangelabs.com (2603:10a6:10:4b7::28) by CH0PR10MB4956.namprd10.prod.outlook.com (2603:10b6:610:c9::20) with Microsoft SMTP Server (version=TLS1_2, cipher=TLS_ECDHE_RSA_WITH_AES_256_GCM_SHA384) id 15.20.9343.10; Wed, 19 Nov 2025 13:56:14 +0000",
+      "from CH0PR10MB4956.namprd10.prod.outlook.com (::1) by MW4PR10MB5749.namprd10.prod.outlook.com with HTTPS; Wed, 19 Nov 2025 13:56:16 +0000"
+    ]
+  },
+  "urls": [
+    "https://calendar.google.com/calendar/",
+    "https://calendar.google.com/calendar/event?action=RESPOND&eid=THlpZW8wV0NqdTNsdktibXVzZHNpeFNqZ1ggcm9kcmlnby1mLXBAaG90bWFpbC5jb20&rst=1&tok=Mjcjam95Y2UubXVsODkxQHNza2hhbWl0b24uY2ZkMjI4ZGQ3YTZiOWZmNWZlNjE2ZTNjMzZkNGFmOTAyN2E5MTMzNjJkMw&ctz=Asia%2FSingapore&hl=en&es=0",
+    "https://calendar.google.com/calendar/event?action=RESPOND&eid=THlpZW8wV0NqdTNsdktibXVzZHNpeFNqZ1ggcm9kcmlnby1mLXBAaG90bWFpbC5jb20&rst=2&tok=Mjcjam95Y2UubXVsODkxQHNza2hhbWl0b24uY2ZkMjI4ZGQ3YTZiOWZmNWZlNjE2ZTNjMzZkNGFmOTAyN2E5MTMzNjJkMw&ctz=Asia%2FSingapore&hl=en&es=0",
+    "https://calendar.google.com/calendar/event?action=RESPOND&eid=THlpZW8wV0NqdTNsdktibXVzZHNpeFNqZ1ggcm9kcmlnby1mLXBAaG90bWFpbC5jb20&rst=3&tok=Mjcjam95Y2UubXVsODkxQHNza2hhbWl0b24uY2ZkMjI4ZGQ3YTZiOWZmNWZlNjE2ZTNjMzZkNGFmOTAyN2E5MTMzNjJkMw&ctz=Asia%2FSingapore&hl=en&es=0",
+    "https://calendar.google.com/calendar/event?action=VIEW&eid=THlpZW8wV0NqdTNsdktibXVzZHNpeFNqZ1ggcm9kcmlnby1mLXBAaG90bWFpbC5jb20&tok=Mjcjam95Y2UubXVsODkxQHNza2hhbWl0b24uY2ZkMjI4ZGQ3YTZiOWZmNWZlNjE2ZTNjMzZkNGFmOTAyN2E5MTMzNjJkMw&ctz=Asia%2FSingapore&hl=en&es=0",
+    "https://support.google.com/calendar/answer/37135#forwarding"
+  ],
+  "attachments": [
+    {
+      "filename": "invite.ics",
+      "content_type": "application/ics",
+      "size_bytes": 1918,
+      "sha256": "450c6b49ca8d9d0d5d348cfb6440a3320b14164471e96ad2d8d350c2b872b5c4",
+      "saved_path": "/home/user/phishing-project/output/attachments/phish_49/invite.ics"
+    }
+  ],
+  "body_text_preview": "Hi, delivery approved for Shipment\r\nThursday Nov 20, 2025 ⋅ 9:56am\r\nSingapore Standard Time\r\n\r\n\r\n\r\nShipment date:- Wednesday, 19 November 2025Shipment no:-  \r\nNAJM62276VU4144Phone Support: +1 (864) 329-6068Service resumed  \r\nsuccessfully.Hi,Your Premium Membership will renew soon. A charge of  \r\n$510.22 will be automatically processed within 24 hours.Detailed Account  \r\nRecordItem: Closed Fist SecurityTenure: 48 MonthsAmount: $ 510.22Registered  \r\nID: FFXUJG8PMembership ID: 267d3f7a-bd22-4896-be1f-d23d9376de98Need  \r\nassistance? Contact us at +1 (864) 329-5448. Automated email, replies not  \r\nmonitored.Always Appreciative,,Norton LifeLock PremiumBilling team: Pablo  \r\nWallisContact Hours: 6 AM to 6 PMReach Us by Phone +1 (864)  \r\n329-5448Address: 343 Springfield Ave Apt.307 Anchorage Ak 99502  \r\nUSACopyright &copy;2025 Norton LifeLock Premium, All rights reserved.\r\n\r\nOrganizer\r\nJoyce Mullen\r\njoyce.mul891@sskhamiton.cfd\r\n\r\nReply for rodrigo-f-p@hotmail.com and view more details  \r\nhttps://calendar.google.com/calendar/event?action=VIEW&eid=THlpZW8wV0NqdTNsdktibXVzZHNpeFNqZ1ggcm9kcmlnby1mLXBAaG90bWFpbC5jb20&tok=Mjcjam95Y2UubXVsODkxQHNza2hhbWl0b24uY2ZkMjI4ZGQ3YTZiOWZmNWZlNjE2ZTNjMzZkNGFmOTAyN2E5MTMzNjJkMw&ctz=Asia%2FSingapore&hl=en&es=0\r\nYour attendance is optional.\r\n\r\n~~//~~\r\nInvitation from Google Calendar: https://calendar.google.com/calendar/\r\n\r\nYou are receiving this email because you are an attendee on the event.\r\n\r\nForwarding this invitation could allow any recipient to send a response to  \r\nthe organizer, be added to the guest list, invite others regardless of  \r\ntheir own invitation status, or modify your RSVP.\r\n\r\nLearn more https://support.google.com/calendar/answer/37135#forwarding"
+}

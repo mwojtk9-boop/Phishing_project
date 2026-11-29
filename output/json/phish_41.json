@@ -1,0 +1,49 @@
+{
+  "file": "phish_41.eml",
+  "ground_truth": "phishing",
+  "headers": {
+    "from": "Team Support <noreply.deliverymessage-l9d875r2l1or41e@jurnalsidoarjo.com>",
+    "to": "undisclosed-recipients:;",
+    "subject": "RE: Your Amаzon.cоm accоunt is tempоrarily on hоId - 1263412508",
+    "date": "Thu, 30 Nov 2023 20:34:28 +0700",
+    "return_path": "noreply.deliverymessage-l9d875r2l1or41e@jurnalsidoarjo.com",
+    "reply_to": "",
+    "from_domain": "jurnalsidoarjo.com",
+    "return_path_domain": "jurnalsidoarjo.com",
+    "from_vs_return_path_mismatch": false,
+    "from_vs_reply_to_mismatch": false
+  },
+  "auth": {
+    "spf": "softfail",
+    "dkim": "pass",
+    "dmarc": "none",
+    "raw": [
+      "spf=softfail (sender IP is 209.85.208.176) smtp.mailfrom=jurnalsidoarjo.com; dkim=pass (signature was verified) header.d=jurnalsidoarjo-com.20230601.gappssmtp.com;dmarc=none action=none header.from=jurnalsidoarjo.com;",
+      "SoftFail (protection.outlook.com: domain of transitioning jurnalsidoarjo.com discourages use of 209.85.208.176 as permitted sender)"
+    ]
+  },
+  "relays": {
+    "hop_count": 5,
+    "public_ips": [
+      "209.85.208.176"
+    ],
+    "received_chain": [
+      "by mail-lj1-f176.google.com with SMTP id 38308e7fff4ca-2c9c18e7990so12336741fa.2        for <phishing@pot>; Thu, 30 Nov 2023 05:34:44 -0800 (PST)",
+      "from mail-lj1-f176.google.com (209.85.208.176) by BN8NAM11FT105.mail.protection.outlook.com (10.13.176.183) with Microsoft SMTP Server (version=TLS1_2, cipher=TLS_ECDHE_RSA_WITH_AES_256_GCM_SHA384) id 15.20.7046.24 via Frontend Transport; Thu, 30 Nov 2023 13:34:44 +0000",
+      "from BN8NAM11FT105.eop-nam11.prod.protection.outlook.com (2603:10b6:408:141:cafe::d3) by BN0PR07CA0029.outlook.office365.com (2603:10b6:408:141::11) with Microsoft SMTP Server (version=TLS1_2, cipher=TLS_ECDHE_RSA_WITH_AES_256_GCM_SHA384) id 15.20.7046.22 via Frontend Transport; Thu, 30 Nov 2023 13:34:44 +0000",
+      "from BN0PR07CA0029.namprd07.prod.outlook.com (2603:10b6:408:141::11) by SN7P223MB0598.NAMP223.PROD.OUTLOOK.COM (2603:10b6:806:26a::16) with Microsoft SMTP Server (version=TLS1_2, cipher=TLS_ECDHE_RSA_WITH_AES_256_GCM_SHA384) id 15.20.7046.24; Thu, 30 Nov 2023 13:34:44 +0000",
+      "from SN7P223MB0598.NAMP223.PROD.OUTLOOK.COM (2603:10b6:806:26a::16) by LV3P223MB0968.NAMP223.PROD.OUTLOOK.COM with HTTPS; Thu, 30 Nov 2023 13:34:45 +0000"
+    ]
+  },
+  "urls": [],
+  "attachments": [
+    {
+      "filename": "D͏e͏t͏a͏i͏I͏s͏_S͏t͏a͏t͏e͏m͏e͏n͏t͏_A͏M͏Z͏_263005726.pdf",
+      "content_type": "application/pdf",
+      "size_bytes": 24627,
+      "sha256": "68176d9fc424e3645c36ae67d1d08f83cf59000df21adcf325d81527f2311c57",
+      "saved_path": "/home/user/phishing-project/output/attachments/phish_41/D_e_t_a_i_I_s__S_t_a_t_e_m_e_n_t__A_M_Z__263005726.pdf"
+    }
+  ],
+  "body_text_preview": ""
+}

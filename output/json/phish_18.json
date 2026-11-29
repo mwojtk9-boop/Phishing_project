@@ -1,0 +1,48 @@
+{
+  "file": "phish_18.eml",
+  "ground_truth": "phishing",
+  "headers": {
+    "from": "LaserAway Services <OyatvzjOY@deck.socialja.com>",
+    "to": "phishing@pot",
+    "subject": "[username], Unlock Silky Smooth Skin with LaserAway ?",
+    "date": "Tue, 17 Feb 2026 13:24:29 +0000",
+    "return_path": "lo3jbozor7by@deck.socialja.com",
+    "reply_to": "",
+    "from_domain": "deck.socialja.com",
+    "return_path_domain": "deck.socialja.com",
+    "from_vs_return_path_mismatch": false,
+    "from_vs_reply_to_mismatch": false
+  },
+  "auth": {
+    "spf": "pass",
+    "dkim": "pass",
+    "dmarc": "pass",
+    "raw": [
+      "spf=pass (sender IP is 52.101.127.110) smtp.mailfrom=deck.socialja.com; dkim=pass (signature was verified) header.d=Ste20995472.onmicrosoft.com;dmarc=pass action=none header.from=deck.socialja.com;compauth=pass reason=100",
+      "Pass (protection.outlook.com: domain of deck.socialja.com designates 52.101.127.110 as permitted sender) receiver=protection.outlook.com; client-ip=52.101.127.110; helo=TYDPR03CU002.outbound.protection.outlook.com; pr=C",
+      "Fail (protection.outlook.com: domain of deck.socialja.com does not designate 184.107.178.51 as permitted sender) receiver=protection.outlook.com; client-ip=184.107.178.51; helo=deck.socialja.com;"
+    ]
+  },
+  "relays": {
+    "hop_count": 7,
+    "public_ips": [
+      "184.107.178.51",
+      "52.101.127.110"
+    ],
+    "received_chain": [
+      "from deck.socialja.com (184.107.178.51) by SG2PEPF000B66CC.mail.protection.outlook.com (10.167.240.25) with Microsoft SMTP Server (version=TLS1_2, cipher=TLS_ECDHE_RSA_WITH_AES_256_GCM_SHA384) id 15.20.9632.12 via Frontend Transport; Wed, 18 Feb 2026 09:17:31 +0000",
+      "from SG2PEPF000B66CC.apcprd03.prod.outlook.com (2603:1096:4:186:cafe::b6) by SI2PR06CA0002.outlook.office365.com (2603:1096:4:186::10) with Microsoft SMTP Server (version=TLS1_3, cipher=TLS_AES_256_GCM_SHA384) id 15.20.9611.17 via Frontend Transport; Wed, 18 Feb 2026 09:17:32 +0000",
+      "from SI2PR06CA0002.apcprd06.prod.outlook.com (2603:1096:4:186::10) by SEZPR06MB6332.apcprd06.prod.outlook.com (2603:1096:101:123::11) with Microsoft SMTP Server (version=TLS1_2, cipher=TLS_ECDHE_RSA_WITH_AES_256_GCM_SHA384) id 15.20.9632.13; Wed, 18 Feb 2026 09:17:32 +0000",
+      "from TYDPR03CU002.outbound.protection.outlook.com (52.101.127.110) by MN1PEPF0000ECD4.mail.protection.outlook.com (10.167.242.132) with Microsoft SMTP Server (version=TLS1_3, cipher=TLS_AES_256_GCM_SHA384) id 15.20.9632.12 via Frontend Transport; Wed, 18 Feb 2026 09:17:38 +0000",
+      "from MN1PEPF0000ECD4.namprd02.prod.outlook.com (2603:10b6:208:d4:cafe::e4) by MN2PR04CA0033.outlook.office365.com (2603:10b6:208:d4::46) with Microsoft SMTP Server (version=TLS1_3, cipher=TLS_AES_256_GCM_SHA384) id 15.20.9632.13 via Frontend Transport; Wed, 18 Feb 2026 09:17:38 +0000",
+      "from MN2PR04CA0033.namprd04.prod.outlook.com (2603:10b6:208:d4::46) by BN0PR10MB4919.namprd10.prod.outlook.com (2603:10b6:408:129::9) with Microsoft SMTP Server (version=TLS1_2, cipher=TLS_ECDHE_RSA_WITH_AES_256_GCM_SHA384) id 15.20.9632.14; Wed, 18 Feb 2026 09:17:38 +0000",
+      "from BN0PR10MB4919.namprd10.prod.outlook.com (::1) by MW4PR10MB5749.namprd10.prod.outlook.com with HTTPS; Wed, 18 Feb 2026 09:17:40 +0000"
+    ]
+  },
+  "urls": [
+    "https://deck.socialja.com/4LTTPj2594DMsd252qypaybkzin551QDLANZBSJROVKMQ26GCWC11979e9",
+    "https://deck.socialja.com/5KiAPQ2594zzcZ252nddnyvkgoy551WTDMUSKTKELPPKY26JEXT11979V9"
+  ],
+  "attachments": [],
+  "body_text_preview": "Tired of Shaving Every Day?\nTired of Shaving Every Day?\nDitch razor burn, ingrown hairs, and endless routines. LaserAway’s medical-grade laser hair removal targets hair at the root for smoother skin that lasts.\nWith quick sessions and experienced providers, staying hair-free can actually fit into your schedule.\nSee Hair Removal Options\nIf you wish to unsubscribe from future mailings please\nclick here\nor write to: 307 South Robertson Blvd. Beverly Hills, CA 90211.\nThis is an advertisement."
+}

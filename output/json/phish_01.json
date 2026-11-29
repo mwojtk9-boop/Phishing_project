@@ -1,0 +1,44 @@
+{
+  "file": "phish_01.eml",
+  "ground_truth": "phishing",
+  "headers": {
+    "from": "Jackpot-Verifizierung <noreply@g1q2vq2wegv.firebaseapp.com>",
+    "to": "phishing@pot",
+    "subject": "Werden Sie noch heute Abend reich – 15.000 € + 400 Freispiele warten auf Sie!",
+    "date": "Wed, 28 Jan 2026 07:57:03 +0000",
+    "return_path": "noreply@g1q2vq2wegv.firebaseapp.com",
+    "reply_to": "no-reply@example.com",
+    "from_domain": "g1q2vq2wegv.firebaseapp.com",
+    "return_path_domain": "g1q2vq2wegv.firebaseapp.com",
+    "from_vs_return_path_mismatch": false,
+    "from_vs_reply_to_mismatch": true
+  },
+  "auth": {
+    "spf": "pass",
+    "dkim": "pass",
+    "dmarc": "permerror",
+    "raw": [
+      "spf=pass (sender IP is 209.85.210.71) smtp.mailfrom=g1q2vq2wegv.firebaseapp.com; dkim=pass (signature was verified) header.d=firebaseapp.com;dmarc=permerror action=none header.from=g1q2vq2wegv.firebaseapp.com;compauth=pass reason=111",
+      "Pass (protection.outlook.com: domain of g1q2vq2wegv.firebaseapp.com designates 209.85.210.71 as permitted sender) receiver=protection.outlook.com; client-ip=209.85.210.71; helo=mail-ot1-f71.google.com; pr=C"
+    ]
+  },
+  "relays": {
+    "hop_count": 5,
+    "public_ips": [
+      "209.85.210.71"
+    ],
+    "received_chain": [
+      "by mail-ot1-f71.google.com with SMTP id 46e09a7af769-7d185984792so2872891a34.1        for <phishing@pot>; Tue, 27 Jan 2026 23:57:03 -0800 (PST)",
+      "from mail-ot1-f71.google.com (209.85.210.71) by BL6PEPF0001AB52.mail.protection.outlook.com (10.167.241.4) with Microsoft SMTP Server (version=TLS1_3, cipher=TLS_AES_256_GCM_SHA384) id 15.20.9564.3 via Frontend Transport; Wed, 28 Jan 2026 07:57:03 +0000",
+      "from BL6PEPF0001AB52.namprd02.prod.outlook.com (2603:10b6:208:36e:cafe::5f) by BLAPR05CA0009.outlook.office365.com (2603:10b6:208:36e::16) with Microsoft SMTP Server (version=TLS1_3, cipher=TLS_AES_256_GCM_SHA384) id 15.20.9587.2 via Frontend Transport; Wed, 28 Jan 2026 07:57:03 +0000",
+      "from BLAPR05CA0009.namprd05.prod.outlook.com (2603:10b6:208:36e::16) by MW5PR10MB5808.namprd10.prod.outlook.com (2603:10b6:303:19b::18) with Microsoft SMTP Server (version=TLS1_2, cipher=TLS_ECDHE_RSA_WITH_AES_256_GCM_SHA384) id 15.20.9564.7; Wed, 28 Jan 2026 07:57:03 +0000",
+      "from MW5PR10MB5808.namprd10.prod.outlook.com (::1) by MW4PR10MB5749.namprd10.prod.outlook.com with HTTPS; Wed, 28 Jan 2026 07:57:05 +0000"
+    ]
+  },
+  "urls": [
+    "https://worldwidesupp.com/4UOVrP45630biyZZ891cVhV0kFL0wPTn0Pzcy4",
+    "https://worldwidesupp.com/6UOVrP45630biyZZ891cVhV0kFL0wPTn0Pzcy4"
+  ],
+  "attachments": [],
+  "body_text_preview": "Heute ist dein großer Gewinntag 💰💰\r\n\r\n400 Freispiele bei der Registrierung\r\n\r\n💎 Keine Einzahlung erforderlich! 💎\r\n\r\nErstellen Sie ganz einfach Ihr Konto, indem Sie auf die Schaltfläche unten  \r\nklicken oder diesem Link 👉 folgen. Sie erhalten ein Willkommenspaket von  \r\nbis zu 15.000 € + 400 Freispiele.\r\nJETZT REGISTRIEREN!\r\n\r\n\r\n\r\n\r\n28/01/2026\r\nGutschrift für: *********@******.***\r\n\r\nBenutzer-ID: 654684\r\n\r\nKontostand: 15.000€\r\n\r\nZahlung: 15.000€\r\n\r\nHier bestätigen\r\n\r\n\r\n\r\n\r\nZahlungszweck Zahlung Unterschrift ********\r\n\r\n\r\n\r\nAbmelden"
+}

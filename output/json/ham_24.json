@@ -1,0 +1,50 @@
+{
+  "file": "ham_24.eml",
+  "ground_truth": "ham",
+  "headers": {
+    "from": "Tim Chapman <timc@2ubh.com>",
+    "to": "zzzzteana <zzzzteana@yahoogroups.com>",
+    "subject": "[zzzzteana] Lioness adopts fifth antelope",
+    "date": "Tue, 08 Oct 2002 12:18:52 +0100",
+    "return_path": "<sentto-2242572-56014-1034075987-zzzz=spamassassin.taint.org@returns.groups.yahoo.com>",
+    "reply_to": "zzzzteana@yahoogroups.com",
+    "from_domain": "2ubh.com",
+    "return_path_domain": "returns.groups.yahoo.com",
+    "from_vs_return_path_mismatch": true,
+    "from_vs_reply_to_mismatch": true
+  },
+  "auth": {
+    "spf": "none",
+    "dkim": "none",
+    "dmarc": "none",
+    "raw": []
+  },
+  "relays": {
+    "hop_count": 9,
+    "public_ips": [
+      "217.35.11.51",
+      "194.73.73.93",
+      "66.218.66.218",
+      "66.218.67.201",
+      "66.218.66.83"
+    ],
+    "received_chain": [
+      "from host217-35-11-51.in-addr.btopenworld.com ([217.35.11.51])    by rhenium.btinternet.com with esmtp (Exim 3.22 #8) id 17ysOx-00048e-00    for forteana@yahoogroups.com; Tue, 08 Oct 2002 12:19:47 +0100",
+      "from unknown (HELO rhenium.btinternet.com) (194.73.73.93) by    mta3.grp.scd.yahoo.com with SMTP; 8 Oct 2002 11:19:48 -0000",
+      "from unknown (66.218.66.218) by m9.grp.scd.yahoo.com with QMQP;    8 Oct 2002 11:19:46 -0000",
+      "(qmail 76868 invoked from network); 8 Oct 2002 11:19:46 -0000",
+      "(EGP: mail-8_2_2_0); 8 Oct 2002 11:19:47 -0000",
+      "from [66.218.67.201] by n27.grp.scd.yahoo.com with NNFMP;    08 Oct 2002 11:19:49 -0000",
+      "from n27.grp.scd.yahoo.com (n27.grp.scd.yahoo.com    [66.218.66.83]) by dogma.slashnull.org (8.11.6/8.11.6) with SMTP id    g98BJ8K12989 for <zzzz@spamassassin.taint.org>; Tue, 8 Oct 2002 12:19:08 +0100",
+      "from jalapeno [127.0.0.1]\tby localhost with IMAP (fetchmail-5.9.0)\tfor zzzz@localhost (single-drop); Tue, 08 Oct 2002 12:27:28 +0100 (IST)",
+      "from localhost (jalapeno [127.0.0.1])\tby spamassassin.taint.org (Postfix) with ESMTP id 0BE9816F17\tfor <zzzz@localhost>; Tue,  8 Oct 2002 12:27:28 +0100 (IST)"
+    ]
+  },
+  "urls": [
+    "http://docs.yahoo.com/info/terms/",
+    "http://us.click.yahoo.com/SrPZMC/kTmEAA/MVfIAA/7gSolB/TM",
+    "http://www.guardian.co.uk/international/story/0,3604,806579,00.html"
+  ],
+  "attachments": [],
+  "body_text_preview": "http://www.guardian.co.uk/international/story/0,3604,806579,00.html\n\nLioness adopts fifth antelope\n\nRory Carroll, Africa correspondent\nTuesday October 8, 2002\nThe Guardian\n\nKamuniak the dysfunctional lioness has forfeited another meal by adopting\nher fifth baby oryx this year, an aberration of nature which has baffled\nwildlife experts.\nThe young lioness in the Samburu national park in northern Kenay adopted her\nlatest baby at the weekend, a wildlife service warden said yesterday.\nEach time Kamuniak, whose name means \"the blessed one\" in the local Samburu\ntongue, has tried to protect the antelopes from other predators and allowed\nthe natural mothers to feed them.\nUnfortunately for her, one oryx ended up in the belly of a male lion while\nKamuniak slept; the others were either rescued by wardens or retrieved by\ntheir natural mothers.\nThe wardens think the latest adoptee, nicknamed Naisimari (\"taken by\nforce\"), was adopted at the weekend.\n\"She must have adopted her on Sunday because they are in harmony,\" said\nGabriel Lepariyo, a warden.\nNaisimari's natural mother has been seen shadowing the odd couple at a\ndistance.\nTheories to explain the phenonemon abound: not having her own cubs, Kamuniak\nis lonely; she is colour-blind and short-sighted and thinks the calves are\ncubs; the oryx were too frail to flee, breaking the classic prey behaviour\nand confusing the hunter; Kamuniak wants to be a vegetarian; Kamuniak wants\nto be loved. \n\n------------------------ Yahoo! Groups Sponsor ---------------------~-->\nSell a Home with Ease!\nhttp://us.click.yahoo.com/SrPZMC/kTmEAA/MVfIAA/7gSolB/TM\n---------------------------------------------------------------------~->\n\nTo unsubscribe from this group, send an email to:\nforteana-unsubscribe@egroups.com\n\n \n\nYour use of Yahoo! Groups is subject to http://docs.yahoo.com/info/terms/"
+}

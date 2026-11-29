@@ -1,0 +1,43 @@
+{
+  "file": "phish_14.eml",
+  "ground_truth": "phishing",
+  "headers": {
+    "from": "IPTV-Angebote heute <UnlimitedTV@'UnlimitedTV-eunim.autoworkscoll.com>",
+    "to": "phishing@pot",
+    "subject": "Kostenlose IPTV-Testversion – Sofortiges Streamen auf jedem Gerät",
+    "date": "Fri, 19 Sep 2025 22:57:01 +0000",
+    "return_path": "bounce@ufjzf.8wzzxvixxp.edu.info",
+    "reply_to": "",
+    "from_domain": "'unlimitedtv-eunim.autoworkscoll.com",
+    "return_path_domain": "ufjzf.8wzzxvixxp.edu.info",
+    "from_vs_return_path_mismatch": true,
+    "from_vs_reply_to_mismatch": false
+  },
+  "auth": {
+    "spf": "none",
+    "dkim": "none",
+    "dmarc": "none",
+    "raw": [
+      "spf=none (sender IP is 68.218.60.41) smtp.mailfrom=ufjzf.8wzzxvixxp.edu.info; dkim=none (message not signed) header.d=none;dmarc=none action=none header.from=;",
+      "None (protection.outlook.com: ufjzf.8wzzxvixxp.edu.info does not designate permitted sender hosts)"
+    ]
+  },
+  "relays": {
+    "hop_count": 4,
+    "public_ips": [
+      "68.218.60.41"
+    ],
+    "received_chain": [
+      "from placeatqgzgr.transitioninstituteofmarin.com (68.218.60.41) by CH2PEPF00000140.mail.protection.outlook.com (10.167.244.72) with Microsoft SMTP Server id 15.20.9137.12 via Frontend Transport; Sat, 20 Sep 2025 19:24:56 +0000",
+      "from CH2PEPF00000140.namprd02.prod.outlook.com (2603:10b6:610:55:cafe::1c) by CH2PR18CA0048.outlook.office365.com (2603:10b6:610:55::28) with Microsoft SMTP Server (version=TLS1_3, cipher=TLS_AES_256_GCM_SHA384) id 15.20.9137.16 via Frontend Transport; Sat, 20 Sep 2025 19:24:58 +0000",
+      "from CH2PR18CA0048.namprd18.prod.outlook.com (2603:10b6:610:55::28) by MN0PR10MB5936.namprd10.prod.outlook.com (2603:10b6:208:3cc::5) with Microsoft SMTP Server (version=TLS1_2, cipher=TLS_ECDHE_RSA_WITH_AES_256_GCM_SHA384) id 15.20.9137.19; Sat, 20 Sep 2025 19:24:58 +0000",
+      "from MN0PR10MB5936.namprd10.prod.outlook.com (::1) by MW4PR10MB5749.namprd10.prod.outlook.com with HTTPS; Sat, 20 Sep 2025 19:24:59 +0000"
+    ]
+  },
+  "urls": [
+    "http://djtsagpj.20.196.139.106.static.hostiran.name/4GyPPo13703zvdd817kuyddzigtf322EKXLMIUDVBTXSLR266231LMIK132143D8",
+    "http://ktztzuvo.20.196.139.106.static.hostiran.name/6QQwxY13703WVTG817nwcsztqbzr322GKEHGLWOZVYFDAX266231YQNX132143v8"
+  ],
+  "attachments": [],
+  "body_text_preview": "Discover Premium IPTV Streaming\n📺 Entfesseln Sie die Leistung von IPTV\nStreamen Sie Live-TV, Sport, Filme und Serien – jederzeit und überall 🌍\nWillkommen in der Zukunft des Home Entertainments! Mit unserem\nPremium-IPTV-Service\nerhalten Sie sofortigen Zugriff auf Tausende von Live-TV-Kanälen und On-Demand-Inhalten aus aller Welt 🌐.\nOb Sport-, Film-, Nachrichten- oder internationale Sender – bei uns sind Sie an der richtigen Adresse. Alles, was Sie brauchen, ist ein Gerät und eine Internetverbindung! 📡\nÜber 10.000 Live-Kanäle und Video-on-Demand 📺\nHD-, Full HD- und 4K-Qualität 🎥\nFunktioniert auf Smart-TVs, Android, iOS, Firestick und mehr 📱🖥️\nMehrsprachige Kanäle und Untertitel 🌐\nKundensupport rund um die Uhr 🛠️\nEinfache Einrichtung – keine technischen Kenntnisse erforderlich ⚡\nKeine Vertragsbindung, jederzeit kündbar ❌\n👉 Jetzt streamen\nHaben Sie noch Fragen? Unser Support-Team hilft Ihnen in wenigen Minuten beim Einstieg! 💬\nSie erhalten diese E-Mail, weil Sie Interesse an IPTV-Diensten bekundet haben.\nAbbestellen"
+}

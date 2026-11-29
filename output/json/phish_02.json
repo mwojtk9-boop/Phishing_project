@@ -1,0 +1,49 @@
+{
+  "file": "phish_02.eml",
+  "ground_truth": "phishing",
+  "headers": {
+    "from": "Affordable Healthcare Plans <no-reply@oqtmuowctkjhod>",
+    "to": "phishing@pot",
+    "subject": "Plans may start at $50/month. See if you qualify for ACA coverage today",
+    "date": "Sun, 11 Oct 2026 16:30:19 +0000",
+    "return_path": "return@stylenewharbor.shop",
+    "reply_to": "reply-6Q4TD80RZK7ZPPPB09L4TZMY@in2.getdrip.com",
+    "from_domain": "oqtmuowctkjhod",
+    "return_path_domain": "stylenewharbor.shop",
+    "from_vs_return_path_mismatch": true,
+    "from_vs_reply_to_mismatch": true
+  },
+  "auth": {
+    "spf": "pass",
+    "dkim": "none",
+    "dmarc": "none",
+    "raw": [
+      "mx.microsoft.com 1; spf=pass (sender IP is 20.114.192.242) smtp.mailfrom=stylenewharbor.shop; dkim=none (message not signed) header.d=none;dmarc=none action=none header.from=oqtmuowctkjhod;",
+      "Pass (protection.outlook.com: domain of stylenewharbor.shop designates 20.114.192.242 as permitted sender) receiver=protection.outlook.com; client-ip=20.114.192.242; helo=stylenewharbor.shop; pr=C"
+    ]
+  },
+  "relays": {
+    "hop_count": 4,
+    "public_ips": [
+      "20.114.192.242",
+      "15.21.522.11",
+      "15.21.472.20"
+    ],
+    "received_chain": [
+      "from stylenewharbor.shop (20.114.192.242) by DM3NAM02FT005.mail.protection.outlook.com (10.13.5.123) with Microsoft SMTP Server id 15.21.522.11 via Frontend Transport; Sun, 11 Oct 2026 23:37:29 +0000",
+      "from DM3NAM02FT005.eop-nam02.prod.protection.outlook.com (2603:10b6:8:2a:cafe::1c) by DS7PR06CA0001.outlook.office365.com (2603:10b6:8:2a::12) with Microsoft SMTP Server (version=TLS1_2, cipher=TLS_ECDHE_RSA_WITH_AES_256_GCM_SHA384) id 15.21.472.20 via Frontend Transport; Sun, 11 Oct 2026 23:37:29 +0000",
+      "from DS7PR06CA0001.namprd06.prod.outlook.com (2603:10b6:8:2a::12) by DS7PR10MB5117.namprd10.prod.outlook.com (2603:10b6:5:3a6::17) with Microsoft SMTP Server (version=TLS1_2, cipher=TLS_ECDHE_RSA_WITH_AES_256_GCM_SHA384) id 15.21.522.11; Sun, 11 Oct 2026 23:37:29 +0000",
+      "from DS7PR10MB5117.namprd10.prod.outlook.com (::1) by MW4PR10MB5749.namprd10.prod.outlook.com with HTTPS; Sun, 11 Oct 2026 23:37:30 +0000"
+    ]
+  },
+  "urls": [
+    "https://na01.safelinks.protection.outlook.com/?url=http%3A%2F%2Fnextteamwave.cyou%2Fcl%2F498_rd%2F1007%2F0%2F250%2F15%2F6ac6a2415feaa9c41814ee5b&data=05%7C02%7C%7C48d186ca82354639ba3108df27f09d7d%7C84df9e7fe9f640afb435aaaaaaaaaaaa%7C1%7C0%7C639273586514989225%7CUnknown%7CTWFpbGZsb3d8eyJFbXB0eU1hcGkiOnRydWUsIlYiOiIwLjAuMDAwMCIsIlAiOiJXaW4zMiIsIkFOIjoiTWFpbCIsIldUIjoyfQ%3D%3D%7C0%7C%7C%7C&sdata=fivMb%2BS9y8Os43Zz5m6EZ6wuNGSdWwTK8BjZTtcOBmY%3D&reserved=0",
+    "https://na01.safelinks.protection.outlook.com/?url=http%3A%2F%2Fnextteamwave.cyou%2Fcl%2F498_rd%2F1007%2F0%2F250%2F15%2F6ac6a2415feaa9c41814ee5b&data=05%7C02%7C%7C48d186ca82354639ba3108df27f09d7d%7C84df9e7fe9f640afb435aaaaaaaaaaaa%7C1%7C0%7C639273586515023741%7CUnknown%7CTWFpbGZsb3d8eyJFbXB0eU1hcGkiOnRydWUsIlYiOiIwLjAuMDAwMCIsIlAiOiJXaW4zMiIsIkFOIjoiTWFpbCIsIldUIjoyfQ%3D%3D%7C0%7C%7C%7C&sdata=tW6wb2K6iEkH%2BWBFfLnsWbFDIrcu%2FEeVmmcaacYeVPc%3D&reserved=0",
+    "https://na01.safelinks.protection.outlook.com/?url=http%3A%2F%2Fnextteamwave.cyou%2Fcl%2F498_rd%2F1007%2F0%2F250%2F15%2F6ac6a2415feaa9c41814ee5b&data=05%7C02%7C%7C48d186ca82354639ba3108df27f09d7d%7C84df9e7fe9f640afb435aaaaaaaaaaaa%7C1%7C0%7C639273586515042886%7CUnknown%7CTWFpbGZsb3d8eyJFbXB0eU1hcGkiOnRydWUsIlYiOiIwLjAuMDAwMCIsIlAiOiJXaW4zMiIsIkFOIjoiTWFpbCIsIldUIjoyfQ%3D%3D%7C0%7C%7C%7C&sdata=SNcspu6gCKcTuvBnGxPaWLnQ25sSutIg37ZIysOIhtY%3D&reserved=0",
+    "https://na01.safelinks.protection.outlook.com/?url=http%3A%2F%2Fnextteamwave.cyou%2Fun%2F498_rd%2F1007%2F0%2F250%2F15%2F6ac6a2415feaa9c41814ee5b&data=05%7C02%7C%7C48d186ca82354639ba3108df27f09d7d%7C84df9e7fe9f640afb435aaaaaaaaaaaa%7C1%7C0%7C639273586515061485%7CUnknown%7CTWFpbGZsb3d8eyJFbXB0eU1hcGkiOnRydWUsIlYiOiIwLjAuMDAwMCIsIlAiOiJXaW4zMiIsIkFOIjoiTWFpbCIsIldUIjoyfQ%3D%3D%7C0%7C%7C%7C&sdata=uLTNJU2kK0QMAlYONjtYaRJBxpRK9V7lqhOJ39eEzlw%3D&reserved=0",
+    "https://www.cms.gov/newsroom/fact-sheets/plan-year-2026-marketplace-plans-prices-fact-sheet",
+    "https://www.healthcare.gov/coverage-outside-open-enrollment/special-enrollment-period/"
+  ],
+  "attachments": [],
+  "body_text_preview": "Healthcare.com - Special Enrollment Period\nNo health insurance this summer? You may still qualify to enroll now.\n[h]\nhealthcare\n.com®\nONE LIFE EVENT.\nMultiple coverage options may be available.\nIf you've had a recent life change, you may be eligible to enroll in Marketplace coverage right now.* Plans may be available for as little as\n$50/month.**\nCOVERAGE MAY START AT\n$50\n/mo\nAfter tax credits, if eligible**\nSee If I'm Eligible →\nQUALIFYING LIFE EVENTS INCLUDE*\n💼 Job loss or layoff\n📍 Move to new ZIP code\n🎂 Turning 26\n👶 New baby or adoption\n🎓 Lost student health plan\n💍 Marriage or divorce\nYou have up to\n60 days\nfrom your qualifying event to enroll. Don’t let your window close.*\nFind 2026 Plans →\n*\nhttps://www.healthcare.gov/coverage-outside-open-enrollment/special-enrollment-period/\n**Eligibility for Affordable Care Act (ACA) Advance Premium Tax Credit (APTC) and cost-sharing reductions is based on annual federal income thresholds, household size, and plan availability within the applicable service area. If enhanced tax subsidies enacted under the American Rescue Plan Act (ARPA) and Inflation Reduction Act (IRA) are unavailable, premium tax credit amounts may be reduced. For plan year 2026, eligible enrollees may have access to ACA coverage at or below $50 after the APTC is applied, subject to federal eligibility determinations. Premium rates, plan availability, and subsidy amounts vary by state and marketplace. Final eligibility and premium obligations are determined by the Health Insurance Marketplace under Internal Revenue Code §36B and applicable federal regulations. “Plan Year 2026 Marketplace Plans and Prices Fact Sheet.” CMS.gov, October 28, 2025.\nhttps://www.cms.gov/newsroom/fact-sheets/plan-year-2026-marketplace-plans-prices-fact-sheet\nThis is a solicitation for insurance. Healthcare.com is a non-government website of HealthCare.com Insurance Services, LLC, a health insurance agency that presents health plans, which may include Affordable Care Act (ACA) plans, and private insurance plans, including short-term medical insurance or indemnity insurance based on the consumer's selection. Qualified ACA plans must meet or exceed the essential benefit requirements of the Affordable Care Act; non-ACA plans are not required to provide all of the essential benefit requirements contained in the Affordable Care Act. Pre-existing condition provisions, benefit availability, limitations and exclusions vary by plan type and state. You should review all plan details and product brochures before purchase. To qualify for ACA health insurance coverage outside of the open enrollment period, you must meet special enrollment requirements.\nIf you wish to unsubscribe from future mailings please click\nhere 🚪\nor write to:\n3401 N. Miami Avenue, Unit 205, Miami, FL 33127\nThis is an advertisement."
+}

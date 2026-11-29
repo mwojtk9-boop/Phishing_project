@@ -1,0 +1,42 @@
+{
+  "file": "ham_22.eml",
+  "ground_truth": "ham",
+  "headers": {
+    "from": "Matthias Haase <matthias_haase@bennewitz.com>",
+    "to": "rpm-zzzlist@freshrpms.net",
+    "subject": "Re: RedHat 8.0 and his own freetype",
+    "date": "Wed, 09 Oct 2002 08:36:02 +0200",
+    "return_path": "<rpm-zzzlist-admin@freshrpms.net>",
+    "reply_to": "rpm-zzzlist@freshrpms.net",
+    "from_domain": "bennewitz.com",
+    "return_path_domain": "freshrpms.net",
+    "from_vs_return_path_mismatch": true,
+    "from_vs_reply_to_mismatch": true
+  },
+  "auth": {
+    "spf": "none",
+    "dkim": "none",
+    "dmarc": "none",
+    "raw": []
+  },
+  "relays": {
+    "hop_count": 6,
+    "public_ips": [
+      "217.0.221.244",
+      "193.172.5.4"
+    ],
+    "received_chain": [
+      "from bennew01.localdomain (bennew01.localdomain [192.168.3.1])    by bennew01.localdomain (8.12.5/linuxconf) with SMTP id g996a33S019398 for    <rpm-list@freshrpms.net>; Wed, 9 Oct 2002 08:36:03 +0200",
+      "from bennew01.localdomain (pD900DDF4.dip.t-dialin.net    [217.0.221.244]) by egwn.net (8.11.6/8.11.6/EGWN) with ESMTP id    g996aAf01341 for <rpm-list@freshrpms.net>; Wed, 9 Oct 2002 08:36:10 +0200",
+      "from auth02.nl.egwn.net (localhost [127.0.0.1]) by egwn.net    (8.11.6/8.11.6/EGWN) with ESMTP id g996b2f06803; Wed, 9 Oct 2002 08:37:02    +0200",
+      "from egwn.net (ns2.egwn.net [193.172.5.4]) by    dogma.slashnull.org (8.11.6/8.11.6) with ESMTP id g996jAK22972 for    <zzzz-rpm@spamassassin.taint.org>; Wed, 9 Oct 2002 07:45:10 +0100",
+      "from jalapeno [127.0.0.1]\tby localhost with IMAP (fetchmail-5.9.0)\tfor zzzz@localhost (single-drop); Wed, 09 Oct 2002 10:51:28 +0100 (IST)",
+      "from localhost (jalapeno [127.0.0.1])\tby spamassassin.taint.org (Postfix) with ESMTP id 3254416F20\tfor <zzzz@localhost>; Wed,  9 Oct 2002 10:51:28 +0100 (IST)"
+    ]
+  },
+  "urls": [
+    "http://lists.freshrpms.net/mailman/listinfo/rpm-list"
+  ],
+  "attachments": [],
+  "body_text_preview": "On Tue, 08 Oct 2002 23:15:07 -0700\nBen Liblit <liblit@eecs.berkeley.edu> wrote:\n\n> Ick.  Perhaps this is why Red Hat turned the bytecode interpreter off. \n> It may improve non-antialiased rendering, but only at the expense of \n> making a mess of antialiased rendering.\n> \n> This may come down to a matter of personal aesthetics, but for my part, \n> I'm going back to Red Hat's standard packages with the bytecode \n> interpreter turned *off*.\nYes, confirmed, but for my part, I'm using mostly non-antialiased fonts\nand \nthey are true ugly without the bytecode interpreter enabled.\n\nRemember my stupid request about your RPM ;-)\n\n\n--\n  Regards from Germany\n                     Matthias\n\n\n_______________________________________________\nRPM-List mailing list <RPM-List@freshrpms.net>\nhttp://lists.freshrpms.net/mailman/listinfo/rpm-list"
+}
