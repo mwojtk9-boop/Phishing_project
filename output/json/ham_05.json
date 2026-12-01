@@ -1,5 +1,6 @@
 {
   "file": "ham_05.eml",
+  "format": "eml",
   "ground_truth": "ham",
   "headers": {
     "from": "Gary Lawrence Murphy <garym@canada.com>",

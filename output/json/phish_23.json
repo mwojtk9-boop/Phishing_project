@@ -1,5 +1,6 @@
 {
   "file": "phish_23.eml",
+  "format": "eml",
   "ground_truth": "phishing",
   "headers": {
     "from": "Walgreens, _ <83708@tuneuirlinne.com>",

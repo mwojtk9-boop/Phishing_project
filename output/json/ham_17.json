@@ -1,5 +1,6 @@
 {
   "file": "ham_17.eml",
+  "format": "eml",
   "ground_truth": "ham",
   "headers": {
     "from": "Tom <tomwhore@slack.net>",

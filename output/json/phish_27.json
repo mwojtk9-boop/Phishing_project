@@ -1,5 +1,6 @@
 {
   "file": "phish_27.eml",
+  "format": "eml",
   "ground_truth": "phishing",
   "headers": {
     "from": "\"Microsoft account team\", _ <j4dzi@r9ztfpy135.com>",

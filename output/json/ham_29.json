@@ -1,5 +1,6 @@
 {
   "file": "ham_29.eml",
+  "format": "eml",
   "ground_truth": "ham",
   "headers": {
     "from": "Lucas Gonze <lgonze@panix.com>",

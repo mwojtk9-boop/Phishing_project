@@ -1,5 +1,6 @@
 {
   "file": "phish_06.eml",
+  "format": "eml",
   "ground_truth": "phishing",
   "headers": {
     "from": "stockage Cloud ⚠️ <info@HO1MCS0IXYNFVECLD8PX79S1ZF81.com>",

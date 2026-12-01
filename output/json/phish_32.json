@@ -1,5 +1,6 @@
 {
   "file": "phish_32.eml",
+  "format": "eml",
   "ground_truth": "phishing",
   "headers": {
     "from": "\"Daniel Kroll ( FTX )\" <claims-cxqoz@cpms.iceapple.tech>",

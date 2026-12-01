@@ -1,5 +1,6 @@
 {
   "file": "phish_10.eml",
+  "format": "eml",
   "ground_truth": "phishing",
   "headers": {
     "from": "Cloud Storage <hello@CloudStorageyuk.com>",

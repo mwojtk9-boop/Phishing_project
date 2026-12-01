@@ -1,5 +1,6 @@
 {
   "file": "ham_13.eml",
+  "format": "eml",
   "ground_truth": "ham",
   "headers": {
     "from": "ask <rssfeeds@spamassassin.taint.org>",

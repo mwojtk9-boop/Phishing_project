@@ -1,5 +1,6 @@
 {
   "file": "phish_07.eml",
+  "format": "eml",
   "ground_truth": "phishing",
   "headers": {
     "from": "Correios <noreply@correios>",

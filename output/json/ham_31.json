@@ -1,5 +1,6 @@
 {
   "file": "ham_31.eml",
+  "format": "eml",
   "ground_truth": "ham",
   "headers": {
     "from": "Owen Byrne <owen@permafrost.net>",

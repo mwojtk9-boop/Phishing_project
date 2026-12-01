@@ -1,5 +1,6 @@
 {
   "file": "phish_18.eml",
+  "format": "eml",
   "ground_truth": "phishing",
   "headers": {
     "from": "LaserAway Services <OyatvzjOY@deck.socialja.com>",

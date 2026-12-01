@@ -1,5 +1,6 @@
 {
   "file": "phish_12.eml",
+  "format": "eml",
   "ground_truth": "phishing",
   "headers": {
     "from": "\"🌟 Viagra/Cialis-0,36$/0,54$\" <ex.pharmacy.online8@hotmail.com>",

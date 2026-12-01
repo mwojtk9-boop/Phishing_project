@@ -1,5 +1,6 @@
 {
   "file": "phish_31.eml",
+  "format": "eml",
   "ground_truth": "phishing",
   "headers": {
     "from": "your bonus today! <avery.williams@uiogamerisons01.onmicrosoft.com>",

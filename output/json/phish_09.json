@@ -1,5 +1,6 @@
 {
   "file": "phish_09.eml",
+  "format": "eml",
   "ground_truth": "phishing",
   "headers": {
     "from": "Rate Kick Home <l422xyao1llw@crown.smarthouseer.co>",

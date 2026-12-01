@@ -1,5 +1,6 @@
 {
   "file": "phish_24.eml",
+  "format": "eml",
   "ground_truth": "phishing",
   "headers": {
     "from": "Deutsche Bahn <phishing@pot>, Deutsche Bahn <service@stayfriends.de>",

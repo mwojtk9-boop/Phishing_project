@@ -1,5 +1,6 @@
 {
   "file": "phish_30.eml",
+  "format": "eml",
   "ground_truth": "phishing",
   "headers": {
     "from": "Sketchfab <community@sketchfab.com>",

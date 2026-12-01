@@ -1,5 +1,6 @@
 {
   "file": "ham_24.eml",
+  "format": "eml",
   "ground_truth": "ham",
   "headers": {
     "from": "Tim Chapman <timc@2ubh.com>",

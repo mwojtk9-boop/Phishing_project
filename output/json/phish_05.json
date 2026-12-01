@@ -1,5 +1,6 @@
 {
   "file": "phish_05.eml",
+  "format": "eml",
   "ground_truth": "phishing",
   "headers": {
     "from": "\"Ihre Julia Weber (Kundenbetreuung)\" <noreply@𝗸𝗮𝘂𝗳𝗹𝗮𝗻𝗱-𝗺𝗮𝗿𝗸𝘁𝗽𝗹𝗮𝘁𝘇.𝗱𝗲>",

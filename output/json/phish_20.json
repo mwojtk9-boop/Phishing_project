@@ -1,5 +1,6 @@
 {
   "file": "phish_20.eml",
+  "format": "eml",
   "ground_truth": "phishing",
   "headers": {
     "from": "Tikitaka <noreply@trent11-27c37.firebaseapp.com>",

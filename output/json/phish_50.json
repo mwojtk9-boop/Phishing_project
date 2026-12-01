@@ -1,5 +1,6 @@
 {
   "file": "phish_50.eml",
+  "format": "eml",
   "ground_truth": "phishing",
   "headers": {
     "from": "Cointracker <cointracker@email.salonized.com>",

@@ -1,5 +1,6 @@
 {
   "file": "phish_01.eml",
+  "format": "eml",
   "ground_truth": "phishing",
   "headers": {
     "from": "Jackpot-Verifizierung <noreply@g1q2vq2wegv.firebaseapp.com>",

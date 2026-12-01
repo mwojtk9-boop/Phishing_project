@@ -1,5 +1,6 @@
 {
   "file": "phish_41.eml",
+  "format": "eml",
   "ground_truth": "phishing",
   "headers": {
     "from": "Team Support <noreply.deliverymessage-l9d875r2l1or41e@jurnalsidoarjo.com>",

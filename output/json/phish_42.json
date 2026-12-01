@@ -1,5 +1,6 @@
 {
   "file": "phish_42.eml",
+  "format": "eml",
   "ground_truth": "phishing",
   "headers": {
     "from": "Jennifer Aguirre <jennifer.aguirremz@ugelilo.moqueguaeduca.edu.pe>",

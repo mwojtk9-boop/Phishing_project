@@ -1,5 +1,6 @@
 {
   "file": "phish_37.eml",
+  "format": "eml",
   "ground_truth": "phishing",
   "headers": {
     "from": "Stella Schinner <stellaschinner53@gmail.com>",

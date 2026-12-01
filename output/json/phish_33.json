@@ -1,5 +1,6 @@
 {
   "file": "phish_33.eml",
+  "format": "eml",
   "ground_truth": "phishing",
   "headers": {
     "from": "Typeform Notifications <notifications@typeform.com>",

@@ -1,5 +1,6 @@
 {
   "file": "phish_47.eml",
+  "format": "eml",
   "ground_truth": "phishing",
   "headers": {
     "from": "Membership Service <dono-treply-a7ibk9slwvqlkuyhe5t1@thanhnienviet.net>",

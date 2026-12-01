@@ -1,5 +1,6 @@
 {
   "file": "phish_03.eml",
+  "format": "eml",
   "ground_truth": "phishing",
   "headers": {
     "from": "Bath Savings <TSgBsjq@eaux.smedialy.com>",

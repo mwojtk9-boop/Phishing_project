@@ -1,5 +1,6 @@
 {
   "file": "phish_43.eml",
+  "format": "eml",
   "ground_truth": "phishing",
   "headers": {
     "from": "E-Receipt Confirmation <w3.premium@w3.fusionenergycanada.ca>",

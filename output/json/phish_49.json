@@ -1,5 +1,6 @@
 {
   "file": "phish_49.eml",
+  "format": "eml",
   "ground_truth": "phishing",
   "headers": {
     "from": "Joyce Mullen <joyce.mul891@sskhamiton.cfd>",

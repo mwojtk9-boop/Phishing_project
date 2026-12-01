@@ -1,5 +1,6 @@
 {
   "file": "ham_30.eml",
+  "format": "eml",
   "ground_truth": "ham",
   "headers": {
     "from": "Robin Lynn Frank <rlfrank@paradigm-omega.com>",

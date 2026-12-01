@@ -1,5 +1,6 @@
 {
   "file": "ham_42.eml",
+  "format": "eml",
   "ground_truth": "ham",
   "headers": {
     "from": "James Rogers <jamesr@best.com>",

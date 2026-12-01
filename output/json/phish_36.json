@@ -1,5 +1,6 @@
 {
   "file": "phish_36.eml",
+  "format": "eml",
   "ground_truth": "phishing",
   "headers": {
     "from": "\"(Banco CentraI) - Valores a Receber - Protocolo: 782138398640256\" <dsafqw34567@gmail.com>",

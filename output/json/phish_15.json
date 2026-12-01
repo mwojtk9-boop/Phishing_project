@@ -1,5 +1,6 @@
 {
   "file": "phish_15.eml",
+  "format": "eml",
   "ground_truth": "phishing",
   "headers": {
     "from": "\"Caine Washabaugh (via Apresentações Google)\" <drive-shares-noreply@google.com>",

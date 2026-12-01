@@ -3,7 +3,7 @@
 Pipeline do automatycznej analizy zgłoszeń phishingowych (od parsowania wiadomości `.eml`/`.msg`, przez analizę nagłówków, wzbogacanie TI, skanowanie YARA i detonację w CAPE, po werdykt, ewaluację LLM i eksport IoC do MISP).
 
 ## Status realizacji wymagań
-- [x] PH.1 – Parsowanie `.eml` *(w trakcie: obsługa `.msg`)*
+- [x] PH.1 – Parsowanie `.eml` i `.msg`
 - [x] PH.2 – Analiza nagłówków (SPF, DKIM, DMARC, ścieżka relayów)
 - [ ] PH.3 – Ekstrakcja i wzbogacanie URL oraz załączników (TI)
 - [ ] PH.4 – Detonacja w CAPE Sandbox oraz skanowanie YARA

@@ -1,5 +1,6 @@
 {
   "file": "phish_25.eml",
+  "format": "eml",
   "ground_truth": "phishing",
   "headers": {
     "from": "\"DocuSign via files phishing@pot-f-p\" <rolf@juerss.net>",

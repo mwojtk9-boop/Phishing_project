@@ -1,5 +1,6 @@
 {
   "file": "ham_22.eml",
+  "format": "eml",
   "ground_truth": "ham",
   "headers": {
     "from": "Matthias Haase <matthias_haase@bennewitz.com>",

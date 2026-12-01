@@ -1,5 +1,6 @@
 {
   "file": "ham_04.eml",
+  "format": "eml",
   "ground_truth": "ham",
   "headers": {
     "from": "\"Mr. FoRK\" <fork_list@hotmail.com>",

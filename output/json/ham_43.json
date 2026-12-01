@@ -1,5 +1,6 @@
 {
   "file": "ham_43.eml",
+  "format": "eml",
   "ground_truth": "ham",
   "headers": {
     "from": "Daniel Quinlan <quinlan@pathname.com>",

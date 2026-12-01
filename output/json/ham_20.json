@@ -1,5 +1,6 @@
 {
   "file": "ham_20.eml",
+  "format": "eml",
   "ground_truth": "ham",
   "headers": {
     "from": "Justin Shore <listuser@neo.pittstate.edu>",

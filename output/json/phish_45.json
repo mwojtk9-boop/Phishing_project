@@ -1,5 +1,6 @@
 {
   "file": "phish_45.eml",
+  "format": "eml",
   "ground_truth": "phishing",
   "headers": {
     "from": "E-Receipt Notice <189.152.152.123.peyja@neo.karenphillips.com>",

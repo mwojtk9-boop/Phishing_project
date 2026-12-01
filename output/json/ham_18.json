@@ -1,5 +1,6 @@
 {
   "file": "ham_18.eml",
+  "format": "eml",
   "ground_truth": "ham",
   "headers": {
     "from": "Matthias Saou <matthias@rpmforge.net>",

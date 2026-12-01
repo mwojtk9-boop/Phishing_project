@@ -1,5 +1,6 @@
 {
   "file": "ham_28.eml",
+  "format": "eml",
   "ground_truth": "ham",
   "headers": {
     "from": "Sven Willenberger <sven@dmv.com>",

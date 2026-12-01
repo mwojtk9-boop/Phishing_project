@@ -1,5 +1,6 @@
 {
   "file": "ham_39.eml",
+  "format": "eml",
   "ground_truth": "ham",
   "headers": {
     "from": "Allan Jensen <lists@snotboble.net>",

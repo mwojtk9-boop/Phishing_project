@@ -1,5 +1,6 @@
 {
   "file": "phish_44.eml",
+  "format": "eml",
   "ground_truth": "phishing",
   "headers": {
     "from": "\"no-reply@notifications.app.Mrv\" <nicoles@wmiworldwide.com>",

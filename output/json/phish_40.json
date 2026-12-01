@@ -1,5 +1,6 @@
 {
   "file": "phish_40.eml",
+  "format": "eml",
   "ground_truth": "phishing",
   "headers": {
     "from": "Clare Hultz <clarehultzwlucjckl@gmail.com>",

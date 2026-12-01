@@ -1,5 +1,6 @@
 {
   "file": "phish_48.eml",
+  "format": "eml",
   "ground_truth": "phishing",
   "headers": {
     "from": "Paolo Reggiani <Paol.Reggiani@moss.it>",

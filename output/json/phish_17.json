@@ -1,5 +1,6 @@
 {
   "file": "phish_17.eml",
+  "format": "eml",
   "ground_truth": "phishing",
   "headers": {
     "from": "\"Peacock - Limited offer $2.00 sign up\", _ <qbfszzsmdzjdowc@nebve85tm43s16jl1ym4.com>",

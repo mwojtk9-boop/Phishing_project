@@ -1,5 +1,6 @@
 {
   "file": "phish_39.eml",
+  "format": "eml",
   "ground_truth": "phishing",
   "headers": {
     "from": "Billing-Online <admin@arbe.org.uk>",

@@ -1,5 +1,6 @@
 {
   "file": "ham_01.eml",
+  "format": "eml",
   "ground_truth": "ham",
   "headers": {
     "from": "Matthias Saou <matthias@egwn.net>",

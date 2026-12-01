@@ -1,5 +1,6 @@
 {
   "file": "ham_12.eml",
+  "format": "eml",
   "ground_truth": "ham",
   "headers": {
     "from": "Dag Nygren <dag@newtech.fi>",

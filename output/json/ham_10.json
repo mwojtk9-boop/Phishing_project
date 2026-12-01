@@ -1,5 +1,6 @@
 {
   "file": "ham_10.eml",
+  "format": "eml",
   "ground_truth": "ham",
   "headers": {
     "from": "\"Adam L. Beberg\" <beberg@mithral.com>",

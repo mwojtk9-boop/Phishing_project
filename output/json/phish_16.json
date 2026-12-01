@@ -1,5 +1,6 @@
 {
   "file": "phish_16.eml",
+  "format": "eml",
   "ground_truth": "phishing",
   "headers": {
     "from": "NunaWave Health <NEW_OFFRE_1_26212@monkey21.de-nofisa.cloud>",

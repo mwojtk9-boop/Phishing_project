@@ -1,5 +1,6 @@
 {
   "file": "phish_08.eml",
+  "format": "eml",
   "ground_truth": "phishing",
   "headers": {
     "from": "No Deposit to Play! <skyler.flores1@totaliuyt03.onmicrosoft.com>",

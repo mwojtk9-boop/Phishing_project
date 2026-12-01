@@ -1,5 +1,6 @@
 {
   "file": "phish_21.eml",
+  "format": "eml",
   "ground_truth": "phishing",
   "headers": {
     "from": "bericht van de Gamma <𝘀𝘂𝗽𝗽𝗼𝗿𝘁@𝗚𝗮𝗺𝗺𝗮.𝗻𝗹>",

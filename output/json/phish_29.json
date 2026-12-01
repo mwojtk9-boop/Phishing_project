@@ -1,5 +1,6 @@
 {
   "file": "phish_29.eml",
+  "format": "eml",
   "ground_truth": "phishing",
   "headers": {
     "from": "khan Faizullah <travel@tedulous.com>",

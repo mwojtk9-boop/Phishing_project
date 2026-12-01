@@ -1,5 +1,6 @@
 {
   "file": "phish_11.eml",
+  "format": "eml",
   "ground_truth": "phishing",
   "headers": {
     "from": "🆘 Dringend <winter.wright@organisation45.onmicrosoft.com>",

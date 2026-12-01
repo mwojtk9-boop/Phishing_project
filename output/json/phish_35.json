@@ -1,5 +1,6 @@
 {
   "file": "phish_35.eml",
+  "format": "eml",
   "ground_truth": "phishing",
   "headers": {
     "from": "CAA - Car Emergency Kit Confirmation <nico.wilson@xcvgasionfas04.onmicrosoft.com>",

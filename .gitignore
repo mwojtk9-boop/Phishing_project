@@ -18,3 +18,4 @@ output/attachments/
 *.zip
 *.iso
 .DS_Store
+.pytest_cache/

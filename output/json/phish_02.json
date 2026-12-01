@@ -1,5 +1,6 @@
 {
   "file": "phish_02.eml",
+  "format": "eml",
   "ground_truth": "phishing",
   "headers": {
     "from": "Affordable Healthcare Plans <no-reply@oqtmuowctkjhod>",

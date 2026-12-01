@@ -1,5 +1,6 @@
 {
   "file": "ham_19.eml",
+  "format": "eml",
   "ground_truth": "ham",
   "headers": {
     "from": "Robert Elz <kre@munnari.OZ.AU>",
