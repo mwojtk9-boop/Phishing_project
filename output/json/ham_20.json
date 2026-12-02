@@ -119,5 +119,16 @@
       }
     },
     "files": {}
+  },
+  "attachment_analysis": {
+    "summary": {
+      "attachments_scanned": 0,
+      "mime_mismatches": 0,
+      "yara_total_matches": 0,
+      "detonation_candidates": 0,
+      "sandbox_max_score": 0.0,
+      "sandbox_verdicts": []
+    },
+    "items": []
   }
 }

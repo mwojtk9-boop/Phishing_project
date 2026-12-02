@@ -86,5 +86,46 @@
         }
       }
     }
+  },
+  "attachment_analysis": {
+    "summary": {
+      "attachments_scanned": 1,
+      "mime_mismatches": 0,
+      "yara_total_matches": 1,
+      "detonation_candidates": 1,
+      "sandbox_max_score": 0.0,
+      "sandbox_verdicts": []
+    },
+    "items": [
+      {
+        "filename": "📑Monthly Payable.htm",
+        "sha256": "b1b5ae6e1c3d59191dc3a4eb0f3532e3c6a9c64b1723a0f910cb149b8c311e2d",
+        "triage": {
+          "extension": ".htm",
+          "detected_mime": "text/html",
+          "extension_mismatch": false,
+          "size_bytes": 3079266,
+          "send_to_sandbox": true,
+          "decision_reason": "yara_match (1)"
+        },
+        "yara_matches": [
+          {
+            "rule": "Phish_HTML_Smuggling_Or_Obfuscation",
+            "tags": [],
+            "meta": {
+              "description": "Wykrywa techniki HTML smugglingu lub wielowarstwowo obfuskowany JavaScript (atob/eval) w zalacznikach HTML/HTM",
+              "severity": "high",
+              "mitre_attack": "T1027.006"
+            }
+          }
+        ],
+        "sandbox": {
+          "engine": "filescan.io",
+          "status": "timeout",
+          "flow_id": "6b180472f490ef0d75fe3c87",
+          "from_cache": false
+        }
+      }
+    ]
   }
 }

@@ -1,0 +1,670 @@
+{
+  "75fdb848eac332b4ca7d88f497e7ba7ebbb9a798d825b28cf1f87b9d7149e87f": {
+    "engine": "filescan.io",
+    "status": "success",
+    "flow_id": "6b17fc74db1f8000ae02d2d5",
+    "report_url": "https://www.filescan.io/uploads/6b17fc74db1f8000ae02d2d5",
+    "verdict": "MALICIOUS",
+    "threat_level": 1.0,
+    "score_0_10": 10.0,
+    "confidence": 1.0,
+    "tags": [
+      "andromeda",
+      "dropper",
+      "peexe",
+      "visual_basic"
+    ],
+    "signals": [
+      {
+        "description": "PE has a file icon",
+        "strength": 0.25
+      },
+      {
+        "description": "PE header has data execution prevention (DEP) disabled",
+        "strength": 0.5
+      },
+      {
+        "description": "PE header specifies incorrect checksum",
+        "strength": 0.5
+      },
+      {
+        "description": "PE is compiled as a GUI subsystem executable but lacks GUI-related API imports",
+        "strength": 0.5
+      },
+      {
+        "description": "OSINT source detected malicious resource",
+        "strength": 1.0
+      },
+      {
+        "description": "OSINT source detected benign resource(s)",
+        "strength": 0.1
+      }
+    ],
+    "subreports_count": 1
+  },
+  "a3897283d3452c9c8d6db325856863721510861f2eb8ac1aeefcc428a13d4564": {
+    "engine": "filescan.io",
+    "status": "success_partial",
+    "flow_id": "6b17fd1820ae37c8e88d218e",
+    "report_url": "https://www.filescan.io/uploads/6b17fd1820ae37c8e88d218e",
+    "verdict": "NO_THREAT",
+    "threat_level": 0.25,
+    "score_0_10": 2.5,
+    "confidence": 1.0,
+    "tags": [
+      "html",
+      "pdf"
+    ],
+    "signals": [
+      {
+        "description": "PDF contains less than 1.6KB of semantic information",
+        "strength": 0.25
+      },
+      {
+        "description": "PDF contains text that a human reader cannot see but a text extractor or an LLM can read",
+        "strength": 0.5
+      },
+      {
+        "description": "PDF contains data with a high entropy",
+        "strength": 0.1
+      },
+      {
+        "description": "PDF contains image with embedded clickable URL",
+        "strength": 0.25
+      },
+      {
+        "description": "PDF contains an actionable URL with a redirecting keyword",
+        "strength": 0.5
+      },
+      {
+        "description": "Found URL in the content of a PDF",
+        "strength": 0.25
+      },
+      {
+        "description": "PDF does not contain embedded files",
+        "strength": 0.25
+      },
+      {
+        "description": "PDF does not contain interactive streams",
+        "strength": 0.1
+      },
+      {
+        "description": "PDF does not contain embedded JavaScript",
+        "strength": 0.25
+      },
+      {
+        "description": "PDF contains clickable URLs in its embedded content",
+        "strength": 0.25
+      },
+      {
+        "description": "URL download failed or resulted in incomplete data",
+        "strength": 0.0
+      },
+      {
+        "description": "OSINT source detected suspicious resource",
+        "strength": 0.5
+      },
+      {
+        "description": "OSINT source detected benign resource(s)",
+        "strength": 0.1
+      },
+      {
+        "description": "URL reputation predictor detected a suspicious URL",
+        "strength": 0.5
+      },
+      {
+        "description": "OSINT source detected benign resource(s)",
+        "strength": 0.1
+      }
+    ],
+    "subreports_count": 1,
+    "from_cache": false
+  },
+  "290b152e8d0aa43415323ac98933eca7bcbf39ac8f9e493b455dfaa0cb3c7aa4": {
+    "engine": "filescan.io",
+    "status": "success_partial",
+    "flow_id": "6b17fdd5db1f8000ae02d3e1",
+    "report_url": "https://www.filescan.io/uploads/6b17fdd5db1f8000ae02d3e1",
+    "verdict": "LIKELY_MALICIOUS",
+    "threat_level": 0.75,
+    "score_0_10": 7.5,
+    "confidence": 1.0,
+    "tags": [
+      "captcha",
+      "html",
+      "macros",
+      "obfuscated",
+      "pdf",
+      "phishing"
+    ],
+    "signals": [
+      {
+        "description": "Found a domain referencing an URL shortener service",
+        "strength": 0.25
+      },
+      {
+        "description": "PDF contains text that a human reader cannot see but a text extractor or an LLM can read",
+        "strength": 0.5
+      },
+      {
+        "description": "Contains references to companies often used in phishing context",
+        "strength": 0.25
+      },
+      {
+        "description": "PDF contains data with a high entropy",
+        "strength": 0.1
+      },
+      {
+        "description": "PDF contains pages without extractable text",
+        "strength": 0.1
+      },
+      {
+        "description": "Found a domain referencing a trusted site commonly abused by attackers",
+        "strength": 0.25
+      },
+      {
+        "description": "Found URL in the content of a PDF",
+        "strength": 0.25
+      },
+      {
+        "description": "PDF does not contain embedded files",
+        "strength": 0.25
+      },
+      {
+        "description": "PDF does not contain embedded JavaScript",
+        "strength": 0.25
+      },
+      {
+        "description": "PDF contains interesting streams",
+        "strength": 0.25
+      },
+      {
+        "description": "PDF contains clickable URLs in its embedded content",
+        "strength": 0.25
+      },
+      {
+        "description": "URL download failed or resulted in incomplete data",
+        "strength": 0.0
+      },
+      {
+        "description": "OSINT source detected malicious resource",
+        "strength": 0.75
+      },
+      {
+        "description": "Found a domain referencing a social media service",
+        "strength": 0.1
+      },
+      {
+        "description": "HTML page contains form action sending data to external source",
+        "strength": 0.25
+      }
+    ],
+    "subreports_count": 1,
+    "from_cache": false
+  },
+  "4cbed4f4b5199e3e4a4126580af8a4d07f155faa4038de920f9d6d18fe0f0e27": {
+    "engine": "filescan.io",
+    "status": "success",
+    "flow_id": "6b17fe1620ae37c8e88d2547",
+    "report_url": "https://www.filescan.io/uploads/6b17fe1620ae37c8e88d2547",
+    "verdict": "NO_THREAT",
+    "threat_level": 0.25,
+    "score_0_10": 2.5,
+    "confidence": 1.0,
+    "tags": [
+      "pdf"
+    ],
+    "signals": [
+      {
+        "description": "PDF contains data with a high entropy",
+        "strength": 0.1
+      },
+      {
+        "description": "PDF does not contain any URL",
+        "strength": 0.1
+      },
+      {
+        "description": "PDF does not contain embedded files",
+        "strength": 0.25
+      },
+      {
+        "description": "PDF does not contain interactive streams",
+        "strength": 0.1
+      },
+      {
+        "description": "PDF does not contain embedded JavaScript",
+        "strength": 0.25
+      },
+      {
+        "description": "PDF does not contain any clickable URL",
+        "strength": 0.25
+      },
+      {
+        "description": "OSINT source detected suspicious resource",
+        "strength": 0.5
+      }
+    ],
+    "subreports_count": 1,
+    "from_cache": false
+  },
+  "557fa3c8903e37ae3ce06e6ff62389e50f33d37811c1e7fc406be000ace1541e": {
+    "engine": "filescan.io",
+    "status": "success",
+    "flow_id": "6b17fed720ae37c8e88d2831",
+    "report_url": "https://www.filescan.io/uploads/6b17fed720ae37c8e88d2831",
+    "verdict": "LIKELY_MALICIOUS",
+    "threat_level": 0.75,
+    "score_0_10": 7.5,
+    "confidence": 1.0,
+    "tags": [
+      "html",
+      "pdf",
+      "phishing"
+    ],
+    "signals": [
+      {
+        "description": "PDF contains very few characters per page",
+        "strength": 0.25
+      },
+      {
+        "description": "Found a domain referencing an URL shortener service",
+        "strength": 0.25
+      },
+      {
+        "description": "PDF contains data with a high entropy",
+        "strength": 0.1
+      },
+      {
+        "description": "PDF contains pages without extractable text",
+        "strength": 0.1
+      },
+      {
+        "description": "Found URL in the content of a PDF",
+        "strength": 0.25
+      },
+      {
+        "description": "PDF does not contain embedded files",
+        "strength": 0.25
+      },
+      {
+        "description": "PDF does not contain interactive streams",
+        "strength": 0.1
+      },
+      {
+        "description": "PDF does not contain embedded JavaScript",
+        "strength": 0.25
+      },
+      {
+        "description": "PDF does not contain any clickable URL",
+        "strength": 0.25
+      },
+      {
+        "description": "OSINT source detected malicious resource",
+        "strength": 0.75
+      }
+    ],
+    "subreports_count": 1,
+    "from_cache": false
+  },
+  "68176d9fc424e3645c36ae67d1d08f83cf59000df21adcf325d81527f2311c57": {
+    "engine": "filescan.io",
+    "status": "success_partial",
+    "flow_id": "6b17ff0520ae37c8e88d291b",
+    "report_url": "https://www.filescan.io/uploads/6b17ff0520ae37c8e88d291b",
+    "verdict": "MALICIOUS",
+    "threat_level": 1.0,
+    "score_0_10": 10.0,
+    "confidence": 1.0,
+    "tags": [
+      "html",
+      "pdf"
+    ],
+    "signals": [
+      {
+        "description": "PDF contains less than 1.6KB of semantic information",
+        "strength": 0.25
+      },
+      {
+        "description": "Contains references to companies often used in phishing context",
+        "strength": 0.25
+      },
+      {
+        "description": "PDF contains data with a high entropy",
+        "strength": 0.1
+      },
+      {
+        "description": "PDF contains a single clickable URL in its embedded content",
+        "strength": 0.25
+      },
+      {
+        "description": "Found URL in the content of a PDF",
+        "strength": 0.25
+      },
+      {
+        "description": "PDF does not contain embedded files",
+        "strength": 0.25
+      },
+      {
+        "description": "PDF does not contain interactive streams",
+        "strength": 0.1
+      },
+      {
+        "description": "PDF does not contain embedded JavaScript",
+        "strength": 0.25
+      },
+      {
+        "description": "OSINT source detected malicious resource",
+        "strength": 0.75
+      },
+      {
+        "description": "Found a base64 encoded http(s) URL prefix",
+        "strength": 0.25
+      },
+      {
+        "description": "Found artifact of base64 encoding/decoding",
+        "strength": 0.0
+      },
+      {
+        "description": "OSINT source detected malicious resource",
+        "strength": 1.0
+      },
+      {
+        "description": "OSINT source detected malicious resource",
+        "strength": 1.0
+      }
+    ],
+    "subreports_count": 1,
+    "from_cache": false
+  },
+  "efbec98065f13c21fb3bb36e767556fab3820713cf287813d0981820050a7eed": {
+    "engine": "filescan.io",
+    "status": "success",
+    "flow_id": "6b17ff4f20ae37c8e88d2a1a",
+    "report_url": "https://www.filescan.io/uploads/6b17ff4f20ae37c8e88d2a1a",
+    "verdict": "NO_THREAT",
+    "threat_level": 0.25,
+    "score_0_10": 2.5,
+    "confidence": 1.0,
+    "tags": [
+      "ics"
+    ],
+    "signals": [
+      {
+        "description": "Contains references to companies often used in phishing context",
+        "strength": 0.25
+      },
+      {
+        "description": "Found a living off the land (LotL) or Windows desktop utility string artifact",
+        "strength": 0.25
+      }
+    ],
+    "subreports_count": 1,
+    "from_cache": false
+  },
+  "18c295840642ecb775b1268d8ce353ed88f2a7b784c77231e4bf80a9bb216273": {
+    "engine": "filescan.io",
+    "status": "success",
+    "flow_id": "6b17ff6fda837afed828cd7f",
+    "report_url": "https://www.filescan.io/uploads/6b17ff6fda837afed828cd7f",
+    "verdict": "NO_THREAT",
+    "threat_level": 0.25,
+    "score_0_10": 2.5,
+    "confidence": 1.0,
+    "tags": [
+      "docx"
+    ],
+    "signals": [
+      {
+        "description": "Document does not have extractable OLE streams (VBA macros)",
+        "strength": 0.1
+      }
+    ],
+    "subreports_count": 1,
+    "from_cache": false
+  },
+  "2dbb5c169577e34b15a5ea589e877862a599bdfefca9d6978b769f3c0b77aa57": {
+    "engine": "filescan.io",
+    "status": "success",
+    "flow_id": "6b18005b20ae37c8e88d2ec7",
+    "report_url": "https://www.filescan.io/uploads/6b18005b20ae37c8e88d2ec7",
+    "verdict": "NO_THREAT",
+    "threat_level": 0.25,
+    "score_0_10": 2.5,
+    "confidence": 1.0,
+    "tags": [
+      "docx"
+    ],
+    "signals": [
+      {
+        "description": "Document does not have extractable OLE streams (VBA macros)",
+        "strength": 0.1
+      },
+      {
+        "description": "Office file contains little semantic information",
+        "strength": 0.25
+      }
+    ],
+    "subreports_count": 1,
+    "from_cache": false
+  },
+  "60b31cf185f9dc99d768d4068844fc8e239ce8c32cb056d6b1b94c5a2147fe35": {
+    "engine": "filescan.io",
+    "status": "success",
+    "flow_id": "6b18011820ae37c8e88d322e",
+    "report_url": "https://www.filescan.io/uploads/6b18011820ae37c8e88d322e",
+    "verdict": "NO_THREAT",
+    "threat_level": 0.25,
+    "score_0_10": 2.5,
+    "confidence": 1.0,
+    "tags": [
+      "docx",
+      "html",
+      "stripped"
+    ],
+    "signals": [
+      {
+        "description": "Contains references to companies often used in phishing context",
+        "strength": 0.25
+      },
+      {
+        "description": "Document does not have extractable OLE streams (VBA macros)",
+        "strength": 0.1
+      },
+      {
+        "description": "Contains a URL part of the semantic information",
+        "strength": 0.25
+      },
+      {
+        "description": "Found significant evidence of a stripped document",
+        "strength": 0.1
+      },
+      {
+        "description": "Found a call for action (e.g. 'enable macros', 'visit URL', etc.)",
+        "strength": 0.5
+      },
+      {
+        "description": "Found a base64 encoded http(s) URL prefix",
+        "strength": 0.25
+      },
+      {
+        "description": "Found artifact of base64 encoding/decoding",
+        "strength": 0.0
+      }
+    ],
+    "subreports_count": 1,
+    "from_cache": false
+  },
+  "450c6b49ca8d9d0d5d348cfb6440a3320b14164471e96ad2d8d350c2b872b5c4": {
+    "engine": "filescan.io",
+    "status": "success_partial",
+    "flow_id": "6b18018c20ae37c8e88d345e",
+    "report_url": "https://www.filescan.io/uploads/6b18018c20ae37c8e88d345e",
+    "verdict": "NO_THREAT",
+    "threat_level": 0.25,
+    "score_0_10": 2.5,
+    "confidence": 1.0,
+    "tags": [
+      "ics"
+    ],
+    "signals": [
+      {
+        "description": "Contains references to companies often used in phishing context",
+        "strength": 0.25
+      }
+    ],
+    "subreports_count": 1,
+    "from_cache": false
+  },
+  "658ef7702cabad78f2921b6942579f0bcc583b660f1c4618f8c43ea9e0e7eb78": {
+    "engine": "filescan.io",
+    "status": "success",
+    "flow_id": "6b1801f220ae37c8e88d362b",
+    "report_url": "https://www.filescan.io/uploads/6b1801f220ae37c8e88d362b",
+    "verdict": "NO_THREAT",
+    "threat_level": 0.25,
+    "score_0_10": 2.5,
+    "confidence": 1.0,
+    "tags": [
+      "ics"
+    ],
+    "signals": [],
+    "subreports_count": 1
+  },
+  "53643651e94f23455828fa739b29627036d2603bb3448cf4efd7c02fe382ff1b": {
+    "engine": "filescan.io",
+    "status": "success_partial",
+    "flow_id": "6b18039cf490ef0d75fe3947",
+    "report_url": "https://www.filescan.io/uploads/6b18039cf490ef0d75fe3947",
+    "verdict": "NO_THREAT",
+    "threat_level": 0.25,
+    "score_0_10": 2.5,
+    "confidence": 1.0,
+    "tags": [
+      "encrypted",
+      "pdf"
+    ],
+    "signals": [
+      {
+        "description": "OSINT source detected suspicious resource",
+        "strength": 0.5
+      },
+      {
+        "description": "PDF is protected by a password",
+        "strength": 0.5
+      },
+      {
+        "description": "PDF contains data with a high entropy",
+        "strength": 0.1
+      },
+      {
+        "description": "PDF does not contain any URL",
+        "strength": 0.1
+      },
+      {
+        "description": "PDF does not contain embedded files",
+        "strength": 0.25
+      },
+      {
+        "description": "PDF does not contain interactive streams",
+        "strength": 0.1
+      },
+      {
+        "description": "PDF does not contain embedded JavaScript",
+        "strength": 0.25
+      },
+      {
+        "description": "PDF does not contain any clickable URL",
+        "strength": 0.25
+      }
+    ],
+    "subreports_count": 1,
+    "from_cache": false
+  },
+  "b9cd6b1450e559a6560d5d0020c331f4e2700e2d4bbc367a61305db6ccec1cee": {
+    "engine": "filescan.io",
+    "status": "success",
+    "flow_id": "6b180402d79029151cea23a2",
+    "report_url": "https://www.filescan.io/uploads/6b180402d79029151cea23a2",
+    "verdict": "MALICIOUS",
+    "threat_level": 1.0,
+    "score_0_10": 10.0,
+    "confidence": 1.0,
+    "tags": [
+      "base64",
+      "dropper",
+      "html"
+    ],
+    "signals": [
+      {
+        "description": "HTML page is missing a favicon",
+        "strength": 0.25
+      },
+      {
+        "description": "HTML page contains Base64-decoding function",
+        "strength": 0.5
+      },
+      {
+        "description": "Emulation results contain suspicious activity",
+        "strength": 0.5
+      },
+      {
+        "description": "Contains embedded script files",
+        "strength": 0.5
+      },
+      {
+        "description": "OLE object creation during emulation",
+        "strength": 0.5
+      },
+      {
+        "description": "Emulation performs HTTP requests",
+        "strength": 0.25
+      },
+      {
+        "description": "Emulation launches processes",
+        "strength": 1.0
+      },
+      {
+        "description": "HTML page contains only Javascript code",
+        "strength": 0.5
+      },
+      {
+        "description": "HTML page contains low amount of body elements",
+        "strength": 0.25
+      },
+      {
+        "description": "OSINT source detected malicious resource",
+        "strength": 0.75
+      },
+      {
+        "description": "URL reputation predictor detected a suspicious URL",
+        "strength": 0.5
+      },
+      {
+        "description": "OSINT source detected malicious resource",
+        "strength": 1.0
+      }
+    ],
+    "subreports_count": 1,
+    "from_cache": false
+  },
+  "d7615035f1dfaaad7dadec7a761a386b6fe32e9cf61627aa1a6bd023567338ca": {
+    "engine": "filescan.io",
+    "status": "success",
+    "flow_id": "6b18051ed79029151cea2a34",
+    "report_url": "https://www.filescan.io/uploads/6b18051ed79029151cea2a34",
+    "verdict": "NO_THREAT",
+    "threat_level": 0.25,
+    "score_0_10": 2.5,
+    "confidence": 1.0,
+    "tags": [
+      "ics"
+    ],
+    "signals": [
+      {
+        "description": "Contains references to companies often used in phishing context",
+        "strength": 0.25
+      }
+    ],
+    "subreports_count": 1
+  }
+}

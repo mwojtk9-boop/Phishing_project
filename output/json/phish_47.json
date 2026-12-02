@@ -80,5 +80,79 @@
         }
       }
     }
+  },
+  "attachment_analysis": {
+    "summary": {
+      "attachments_scanned": 1,
+      "mime_mismatches": 0,
+      "yara_total_matches": 0,
+      "detonation_candidates": 1,
+      "sandbox_max_score": 2.5,
+      "sandbox_verdicts": [
+        "NO_THREAT"
+      ]
+    },
+    "items": [
+      {
+        "filename": "AMGV2UG-K6EYVM.docx",
+        "sha256": "60b31cf185f9dc99d768d4068844fc8e239ce8c32cb056d6b1b94c5a2147fe35",
+        "triage": {
+          "extension": ".docx",
+          "detected_mime": "application/vnd.openxmlformats-officedocument.wordprocessingml.document",
+          "extension_mismatch": false,
+          "size_bytes": 30883,
+          "send_to_sandbox": true,
+          "decision_reason": "high_risk_type (.docx)"
+        },
+        "yara_matches": [],
+        "sandbox": {
+          "engine": "filescan.io",
+          "status": "success",
+          "flow_id": "6b18011820ae37c8e88d322e",
+          "report_url": "https://www.filescan.io/uploads/6b18011820ae37c8e88d322e",
+          "verdict": "NO_THREAT",
+          "threat_level": 0.25,
+          "score_0_10": 2.5,
+          "confidence": 1.0,
+          "tags": [
+            "docx",
+            "html",
+            "stripped"
+          ],
+          "signals": [
+            {
+              "description": "Contains references to companies often used in phishing context",
+              "strength": 0.25
+            },
+            {
+              "description": "Document does not have extractable OLE streams (VBA macros)",
+              "strength": 0.1
+            },
+            {
+              "description": "Contains a URL part of the semantic information",
+              "strength": 0.25
+            },
+            {
+              "description": "Found significant evidence of a stripped document",
+              "strength": 0.1
+            },
+            {
+              "description": "Found a call for action (e.g. 'enable macros', 'visit URL', etc.)",
+              "strength": 0.5
+            },
+            {
+              "description": "Found a base64 encoded http(s) URL prefix",
+              "strength": 0.25
+            },
+            {
+              "description": "Found artifact of base64 encoding/decoding",
+              "strength": 0.0
+            }
+          ],
+          "subreports_count": 1,
+          "from_cache": true
+        }
+      }
+    ]
   }
 }

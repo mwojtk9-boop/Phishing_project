@@ -84,5 +84,92 @@
         }
       }
     }
+  },
+  "attachment_analysis": {
+    "summary": {
+      "attachments_scanned": 1,
+      "mime_mismatches": 0,
+      "yara_total_matches": 1,
+      "detonation_candidates": 1,
+      "sandbox_max_score": 2.5,
+      "sandbox_verdicts": [
+        "NO_THREAT"
+      ]
+    },
+    "items": [
+      {
+        "filename": "NlpYZCgrb0C8961.pdf",
+        "sha256": "53643651e94f23455828fa739b29627036d2603bb3448cf4efd7c02fe382ff1b",
+        "triage": {
+          "extension": ".pdf",
+          "detected_mime": "application/pdf",
+          "extension_mismatch": false,
+          "size_bytes": 107701,
+          "send_to_sandbox": true,
+          "decision_reason": "yara_match (1)"
+        },
+        "yara_matches": [
+          {
+            "rule": "Phish_PDF_Active_Actions",
+            "tags": [],
+            "meta": {
+              "description": "Wykrywa aktywne akcje w PDF (JavaScript, Launch, OpenAction/AA z linkiem)",
+              "severity": "high",
+              "mitre_attack": "T1566.001"
+            }
+          }
+        ],
+        "sandbox": {
+          "engine": "filescan.io",
+          "status": "success_partial",
+          "flow_id": "6b18039cf490ef0d75fe3947",
+          "report_url": "https://www.filescan.io/uploads/6b18039cf490ef0d75fe3947",
+          "verdict": "NO_THREAT",
+          "threat_level": 0.25,
+          "score_0_10": 2.5,
+          "confidence": 1.0,
+          "tags": [
+            "encrypted",
+            "pdf"
+          ],
+          "signals": [
+            {
+              "description": "OSINT source detected suspicious resource",
+              "strength": 0.5
+            },
+            {
+              "description": "PDF is protected by a password",
+              "strength": 0.5
+            },
+            {
+              "description": "PDF contains data with a high entropy",
+              "strength": 0.1
+            },
+            {
+              "description": "PDF does not contain any URL",
+              "strength": 0.1
+            },
+            {
+              "description": "PDF does not contain embedded files",
+              "strength": 0.25
+            },
+            {
+              "description": "PDF does not contain interactive streams",
+              "strength": 0.1
+            },
+            {
+              "description": "PDF does not contain embedded JavaScript",
+              "strength": 0.25
+            },
+            {
+              "description": "PDF does not contain any clickable URL",
+              "strength": 0.25
+            }
+          ],
+          "subreports_count": 1,
+          "from_cache": false
+        }
+      }
+    ]
   }
 }

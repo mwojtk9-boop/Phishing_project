@@ -167,5 +167,48 @@
         }
       }
     }
+  },
+  "attachment_analysis": {
+    "summary": {
+      "attachments_scanned": 1,
+      "mime_mismatches": 0,
+      "yara_total_matches": 0,
+      "detonation_candidates": 1,
+      "sandbox_max_score": 2.5,
+      "sandbox_verdicts": [
+        "NO_THREAT"
+      ]
+    },
+    "items": [
+      {
+        "filename": "Appointment.ics",
+        "sha256": "658ef7702cabad78f2921b6942579f0bcc583b660f1c4618f8c43ea9e0e7eb78",
+        "triage": {
+          "extension": ".ics",
+          "detected_mime": "text/calendar",
+          "extension_mismatch": false,
+          "size_bytes": 679,
+          "send_to_sandbox": true,
+          "decision_reason": "high_risk_type (.ics)"
+        },
+        "yara_matches": [],
+        "sandbox": {
+          "engine": "filescan.io",
+          "status": "success",
+          "flow_id": "6b1801f220ae37c8e88d362b",
+          "report_url": "https://www.filescan.io/uploads/6b1801f220ae37c8e88d362b",
+          "verdict": "NO_THREAT",
+          "threat_level": 0.25,
+          "score_0_10": 2.5,
+          "confidence": 1.0,
+          "tags": [
+            "ics"
+          ],
+          "signals": [],
+          "subreports_count": 1,
+          "from_cache": true
+        }
+      }
+    ]
   }
 }

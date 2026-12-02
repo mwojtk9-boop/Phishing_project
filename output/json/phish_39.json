@@ -111,5 +111,109 @@
         }
       }
     }
+  },
+  "attachment_analysis": {
+    "summary": {
+      "attachments_scanned": 1,
+      "mime_mismatches": 1,
+      "yara_total_matches": 1,
+      "detonation_candidates": 1,
+      "sandbox_max_score": 10.0,
+      "sandbox_verdicts": [
+        "MALICIOUS"
+      ]
+    },
+    "items": [
+      {
+        "filename": "HlGiLfODLD.html",
+        "sha256": "b9cd6b1450e559a6560d5d0020c331f4e2700e2d4bbc367a61305db6ccec1cee",
+        "triage": {
+          "extension": ".html",
+          "detected_mime": "application/javascript",
+          "extension_mismatch": true,
+          "size_bytes": 56568,
+          "send_to_sandbox": true,
+          "decision_reason": "extension_mismatch (.html vs application/javascript)"
+        },
+        "yara_matches": [
+          {
+            "rule": "Phish_HTML_Smuggling_Or_Obfuscation",
+            "tags": [],
+            "meta": {
+              "description": "Wykrywa techniki HTML smugglingu lub wielowarstwowo obfuskowany JavaScript (atob/eval) w zalacznikach HTML/HTM",
+              "severity": "high",
+              "mitre_attack": "T1027.006"
+            }
+          }
+        ],
+        "sandbox": {
+          "engine": "filescan.io",
+          "status": "success",
+          "flow_id": "6b180402d79029151cea23a2",
+          "report_url": "https://www.filescan.io/uploads/6b180402d79029151cea23a2",
+          "verdict": "MALICIOUS",
+          "threat_level": 1.0,
+          "score_0_10": 10.0,
+          "confidence": 1.0,
+          "tags": [
+            "base64",
+            "dropper",
+            "html"
+          ],
+          "signals": [
+            {
+              "description": "HTML page is missing a favicon",
+              "strength": 0.25
+            },
+            {
+              "description": "HTML page contains Base64-decoding function",
+              "strength": 0.5
+            },
+            {
+              "description": "Emulation results contain suspicious activity",
+              "strength": 0.5
+            },
+            {
+              "description": "Contains embedded script files",
+              "strength": 0.5
+            },
+            {
+              "description": "OLE object creation during emulation",
+              "strength": 0.5
+            },
+            {
+              "description": "Emulation performs HTTP requests",
+              "strength": 0.25
+            },
+            {
+              "description": "Emulation launches processes",
+              "strength": 1.0
+            },
+            {
+              "description": "HTML page contains only Javascript code",
+              "strength": 0.5
+            },
+            {
+              "description": "HTML page contains low amount of body elements",
+              "strength": 0.25
+            },
+            {
+              "description": "OSINT source detected malicious resource",
+              "strength": 0.75
+            },
+            {
+              "description": "URL reputation predictor detected a suspicious URL",
+              "strength": 0.5
+            },
+            {
+              "description": "OSINT source detected malicious resource",
+              "strength": 1.0
+            }
+          ],
+          "subreports_count": 1,
+          "from_cache": false
+        }
+      }
+    ]
   }
 }

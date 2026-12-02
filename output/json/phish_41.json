@@ -80,5 +80,112 @@
         }
       }
     }
+  },
+  "attachment_analysis": {
+    "summary": {
+      "attachments_scanned": 1,
+      "mime_mismatches": 0,
+      "yara_total_matches": 1,
+      "detonation_candidates": 1,
+      "sandbox_max_score": 10.0,
+      "sandbox_verdicts": [
+        "MALICIOUS"
+      ]
+    },
+    "items": [
+      {
+        "filename": "D͏e͏t͏a͏i͏I͏s͏_S͏t͏a͏t͏e͏m͏e͏n͏t͏_A͏M͏Z͏_263005726.pdf",
+        "sha256": "68176d9fc424e3645c36ae67d1d08f83cf59000df21adcf325d81527f2311c57",
+        "triage": {
+          "extension": ".pdf",
+          "detected_mime": "application/pdf",
+          "extension_mismatch": false,
+          "size_bytes": 24627,
+          "send_to_sandbox": true,
+          "decision_reason": "yara_match (1)"
+        },
+        "yara_matches": [
+          {
+            "rule": "Phish_PDF_External_Link_Annotation",
+            "tags": [],
+            "meta": {
+              "description": "Wykrywa dokument PDF z klikalnymi adnotacjami prowadzacymi do zewnetrznych URL (czesty wektor phishingu)",
+              "severity": "low",
+              "mitre_attack": "T1566.001"
+            }
+          }
+        ],
+        "sandbox": {
+          "engine": "filescan.io",
+          "status": "success_partial",
+          "flow_id": "6b17ff0520ae37c8e88d291b",
+          "report_url": "https://www.filescan.io/uploads/6b17ff0520ae37c8e88d291b",
+          "verdict": "MALICIOUS",
+          "threat_level": 1.0,
+          "score_0_10": 10.0,
+          "confidence": 1.0,
+          "tags": [
+            "html",
+            "pdf"
+          ],
+          "signals": [
+            {
+              "description": "PDF contains less than 1.6KB of semantic information",
+              "strength": 0.25
+            },
+            {
+              "description": "Contains references to companies often used in phishing context",
+              "strength": 0.25
+            },
+            {
+              "description": "PDF contains data with a high entropy",
+              "strength": 0.1
+            },
+            {
+              "description": "PDF contains a single clickable URL in its embedded content",
+              "strength": 0.25
+            },
+            {
+              "description": "Found URL in the content of a PDF",
+              "strength": 0.25
+            },
+            {
+              "description": "PDF does not contain embedded files",
+              "strength": 0.25
+            },
+            {
+              "description": "PDF does not contain interactive streams",
+              "strength": 0.1
+            },
+            {
+              "description": "PDF does not contain embedded JavaScript",
+              "strength": 0.25
+            },
+            {
+              "description": "OSINT source detected malicious resource",
+              "strength": 0.75
+            },
+            {
+              "description": "Found a base64 encoded http(s) URL prefix",
+              "strength": 0.25
+            },
+            {
+              "description": "Found artifact of base64 encoding/decoding",
+              "strength": 0.0
+            },
+            {
+              "description": "OSINT source detected malicious resource",
+              "strength": 1.0
+            },
+            {
+              "description": "OSINT source detected malicious resource",
+              "strength": 1.0
+            }
+          ],
+          "subreports_count": 1,
+          "from_cache": true
+        }
+      }
+    ]
   }
 }

@@ -81,5 +81,133 @@
         }
       }
     }
+  },
+  "attachment_analysis": {
+    "summary": {
+      "attachments_scanned": 1,
+      "mime_mismatches": 0,
+      "yara_total_matches": 2,
+      "detonation_candidates": 1,
+      "sandbox_max_score": 7.5,
+      "sandbox_verdicts": [
+        "LIKELY_MALICIOUS"
+      ]
+    },
+    "items": [
+      {
+        "filename": "You_have_24_hours_to_withdraw_16.343%24-4416.pdf",
+        "sha256": "290b152e8d0aa43415323ac98933eca7bcbf39ac8f9e493b455dfaa0cb3c7aa4",
+        "triage": {
+          "extension": ".pdf",
+          "detected_mime": "application/pdf",
+          "extension_mismatch": false,
+          "size_bytes": 187679,
+          "send_to_sandbox": true,
+          "decision_reason": "yara_match (2)"
+        },
+        "yara_matches": [
+          {
+            "rule": "Phish_PDF_Active_Actions",
+            "tags": [],
+            "meta": {
+              "description": "Wykrywa aktywne akcje w PDF (JavaScript, Launch, OpenAction/AA z linkiem)",
+              "severity": "high",
+              "mitre_attack": "T1566.001"
+            }
+          },
+          {
+            "rule": "Phish_PDF_External_Link_Annotation",
+            "tags": [],
+            "meta": {
+              "description": "Wykrywa dokument PDF z klikalnymi adnotacjami prowadzacymi do zewnetrznych URL (czesty wektor phishingu)",
+              "severity": "low",
+              "mitre_attack": "T1566.001"
+            }
+          }
+        ],
+        "sandbox": {
+          "engine": "filescan.io",
+          "status": "success_partial",
+          "flow_id": "6b17fdd5db1f8000ae02d3e1",
+          "report_url": "https://www.filescan.io/uploads/6b17fdd5db1f8000ae02d3e1",
+          "verdict": "LIKELY_MALICIOUS",
+          "threat_level": 0.75,
+          "score_0_10": 7.5,
+          "confidence": 1.0,
+          "tags": [
+            "captcha",
+            "html",
+            "macros",
+            "obfuscated",
+            "pdf",
+            "phishing"
+          ],
+          "signals": [
+            {
+              "description": "Found a domain referencing an URL shortener service",
+              "strength": 0.25
+            },
+            {
+              "description": "PDF contains text that a human reader cannot see but a text extractor or an LLM can read",
+              "strength": 0.5
+            },
+            {
+              "description": "Contains references to companies often used in phishing context",
+              "strength": 0.25
+            },
+            {
+              "description": "PDF contains data with a high entropy",
+              "strength": 0.1
+            },
+            {
+              "description": "PDF contains pages without extractable text",
+              "strength": 0.1
+            },
+            {
+              "description": "Found a domain referencing a trusted site commonly abused by attackers",
+              "strength": 0.25
+            },
+            {
+              "description": "Found URL in the content of a PDF",
+              "strength": 0.25
+            },
+            {
+              "description": "PDF does not contain embedded files",
+              "strength": 0.25
+            },
+            {
+              "description": "PDF does not contain embedded JavaScript",
+              "strength": 0.25
+            },
+            {
+              "description": "PDF contains interesting streams",
+              "strength": 0.25
+            },
+            {
+              "description": "PDF contains clickable URLs in its embedded content",
+              "strength": 0.25
+            },
+            {
+              "description": "URL download failed or resulted in incomplete data",
+              "strength": 0.0
+            },
+            {
+              "description": "OSINT source detected malicious resource",
+              "strength": 0.75
+            },
+            {
+              "description": "Found a domain referencing a social media service",
+              "strength": 0.1
+            },
+            {
+              "description": "HTML page contains form action sending data to external source",
+              "strength": 0.25
+            }
+          ],
+          "subreports_count": 1,
+          "from_cache": true
+        }
+      }
+    ]
   }
 }

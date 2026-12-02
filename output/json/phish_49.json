@@ -166,5 +166,63 @@
         }
       }
     }
+  },
+  "attachment_analysis": {
+    "summary": {
+      "attachments_scanned": 1,
+      "mime_mismatches": 0,
+      "yara_total_matches": 1,
+      "detonation_candidates": 1,
+      "sandbox_max_score": 2.5,
+      "sandbox_verdicts": [
+        "NO_THREAT"
+      ]
+    },
+    "items": [
+      {
+        "filename": "invite.ics",
+        "sha256": "450c6b49ca8d9d0d5d348cfb6440a3320b14164471e96ad2d8d350c2b872b5c4",
+        "triage": {
+          "extension": ".ics",
+          "detected_mime": "text/calendar",
+          "extension_mismatch": false,
+          "size_bytes": 1918,
+          "send_to_sandbox": true,
+          "decision_reason": "yara_match (1)"
+        },
+        "yara_matches": [
+          {
+            "rule": "Phish_Calendar_Invite_Phishing_Lure",
+            "tags": [],
+            "meta": {
+              "description": "Wykrywa zaproszenia kalendarzowe (.ics) z zewnetrznym linkiem lub osadzonym HTML imitujacym paragon/wysylke",
+              "severity": "medium",
+              "mitre_attack": "T1566.001"
+            }
+          }
+        ],
+        "sandbox": {
+          "engine": "filescan.io",
+          "status": "success_partial",
+          "flow_id": "6b18018c20ae37c8e88d345e",
+          "report_url": "https://www.filescan.io/uploads/6b18018c20ae37c8e88d345e",
+          "verdict": "NO_THREAT",
+          "threat_level": 0.25,
+          "score_0_10": 2.5,
+          "confidence": 1.0,
+          "tags": [
+            "ics"
+          ],
+          "signals": [
+            {
+              "description": "Contains references to companies often used in phishing context",
+              "strength": 0.25
+            }
+          ],
+          "subreports_count": 1,
+          "from_cache": true
+        }
+      }
+    ]
   }
 }

@@ -131,5 +131,77 @@
         }
       }
     }
+  },
+  "attachment_analysis": {
+    "summary": {
+      "attachments_scanned": 1,
+      "mime_mismatches": 0,
+      "yara_total_matches": 0,
+      "detonation_candidates": 1,
+      "sandbox_max_score": 2.5,
+      "sandbox_verdicts": [
+        "NO_THREAT"
+      ]
+    },
+    "items": [
+      {
+        "filename": "fatura.pdf",
+        "sha256": "4cbed4f4b5199e3e4a4126580af8a4d07f155faa4038de920f9d6d18fe0f0e27",
+        "triage": {
+          "extension": ".pdf",
+          "detected_mime": "application/pdf",
+          "extension_mismatch": false,
+          "size_bytes": 307576,
+          "send_to_sandbox": true,
+          "decision_reason": "high_risk_type (.pdf)"
+        },
+        "yara_matches": [],
+        "sandbox": {
+          "engine": "filescan.io",
+          "status": "success",
+          "flow_id": "6b17fe1620ae37c8e88d2547",
+          "report_url": "https://www.filescan.io/uploads/6b17fe1620ae37c8e88d2547",
+          "verdict": "NO_THREAT",
+          "threat_level": 0.25,
+          "score_0_10": 2.5,
+          "confidence": 1.0,
+          "tags": [
+            "pdf"
+          ],
+          "signals": [
+            {
+              "description": "PDF contains data with a high entropy",
+              "strength": 0.1
+            },
+            {
+              "description": "PDF does not contain any URL",
+              "strength": 0.1
+            },
+            {
+              "description": "PDF does not contain embedded files",
+              "strength": 0.25
+            },
+            {
+              "description": "PDF does not contain interactive streams",
+              "strength": 0.1
+            },
+            {
+              "description": "PDF does not contain embedded JavaScript",
+              "strength": 0.25
+            },
+            {
+              "description": "PDF does not contain any clickable URL",
+              "strength": 0.25
+            },
+            {
+              "description": "OSINT source detected suspicious resource",
+              "strength": 0.5
+            }
+          ],
+          "subreports_count": 1,
+          "from_cache": true
+        }
+      }
+    ]
   }
 }

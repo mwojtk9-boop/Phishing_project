@@ -80,5 +80,53 @@
         }
       }
     }
+  },
+  "attachment_analysis": {
+    "summary": {
+      "attachments_scanned": 1,
+      "mime_mismatches": 0,
+      "yara_total_matches": 0,
+      "detonation_candidates": 1,
+      "sandbox_max_score": 2.5,
+      "sandbox_verdicts": [
+        "NO_THREAT"
+      ]
+    },
+    "items": [
+      {
+        "filename": "INVTRXID351627453.docx",
+        "sha256": "18c295840642ecb775b1268d8ce353ed88f2a7b784c77231e4bf80a9bb216273",
+        "triage": {
+          "extension": ".docx",
+          "detected_mime": "application/vnd.openxmlformats-officedocument.wordprocessingml.document",
+          "extension_mismatch": false,
+          "size_bytes": 15273,
+          "send_to_sandbox": true,
+          "decision_reason": "high_risk_type (.docx)"
+        },
+        "yara_matches": [],
+        "sandbox": {
+          "engine": "filescan.io",
+          "status": "success",
+          "flow_id": "6b17ff6fda837afed828cd7f",
+          "report_url": "https://www.filescan.io/uploads/6b17ff6fda837afed828cd7f",
+          "verdict": "NO_THREAT",
+          "threat_level": 0.25,
+          "score_0_10": 2.5,
+          "confidence": 1.0,
+          "tags": [
+            "docx"
+          ],
+          "signals": [
+            {
+              "description": "Document does not have extractable OLE streams (VBA macros)",
+              "strength": 0.1
+            }
+          ],
+          "subreports_count": 1,
+          "from_cache": true
+        }
+      }
+    ]
   }
 }

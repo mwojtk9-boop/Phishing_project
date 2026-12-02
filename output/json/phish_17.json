@@ -304,5 +304,85 @@
         }
       }
     }
+  },
+  "attachment_analysis": {
+    "summary": {
+      "attachments_scanned": 4,
+      "mime_mismatches": 0,
+      "yara_total_matches": 0,
+      "detonation_candidates": 0,
+      "sandbox_max_score": 0.0,
+      "sandbox_verdicts": []
+    },
+    "items": [
+      {
+        "filename": "image001.jpg",
+        "sha256": "82955a66282882fa601abde35dcd8ff0e498996da8e1ebf3ab96b6316ba31d55",
+        "triage": {
+          "extension": ".jpg",
+          "detected_mime": "image/jpeg",
+          "extension_mismatch": false,
+          "size_bytes": 3563,
+          "send_to_sandbox": false,
+          "decision_reason": "benign_static_asset (.jpg)"
+        },
+        "yara_matches": [],
+        "sandbox": {
+          "status": "skipped_by_triage",
+          "reason": "benign_static_asset (.jpg)"
+        }
+      },
+      {
+        "filename": "image002.png",
+        "sha256": "6df95a6d0c4ed264b76d1ab8a8acf83b8dbc5b97d89ed67942e7a300f59e1793",
+        "triage": {
+          "extension": ".png",
+          "detected_mime": "image/png",
+          "extension_mismatch": false,
+          "size_bytes": 13274,
+          "send_to_sandbox": false,
+          "decision_reason": "benign_static_asset (.png)"
+        },
+        "yara_matches": [],
+        "sandbox": {
+          "status": "skipped_by_triage",
+          "reason": "benign_static_asset (.png)"
+        }
+      },
+      {
+        "filename": "image003.png",
+        "sha256": "ee2cbb91b3c808428f4195a5e71516cd740943a013461d03265c08d3f5172750",
+        "triage": {
+          "extension": ".png",
+          "detected_mime": "image/png",
+          "extension_mismatch": false,
+          "size_bytes": 7958,
+          "send_to_sandbox": false,
+          "decision_reason": "benign_static_asset (.png)"
+        },
+        "yara_matches": [],
+        "sandbox": {
+          "status": "skipped_by_triage",
+          "reason": "benign_static_asset (.png)"
+        }
+      },
+      {
+        "filename": "image004.png",
+        "sha256": "9c0f26b07115531d759ccc3e6d1a73537887cdc23714560be7a2efa873f9d210",
+        "triage": {
+          "extension": ".png",
+          "detected_mime": "image/png",
+          "extension_mismatch": false,
+          "size_bytes": 8111,
+          "send_to_sandbox": false,
+          "decision_reason": "benign_static_asset (.png)"
+        },
+        "yara_matches": [],
+        "sandbox": {
+          "status": "skipped_by_triage",
+          "reason": "benign_static_asset (.png)"
+        }
+      }
+    ]
   }
 }

@@ -77,5 +77,86 @@
         }
       }
     }
+  },
+  "attachment_analysis": {
+    "summary": {
+      "attachments_scanned": 1,
+      "mime_mismatches": 0,
+      "yara_total_matches": 1,
+      "detonation_candidates": 1,
+      "sandbox_max_score": 10.0,
+      "sandbox_verdicts": [
+        "MALICIOUS"
+      ]
+    },
+    "items": [
+      {
+        "filename": "quotation.iso",
+        "sha256": "75fdb848eac332b4ca7d88f497e7ba7ebbb9a798d825b28cf1f87b9d7149e87f",
+        "triage": {
+          "extension": ".iso",
+          "detected_mime": "application/x-iso9660-image",
+          "extension_mismatch": false,
+          "size_bytes": 114688,
+          "send_to_sandbox": true,
+          "decision_reason": "yara_match (1)"
+        },
+        "yara_matches": [
+          {
+            "rule": "Phish_ISO_Container_Delivery",
+            "tags": [],
+            "meta": {
+              "description": "Wykrywa obraz plyty ISO 9660 z plikami wykonywalnymi lub skrotami (omijanie Mark-of-the-Web)",
+              "severity": "high",
+              "mitre_attack": "T1553.005"
+            }
+          }
+        ],
+        "sandbox": {
+          "engine": "filescan.io",
+          "status": "success",
+          "flow_id": "6b17fc74db1f8000ae02d2d5",
+          "report_url": "https://www.filescan.io/uploads/6b17fc74db1f8000ae02d2d5",
+          "verdict": "MALICIOUS",
+          "threat_level": 1.0,
+          "score_0_10": 10.0,
+          "confidence": 1.0,
+          "tags": [
+            "andromeda",
+            "dropper",
+            "peexe",
+            "visual_basic"
+          ],
+          "signals": [
+            {
+              "description": "PE has a file icon",
+              "strength": 0.25
+            },
+            {
+              "description": "PE header has data execution prevention (DEP) disabled",
+              "strength": 0.5
+            },
+            {
+              "description": "PE header specifies incorrect checksum",
+              "strength": 0.5
+            },
+            {
+              "description": "PE is compiled as a GUI subsystem executable but lacks GUI-related API imports",
+              "strength": 0.5
+            },
+            {
+              "description": "OSINT source detected malicious resource",
+              "strength": 1.0
+            },
+            {
+              "description": "OSINT source detected benign resource(s)",
+              "strength": 0.1
+            }
+          ],
+          "subreports_count": 1,
+          "from_cache": true
+        }
+      }
+    ]
   }
 }
