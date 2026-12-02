@@ -39,5 +39,62 @@
     "http://lists.freshrpms.net/mailman/listinfo/rpm-list"
   ],
   "attachments": [],
-  "body_text_preview": "Once upon a time, Ville wrote :\n\n> Any plans for rolling Nessus RPMs for RH8?  Miss it already...\n\nWell, that's one of the 10 rpm-related mails leftover in my inbox I just\nmentionned privately ;-)\nAs it's a big piece and needs some testing, I'm just bit lazy about it :-/\n\nI'll try to packages it asap, or at least put up a \"testing\" version first\nin case I fear some imperfections.\n\nMatthias\n\n-- \nClean custom Red Hat Linux rpm packages : http://freshrpms.net/\nRed Hat Linux release 7.3 (Valhalla) running Linux kernel 2.4.18-10acpi\nLoad : 0.17 0.17 0.12\n\n_______________________________________________\nRPM-List mailing list <RPM-List@freshrpms.net>\nhttp://lists.freshrpms.net/mailman/listinfo/rpm-list"
+  "body_text_preview": "Once upon a time, Ville wrote :\n\n> Any plans for rolling Nessus RPMs for RH8?  Miss it already...\n\nWell, that's one of the 10 rpm-related mails leftover in my inbox I just\nmentionned privately ;-)\nAs it's a big piece and needs some testing, I'm just bit lazy about it :-/\n\nI'll try to packages it asap, or at least put up a \"testing\" version first\nin case I fear some imperfections.\n\nMatthias\n\n-- \nClean custom Red Hat Linux rpm packages : http://freshrpms.net/\nRed Hat Linux release 7.3 (Valhalla) running Linux kernel 2.4.18-10acpi\nLoad : 0.17 0.17 0.12\n\n_______________________________________________\nRPM-List mailing list <RPM-List@freshrpms.net>\nhttp://lists.freshrpms.net/mailman/listinfo/rpm-list",
+  "threat_intel": {
+    "summary": {
+      "checked_hosts": 2,
+      "checked_urls": 2,
+      "checked_files": 0,
+      "vt_malicious_hosts": 0,
+      "vt_malicious_files": 0,
+      "vt_max_malicious_engines": 0,
+      "urlhaus_hits": 0,
+      "malwarebazaar_hits": 0
+    },
+    "hosts": {
+      "freshrpms.net": {
+        "virustotal": {
+          "found": true,
+          "malicious": 0,
+          "suspicious": 0,
+          "harmless": 58,
+          "undetected": 34,
+          "reputation": 0,
+          "categories": {}
+        }
+      },
+      "lists.freshrpms.net": {
+        "virustotal": {
+          "found": true,
+          "malicious": 0,
+          "suspicious": 0,
+          "harmless": 0,
+          "undetected": 92,
+          "reputation": 0,
+          "categories": {}
+        }
+      }
+    },
+    "urls": {
+      "http://freshrpms.net/": {
+        "urlhaus": {
+          "found": false,
+          "query_status": "no_results",
+          "threat": null,
+          "url_status": null,
+          "tags": []
+        }
+      },
+      "http://lists.freshrpms.net/mailman/listinfo/rpm-list": {
+        "urlhaus": {
+          "found": false,
+          "query_status": "no_results",
+          "threat": null,
+          "url_status": null,
+          "tags": []
+        }
+      }
+    },
+    "files": {}
+  }
 }

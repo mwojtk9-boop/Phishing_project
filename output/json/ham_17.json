@@ -40,5 +40,46 @@
     "http://xent.com/mailman/listinfo/fork"
   ],
   "attachments": [],
-  "body_text_preview": "On Sat, 24 Aug 2002, Adam L. Beberg wrote:\n\n--]And yet STILL noone is out there creating _public domain_ content. Is there\n--]even one person out there can can even begin to talk without being a\n--]complete hypocrite? And no the \"open source\" people cant talk either, the\n--]GPL aint even close. I know I cant talk.\n\n\nAll my music is in the Public Domain.\n\n\nThere are others.\n\n\nhttp://xent.com/mailman/listinfo/fork"
+  "body_text_preview": "On Sat, 24 Aug 2002, Adam L. Beberg wrote:\n\n--]And yet STILL noone is out there creating _public domain_ content. Is there\n--]even one person out there can can even begin to talk without being a\n--]complete hypocrite? And no the \"open source\" people cant talk either, the\n--]GPL aint even close. I know I cant talk.\n\n\nAll my music is in the Public Domain.\n\n\nThere are others.\n\n\nhttp://xent.com/mailman/listinfo/fork",
+  "threat_intel": {
+    "summary": {
+      "checked_hosts": 1,
+      "checked_urls": 1,
+      "checked_files": 0,
+      "vt_malicious_hosts": 0,
+      "vt_malicious_files": 0,
+      "vt_max_malicious_engines": 0,
+      "urlhaus_hits": 0,
+      "malwarebazaar_hits": 0
+    },
+    "hosts": {
+      "xent.com": {
+        "virustotal": {
+          "found": true,
+          "malicious": 0,
+          "suspicious": 0,
+          "harmless": 59,
+          "undetected": 33,
+          "reputation": 0,
+          "categories": {
+            "alphaMountain.ai": "Hosting (alphaMountain.ai)",
+            "BitDefender": "misc",
+            "Forcepoint ThreatSeeker": "information technology"
+          }
+        }
+      }
+    },
+    "urls": {
+      "http://xent.com/mailman/listinfo/fork": {
+        "urlhaus": {
+          "found": false,
+          "query_status": "no_results",
+          "threat": null,
+          "url_status": null,
+          "tags": []
+        }
+      }
+    },
+    "files": {}
+  }
 }

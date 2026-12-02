@@ -41,5 +41,44 @@
     "http://www.linux.ie/mailman/listinfo/ilug"
   ],
   "attachments": [],
-  "body_text_preview": "I seem to be having a little trouble with it. My printers.conf is:\n\n<DefaultPrinter lp>\nInfo Hp4050\nLocation locals\nDeviceURI ipp://192.168.2.90:9100/\nState Idle\nAccepting Yes\nJobSheets none none\nQuotaPeriod 0\nPageLimit 0\nKLimit 0\n</Printer>\n\n and cupds uses that to make a printcap of:\n\nlp:\n\n Sounds dodgy to me. If someone has an example printers.conf/printcap for\na JetDirect printer, I'd appreciate it if they sent it on.\n\nJohn\n\n-- \nIrish Linux Users' Group: ilug@linux.ie\nhttp://www.linux.ie/mailman/listinfo/ilug for (un)subscription information.\nList maintainer: listmaster@linux.ie"
+  "body_text_preview": "I seem to be having a little trouble with it. My printers.conf is:\n\n<DefaultPrinter lp>\nInfo Hp4050\nLocation locals\nDeviceURI ipp://192.168.2.90:9100/\nState Idle\nAccepting Yes\nJobSheets none none\nQuotaPeriod 0\nPageLimit 0\nKLimit 0\n</Printer>\n\n and cupds uses that to make a printcap of:\n\nlp:\n\n Sounds dodgy to me. If someone has an example printers.conf/printcap for\na JetDirect printer, I'd appreciate it if they sent it on.\n\nJohn\n\n-- \nIrish Linux Users' Group: ilug@linux.ie\nhttp://www.linux.ie/mailman/listinfo/ilug for (un)subscription information.\nList maintainer: listmaster@linux.ie",
+  "threat_intel": {
+    "summary": {
+      "checked_hosts": 1,
+      "checked_urls": 1,
+      "checked_files": 0,
+      "vt_malicious_hosts": 0,
+      "vt_malicious_files": 0,
+      "vt_max_malicious_engines": 0,
+      "urlhaus_hits": 0,
+      "malwarebazaar_hits": 0
+    },
+    "hosts": {
+      "linux.ie": {
+        "virustotal": {
+          "found": true,
+          "malicious": 0,
+          "suspicious": 0,
+          "harmless": 57,
+          "undetected": 35,
+          "reputation": 0,
+          "categories": {
+            "alphaMountain.ai": "Information Technology (alphaMountain.ai)"
+          }
+        }
+      }
+    },
+    "urls": {
+      "http://www.linux.ie/mailman/listinfo/ilug": {
+        "urlhaus": {
+          "found": false,
+          "query_status": "no_results",
+          "threat": null,
+          "url_status": null,
+          "tags": []
+        }
+      }
+    },
+    "files": {}
+  }
 }

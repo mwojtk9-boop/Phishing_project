@@ -41,5 +41,87 @@
     "https://whispeechless.com/?a=8616&oc=21925&c=58105&m=3&s1="
   ],
   "attachments": [],
-  "body_text_preview": "Deutsche Bahn\nDeutsche Bahn\nIst diese E-Mail nicht richtig lesbar? Hier geht es\nzur Online Version »\nHallo phishing@pot,\nherzlichen Glückwunsch! Sie wurden ausgewählt!\nMit etwas Glück können Sie einen\nGutschein für die Deutsche Bahn  \n\t\t\tim Wert von\n100 Euro\ngewinnen!!\nSie können den Gutschein Europaweit nutzen.\nBitte bestätigen Sie nur noch Ihre Angaben:\nIhre Angaben:\nVorname:\nphishing@pot\nMailer:\nphishing@pot\nWir wünschen Ihnen eine gute Reise!\nJetzt mitmachen!\nIf you no longer wish to receive these emails, you may unsubscribe by clicking\nhere"
+  "body_text_preview": "Deutsche Bahn\nDeutsche Bahn\nIst diese E-Mail nicht richtig lesbar? Hier geht es\nzur Online Version »\nHallo phishing@pot,\nherzlichen Glückwunsch! Sie wurden ausgewählt!\nMit etwas Glück können Sie einen\nGutschein für die Deutsche Bahn  \n\t\t\tim Wert von\n100 Euro\ngewinnen!!\nSie können den Gutschein Europaweit nutzen.\nBitte bestätigen Sie nur noch Ihre Angaben:\nIhre Angaben:\nVorname:\nphishing@pot\nMailer:\nphishing@pot\nWir wünschen Ihnen eine gute Reise!\nJetzt mitmachen!\nIf you no longer wish to receive these emails, you may unsubscribe by clicking\nhere",
+  "threat_intel": {
+    "summary": {
+      "checked_hosts": 3,
+      "checked_urls": 3,
+      "checked_files": 0,
+      "vt_malicious_hosts": 2,
+      "vt_malicious_files": 0,
+      "vt_max_malicious_engines": 5,
+      "urlhaus_hits": 0,
+      "malwarebazaar_hits": 0
+    },
+    "hosts": {
+      "nyooase.clientmagic.de": {
+        "virustotal": {
+          "found": true,
+          "malicious": 0,
+          "suspicious": 0,
+          "harmless": 53,
+          "undetected": 39,
+          "reputation": 0,
+          "categories": {}
+        }
+      },
+      "homerchandising.com": {
+        "virustotal": {
+          "found": true,
+          "malicious": 2,
+          "suspicious": 1,
+          "harmless": 54,
+          "undetected": 35,
+          "reputation": 0,
+          "categories": {
+            "alphaMountain.ai": "Phishing (alphaMountain.ai)"
+          }
+        }
+      },
+      "whispeechless.com": {
+        "virustotal": {
+          "found": true,
+          "malicious": 5,
+          "suspicious": 0,
+          "harmless": 52,
+          "undetected": 35,
+          "reputation": 0,
+          "categories": {
+            "alphaMountain.ai": "Phishing (alphaMountain.ai)",
+            "Forcepoint ThreatSeeker": "phishing and other frauds"
+          }
+        }
+      }
+    },
+    "urls": {
+      "http://nyooase.clientmagic.de/R2g0b0ZtWXN6dElpK0FZbGtpT2hwRUNlWTU5N2V1dEdhK2dDLzRkTUJwbDErQVVjM3dtWHJIdEdNOUFVZkZuNEozVXRiMU94SnVXbjFUeVdKRTRnM1E9PQ__": {
+        "urlhaus": {
+          "found": false,
+          "query_status": "no_results",
+          "threat": null,
+          "url_status": null,
+          "tags": []
+        }
+      },
+      "https://homerchandising.com/?a=8616&oc=21925&c=58106&m=3&s1=": {
+        "urlhaus": {
+          "found": false,
+          "query_status": "no_results",
+          "threat": null,
+          "url_status": null,
+          "tags": []
+        }
+      },
+      "https://whispeechless.com/?a=8616&oc=21925&c=58105&m=3&s1=": {
+        "urlhaus": {
+          "found": false,
+          "query_status": "no_results",
+          "threat": null,
+          "url_status": null,
+          "tags": []
+        }
+      }
+    },
+    "files": {}
+  }
 }

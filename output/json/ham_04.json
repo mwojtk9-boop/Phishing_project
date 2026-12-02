@@ -37,5 +37,20 @@
   },
   "urls": [],
   "attachments": [],
-  "body_text_preview": "Of the three lying politicians, which liar would you take?\n\n----- Original Message ----- \nFrom: \"John Hall\" <johnhall@evergo.net>\nTo: \"FoRK\" <fork@spamassassin.taint.org>\nSent: Monday, September 23, 2002 2:23 PM\nSubject: RE: Goodbye Global Warming\n\n\n> \"I did not have sex with that woman.\"\n> \n> > -----Original Message-----\n> > From: fork-admin@xent.com [mailto:fork-admin@xent.com] On Behalf Of\n> Mr.\n> > FoRK\n> > Sent: Monday, September 23, 2002 2:12 PM\n> > To: FoRK\n> > Subject: Re: Goodbye Global Warming\n> > \n> > \n> > ----- Original Message -----\n> > From: \"John Hall\" <johnhall@evergo.net>\n> > \n> > > A Green once said that if the Spotted Owl hadn't existed they\n> > > would have had to invent it.\n> > A Republican once said \"I am not a crook\".\n>"
+  "body_text_preview": "Of the three lying politicians, which liar would you take?\n\n----- Original Message ----- \nFrom: \"John Hall\" <johnhall@evergo.net>\nTo: \"FoRK\" <fork@spamassassin.taint.org>\nSent: Monday, September 23, 2002 2:23 PM\nSubject: RE: Goodbye Global Warming\n\n\n> \"I did not have sex with that woman.\"\n> \n> > -----Original Message-----\n> > From: fork-admin@xent.com [mailto:fork-admin@xent.com] On Behalf Of\n> Mr.\n> > FoRK\n> > Sent: Monday, September 23, 2002 2:12 PM\n> > To: FoRK\n> > Subject: Re: Goodbye Global Warming\n> > \n> > \n> > ----- Original Message -----\n> > From: \"John Hall\" <johnhall@evergo.net>\n> > \n> > > A Green once said that if the Spotted Owl hadn't existed they\n> > > would have had to invent it.\n> > A Republican once said \"I am not a crook\".\n>",
+  "threat_intel": {
+    "summary": {
+      "checked_hosts": 0,
+      "checked_urls": 0,
+      "checked_files": 0,
+      "vt_malicious_hosts": 0,
+      "vt_malicious_files": 0,
+      "vt_max_malicious_engines": 0,
+      "urlhaus_hits": 0,
+      "malwarebazaar_hits": 0
+    },
+    "hosts": {},
+    "urls": {},
+    "files": {}
+  }
 }

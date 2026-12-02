@@ -43,5 +43,66 @@
     "http://www.auracom.com/~teledyn"
   ],
   "attachments": [],
-  "body_text_preview": ">>>>> \"f\" == fork list <Mr.> writes:\n\n    f> \"Free trade and free markets have proven their ability to lift\n    f> whole societies out of poverty\" I'm not a\n    f> socio-political/history buff - does anybody have some clear\n    f> examples?\n\nChina?  Ooops, no wait, scratch that.\n\nThere is one counter example that I can think of, but it may not be\nprecisely \"free trade/markets\" -- when Ben Franklin first visited\nEngland he was asked why the colonies were so prosperous.  Ben\nexplained that they used \"Colonial Script\", a kind of barter-dollar,\nand increasing the supply of script ensured complete employment.  The\nBritish bankers were furious and immediately lobbied parliament to\nclamp down on the practice.  Within a few years, the colonies were\nrife with unemployment and poverty just like the rest of the Empire.\n\nAccording to questionable literature handed out by a fringe political\nparty here in Canada, the Founding Fathers had no real complaint about\ntea taxes, it was the banning of colonial script they were\nprotesting. If this is true, then it comes right back to the forces\nthat killed Ned Ludd's followers as to why popular opinion believes\nthey were protesting a tea tax.  The same pamphlet claimed that Canada\nwas also a prosperous nation until, by an act of parliament in the\nlate-50's or early 60's, the right to print money was removed from the\njuristiction of parliament and handed over to the Bank of Canada.\n\nI've wondered about all this.  Certainly the timeline of the collapse\nof the Canadian economy fits the profile, but there are oodles of\nother causes (for example, spending money like we had 300M people when\nwe only had 20M) Anyone have any further information on this?\n\n-- \nGary Lawrence Murphy - garym@teledyn.com - TeleDynamics Communications\n - blog: http://www.auracom.com/~teledyn - biz: http://teledyn.com/ -\n  \"Computers are useless. They can only give you answers.\" (Picasso)"
+  "body_text_preview": ">>>>> \"f\" == fork list <Mr.> writes:\n\n    f> \"Free trade and free markets have proven their ability to lift\n    f> whole societies out of poverty\" I'm not a\n    f> socio-political/history buff - does anybody have some clear\n    f> examples?\n\nChina?  Ooops, no wait, scratch that.\n\nThere is one counter example that I can think of, but it may not be\nprecisely \"free trade/markets\" -- when Ben Franklin first visited\nEngland he was asked why the colonies were so prosperous.  Ben\nexplained that they used \"Colonial Script\", a kind of barter-dollar,\nand increasing the supply of script ensured complete employment.  The\nBritish bankers were furious and immediately lobbied parliament to\nclamp down on the practice.  Within a few years, the colonies were\nrife with unemployment and poverty just like the rest of the Empire.\n\nAccording to questionable literature handed out by a fringe political\nparty here in Canada, the Founding Fathers had no real complaint about\ntea taxes, it was the banning of colonial script they were\nprotesting. If this is true, then it comes right back to the forces\nthat killed Ned Ludd's followers as to why popular opinion believes\nthey were protesting a tea tax.  The same pamphlet claimed that Canada\nwas also a prosperous nation until, by an act of parliament in the\nlate-50's or early 60's, the right to print money was removed from the\njuristiction of parliament and handed over to the Bank of Canada.\n\nI've wondered about all this.  Certainly the timeline of the collapse\nof the Canadian economy fits the profile, but there are oodles of\nother causes (for example, spending money like we had 300M people when\nwe only had 20M) Anyone have any further information on this?\n\n-- \nGary Lawrence Murphy - garym@teledyn.com - TeleDynamics Communications\n - blog: http://www.auracom.com/~teledyn - biz: http://teledyn.com/ -\n  \"Computers are useless. They can only give you answers.\" (Picasso)",
+  "threat_intel": {
+    "summary": {
+      "checked_hosts": 2,
+      "checked_urls": 2,
+      "checked_files": 0,
+      "vt_malicious_hosts": 0,
+      "vt_malicious_files": 0,
+      "vt_max_malicious_engines": 0,
+      "urlhaus_hits": 0,
+      "malwarebazaar_hits": 0
+    },
+    "hosts": {
+      "teledyn.com": {
+        "virustotal": {
+          "found": true,
+          "malicious": 0,
+          "suspicious": 0,
+          "harmless": 57,
+          "undetected": 35,
+          "reputation": 0,
+          "categories": {
+            "alphaMountain.ai": "Forums (alphaMountain.ai)",
+            "BitDefender": "business",
+            "Forcepoint ThreatSeeker": "message boards and forums"
+          }
+        }
+      },
+      "auracom.com": {
+        "virustotal": {
+          "found": true,
+          "malicious": 0,
+          "suspicious": 0,
+          "harmless": 57,
+          "undetected": 35,
+          "reputation": 0,
+          "categories": {}
+        }
+      }
+    },
+    "urls": {
+      "http://teledyn.com/": {
+        "urlhaus": {
+          "found": false,
+          "query_status": "no_results",
+          "threat": null,
+          "url_status": null,
+          "tags": []
+        }
+      },
+      "http://www.auracom.com/~teledyn": {
+        "urlhaus": {
+          "found": false,
+          "query_status": "no_results",
+          "threat": null,
+          "url_status": null,
+          "tags": []
+        }
+      }
+    },
+    "files": {}
+  }
 }

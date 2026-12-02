@@ -40,5 +40,82 @@
     "http://lists.freshrpms.net/mailman/listinfo/rpm-list"
   ],
   "attachments": [],
-  "body_text_preview": "Once upon a time, Harri wrote :\n\n> > You can't get the file index from here either?\n> > http://apt.nixia.no/apt/files/\n> \n> The requested URL /apt/files/ was not found on this server.\n\nVery strange then : It works fine from here, even shift-reloading and with\nno proxy whatsoever!\n\n> > During the past few days, I've experienced connection problems with\n> > that site from time to time, but for me right now it's working.\n> \n> Maybe it's temporary :-/\n\nIf you need another apt repository with Red Hat Linux 7.2 files, there are\na few others. See : http://freshrpms.net/apt/\n\nMatthias\n\n-- \nMatthias Saou                                World Trade Center\n-------------                                Edificio Norte 4 Planta\nSystem and Network Engineer                  08039 Barcelona, Spain\nElectronic Group Interactive                 Phone : +34 936 00 23 23\n\n_______________________________________________\nRPM-List mailing list <RPM-List@freshrpms.net>\nhttp://lists.freshrpms.net/mailman/listinfo/rpm-list"
+  "body_text_preview": "Once upon a time, Harri wrote :\n\n> > You can't get the file index from here either?\n> > http://apt.nixia.no/apt/files/\n> \n> The requested URL /apt/files/ was not found on this server.\n\nVery strange then : It works fine from here, even shift-reloading and with\nno proxy whatsoever!\n\n> > During the past few days, I've experienced connection problems with\n> > that site from time to time, but for me right now it's working.\n> \n> Maybe it's temporary :-/\n\nIf you need another apt repository with Red Hat Linux 7.2 files, there are\na few others. See : http://freshrpms.net/apt/\n\nMatthias\n\n-- \nMatthias Saou                                World Trade Center\n-------------                                Edificio Norte 4 Planta\nSystem and Network Engineer                  08039 Barcelona, Spain\nElectronic Group Interactive                 Phone : +34 936 00 23 23\n\n_______________________________________________\nRPM-List mailing list <RPM-List@freshrpms.net>\nhttp://lists.freshrpms.net/mailman/listinfo/rpm-list",
+  "threat_intel": {
+    "summary": {
+      "checked_hosts": 3,
+      "checked_urls": 3,
+      "checked_files": 0,
+      "vt_malicious_hosts": 0,
+      "vt_malicious_files": 0,
+      "vt_max_malicious_engines": 0,
+      "urlhaus_hits": 0,
+      "malwarebazaar_hits": 0
+    },
+    "hosts": {
+      "apt.nixia.no": {
+        "virustotal": {
+          "found": true,
+          "malicious": 0,
+          "suspicious": 0,
+          "harmless": 0,
+          "undetected": 92,
+          "reputation": 0,
+          "categories": {}
+        }
+      },
+      "freshrpms.net": {
+        "virustotal": {
+          "found": true,
+          "malicious": 0,
+          "suspicious": 0,
+          "harmless": 58,
+          "undetected": 34,
+          "reputation": 0,
+          "categories": {}
+        }
+      },
+      "lists.freshrpms.net": {
+        "virustotal": {
+          "found": true,
+          "malicious": 0,
+          "suspicious": 0,
+          "harmless": 0,
+          "undetected": 92,
+          "reputation": 0,
+          "categories": {}
+        }
+      }
+    },
+    "urls": {
+      "http://apt.nixia.no/apt/files/": {
+        "urlhaus": {
+          "found": false,
+          "query_status": "no_results",
+          "threat": null,
+          "url_status": null,
+          "tags": []
+        }
+      },
+      "http://freshrpms.net/apt/": {
+        "urlhaus": {
+          "found": false,
+          "query_status": "no_results",
+          "threat": null,
+          "url_status": null,
+          "tags": []
+        }
+      },
+      "http://lists.freshrpms.net/mailman/listinfo/rpm-list": {
+        "urlhaus": {
+          "found": false,
+          "query_status": "no_results",
+          "threat": null,
+          "url_status": null,
+          "tags": []
+        }
+      }
+    },
+    "files": {}
+  }
 }

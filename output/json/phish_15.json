@@ -50,5 +50,95 @@
       "saved_path": "/home/user/phishing-project/output/attachments/phish_15/Open_32.pdf"
     }
   ],
-  "body_text_preview": "Anexados: Open 32.pdf\nEnviado pelo Documentos Google https://docs.google.com/\n\n\n\n   \nhttps://docs.google.com/drawings/d/120RNSfGAAojs9sgIdFislF_SHSIXGOMnwLUvWD5i7zs/preview\n\n\n\n  The following is the air sung by Mumbo Jumbo, as he enters a village had  \ninvested him with Satanic characteristics. She had not a shred of She  \nlooked at all of them with a flaming indignation. snorting, sensing  \nsomething that the girls could neither see nor hear"
+  "body_text_preview": "Anexados: Open 32.pdf\nEnviado pelo Documentos Google https://docs.google.com/\n\n\n\n   \nhttps://docs.google.com/drawings/d/120RNSfGAAojs9sgIdFislF_SHSIXGOMnwLUvWD5i7zs/preview\n\n\n\n  The following is the air sung by Mumbo Jumbo, as he enters a village had  \ninvested him with Satanic characteristics. She had not a shred of She  \nlooked at all of them with a flaming indignation. snorting, sensing  \nsomething that the girls could neither see nor hear",
+  "threat_intel": {
+    "summary": {
+      "checked_hosts": 2,
+      "checked_urls": 3,
+      "checked_files": 1,
+      "vt_malicious_hosts": 0,
+      "vt_malicious_files": 0,
+      "vt_max_malicious_engines": 0,
+      "urlhaus_hits": 0,
+      "malwarebazaar_hits": 0
+    },
+    "hosts": {
+      "docs.google.com": {
+        "virustotal": {
+          "found": true,
+          "malicious": 0,
+          "suspicious": 0,
+          "harmless": 59,
+          "undetected": 33,
+          "reputation": 62,
+          "categories": {}
+        }
+      },
+      "workspace.google.com": {
+        "virustotal": {
+          "found": true,
+          "malicious": 0,
+          "suspicious": 0,
+          "harmless": 58,
+          "undetected": 34,
+          "reputation": 0,
+          "categories": {
+            "alphaMountain.ai": "Productivity Applications (alphaMountain.ai)",
+            "BitDefender": "business",
+            "Sophos": "information technology",
+            "Forcepoint ThreatSeeker": "web collaboration"
+          }
+        }
+      }
+    },
+    "urls": {
+      "https://docs.google.com/": {
+        "urlhaus": {
+          "found": false,
+          "query_status": "no_results",
+          "threat": null,
+          "url_status": null,
+          "tags": []
+        }
+      },
+      "https://docs.google.com/drawings/d/120RNSfGAAojs9sgIdFislF_SHSIXGOMnwLUvWD5i7zs/preview": {
+        "urlhaus": {
+          "found": false,
+          "query_status": "no_results",
+          "threat": null,
+          "url_status": null,
+          "tags": []
+        }
+      },
+      "https://workspace.google.com/": {
+        "urlhaus": {
+          "found": false,
+          "query_status": "no_results",
+          "threat": null,
+          "url_status": null,
+          "tags": []
+        }
+      }
+    },
+    "files": {
+      "a3897283d3452c9c8d6db325856863721510861f2eb8ac1aeefcc428a13d4564": {
+        "filename": "Open 32.pdf",
+        "virustotal": {
+          "found": true,
+          "malicious": 0,
+          "suspicious": 0,
+          "harmless": 0,
+          "undetected": 62,
+          "reputation": 0,
+          "categories": {}
+        },
+        "malwarebazaar": {
+          "found": false,
+          "query_status": "hash_not_found",
+          "signature": null,
+          "tags": []
+        }
+      }
+    }
+  }
 }

@@ -39,5 +39,20 @@
   },
   "urls": [],
   "attachments": [],
-  "body_text_preview": "Hello fork,\n\n  So they have Aaron Schwartz on NPR's Weekend Edition talking\n  about Warchalking.   I'll agree, its funny, his voice is squeaky and\n  I'm jealous that he got on radio and I didn't...\n\n  But really, WTF is the big deal about warchalking?  I have yet to\n  see any of it, anywhere.\n\n  LInk will probably pop up on www.npr.org later today.\n\n  \n\n-- \nBest regards,\n bitbitch                          mailto:bitbitch@magnesium.net"
+  "body_text_preview": "Hello fork,\n\n  So they have Aaron Schwartz on NPR's Weekend Edition talking\n  about Warchalking.   I'll agree, its funny, his voice is squeaky and\n  I'm jealous that he got on radio and I didn't...\n\n  But really, WTF is the big deal about warchalking?  I have yet to\n  see any of it, anywhere.\n\n  LInk will probably pop up on www.npr.org later today.\n\n  \n\n-- \nBest regards,\n bitbitch                          mailto:bitbitch@magnesium.net",
+  "threat_intel": {
+    "summary": {
+      "checked_hosts": 0,
+      "checked_urls": 0,
+      "checked_files": 0,
+      "vt_malicious_hosts": 0,
+      "vt_malicious_files": 0,
+      "vt_max_malicious_engines": 0,
+      "urlhaus_hits": 0,
+      "malwarebazaar_hits": 0
+    },
+    "hosts": {},
+    "urls": {},
+    "files": {}
+  }
 }

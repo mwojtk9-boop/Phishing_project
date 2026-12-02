@@ -42,5 +42,82 @@
     "https://www.inphonic.com/r.asp?r=sourceforge1&refcode1=vs3390"
   ],
   "attachments": [],
-  "body_text_preview": "At 3:59 PM +0100 8/22/02, Justin Mason wrote:\n>Justin Shore said:\n>\n>>  I just ran across a false positive that scored 8.6.  The message was\n>>  a solicited ad from Apple.com on educator deals.  I can send a copy\n>>  if anyone wants it.\n>\n>Yes, please do send it on, and I'll add it to the non-spam corpus.\n\nTo any particular address?  I checked the lists page but didn't see \nan address to see a FP to.\n\n>To date, the scores evolved by SpamAssassin are very biased towards\n>non-HTML, non-newsletter-ish mail.  This release should be different, as\n>I've been spending the last month signing up a \"nonspamtrap\" to every\n>legit newsletter I can find ;)\n\nThat's understandable.  HTML mail is the worst thing since female \nshoe sales at the mall. ;-)  Signup for the cruisercustomizing.com \nnewsletter.  Great place to find and review motorcycle parts. :)\n\n>This should mean that tests which match common-enough newsletter practices\n>will no longer get such high scores once we re-run the GA.\n\nSound pretty slick.  If I come across any more legit newsletters, \nI'll send them your way.\n\nThanks for the info\n  Justin\n-- \n\n--\nJustin Shore, ES-SS ES-SSR                Pittsburg State University\nNetwork & Systems Manager                 http://www.pittstate.edu/ois/\n\n\n-------------------------------------------------------\nThis sf.net email is sponsored by: OSDN - Tired of that same old\ncell phone?  Get a new here for FREE!\nhttps://www.inphonic.com/r.asp?r=sourceforge1&refcode1=vs3390\n_______________________________________________\nSpamassassin-talk mailing list\nSpamassassin-talk@lists.sourceforge.net\nhttps://lists.sourceforge.net/lists/listinfo/spamassassin-talk"
+  "body_text_preview": "At 3:59 PM +0100 8/22/02, Justin Mason wrote:\n>Justin Shore said:\n>\n>>  I just ran across a false positive that scored 8.6.  The message was\n>>  a solicited ad from Apple.com on educator deals.  I can send a copy\n>>  if anyone wants it.\n>\n>Yes, please do send it on, and I'll add it to the non-spam corpus.\n\nTo any particular address?  I checked the lists page but didn't see \nan address to see a FP to.\n\n>To date, the scores evolved by SpamAssassin are very biased towards\n>non-HTML, non-newsletter-ish mail.  This release should be different, as\n>I've been spending the last month signing up a \"nonspamtrap\" to every\n>legit newsletter I can find ;)\n\nThat's understandable.  HTML mail is the worst thing since female \nshoe sales at the mall. ;-)  Signup for the cruisercustomizing.com \nnewsletter.  Great place to find and review motorcycle parts. :)\n\n>This should mean that tests which match common-enough newsletter practices\n>will no longer get such high scores once we re-run the GA.\n\nSound pretty slick.  If I come across any more legit newsletters, \nI'll send them your way.\n\nThanks for the info\n  Justin\n-- \n\n--\nJustin Shore, ES-SS ES-SSR                Pittsburg State University\nNetwork & Systems Manager                 http://www.pittstate.edu/ois/\n\n\n-------------------------------------------------------\nThis sf.net email is sponsored by: OSDN - Tired of that same old\ncell phone?  Get a new here for FREE!\nhttps://www.inphonic.com/r.asp?r=sourceforge1&refcode1=vs3390\n_______________________________________________\nSpamassassin-talk mailing list\nSpamassassin-talk@lists.sourceforge.net\nhttps://lists.sourceforge.net/lists/listinfo/spamassassin-talk",
+  "threat_intel": {
+    "summary": {
+      "checked_hosts": 3,
+      "checked_urls": 3,
+      "checked_files": 0,
+      "vt_malicious_hosts": 0,
+      "vt_malicious_files": 0,
+      "vt_max_malicious_engines": 0,
+      "urlhaus_hits": 0,
+      "malwarebazaar_hits": 0
+    },
+    "hosts": {
+      "pittstate.edu": {
+        "virustotal": {
+          "found": true,
+          "malicious": 0,
+          "suspicious": 0,
+          "harmless": 59,
+          "undetected": 33,
+          "reputation": 0,
+          "categories": {}
+        }
+      },
+      "lists.sourceforge.net": {
+        "virustotal": {
+          "found": true,
+          "malicious": 0,
+          "suspicious": 0,
+          "harmless": 58,
+          "undetected": 34,
+          "reputation": 0,
+          "categories": {}
+        }
+      },
+      "inphonic.com": {
+        "virustotal": {
+          "found": true,
+          "malicious": 0,
+          "suspicious": 0,
+          "harmless": 55,
+          "undetected": 37,
+          "reputation": 0,
+          "categories": {}
+        }
+      }
+    },
+    "urls": {
+      "http://www.pittstate.edu/ois/": {
+        "urlhaus": {
+          "found": false,
+          "query_status": "no_results",
+          "threat": null,
+          "url_status": null,
+          "tags": []
+        }
+      },
+      "https://lists.sourceforge.net/lists/listinfo/spamassassin-talk": {
+        "urlhaus": {
+          "found": false,
+          "query_status": "no_results",
+          "threat": null,
+          "url_status": null,
+          "tags": []
+        }
+      },
+      "https://www.inphonic.com/r.asp?r=sourceforge1&refcode1=vs3390": {
+        "urlhaus": {
+          "found": false,
+          "query_status": "no_results",
+          "threat": null,
+          "url_status": null,
+          "tags": []
+        }
+      }
+    },
+    "files": {}
+  }
 }

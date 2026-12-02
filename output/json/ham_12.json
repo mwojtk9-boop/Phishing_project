@@ -44,5 +44,47 @@
     "https://listman.redhat.com/mailman/listinfo/exmh-users"
   ],
   "attachments": [],
-  "body_text_preview": "> > > \n> > >   Dag> but when procmail runs it it doesn't, presumably as it\n> > >   Dag> doesn't have the authorization to communicate with the\n> > >   Dag> laptop, beeing another user?\n> > > \n> > > I don't know anything about the KDE sound server but I'd guess \n> > > your problem is the \"environment\" in which procmail runs.  You \n> > > don't say what procmail is running from.  In my case, for \n> > > example, procmail is run from fetchmail which is run by a cron \n> > > job.\n> > \n> > Sorry about that,\n> > procmail is run by the qmail delivery agent to presort all mail\n> > I get.\n> > But anyway, I found an error message in procmail.log, which solved\n> > the problem.\n> > The following line in my delivery script seems to work fine now:\n> > \n> > DISPLAY=<laptop>:0.0 artsplay <soundfile>\n> \n> BTW, if you use exmhwrapper (found in the misc directory), you can generalize \n> this to\n> \n> DISPLAY=`cat $HOME/.exmh/.display` artsplay <soundfile>\n\nYes, but that probably means that you have to have exmh\nrunning on the laptop to get the notification?\nWith exmh getting upset by two instances running at the\nsame time, this creates the problem that I cannot  run to the\nclosest compter to check out the new mail.\n\nBut thanks for the hint, I might use that for some other\nhack ;-)\n\nBRGDS\n\nDag\n\n\n\n\n\n_______________________________________________\nExmh-users mailing list\nExmh-users@redhat.com\nhttps://listman.redhat.com/mailman/listinfo/exmh-users"
+  "body_text_preview": "> > > \n> > >   Dag> but when procmail runs it it doesn't, presumably as it\n> > >   Dag> doesn't have the authorization to communicate with the\n> > >   Dag> laptop, beeing another user?\n> > > \n> > > I don't know anything about the KDE sound server but I'd guess \n> > > your problem is the \"environment\" in which procmail runs.  You \n> > > don't say what procmail is running from.  In my case, for \n> > > example, procmail is run from fetchmail which is run by a cron \n> > > job.\n> > \n> > Sorry about that,\n> > procmail is run by the qmail delivery agent to presort all mail\n> > I get.\n> > But anyway, I found an error message in procmail.log, which solved\n> > the problem.\n> > The following line in my delivery script seems to work fine now:\n> > \n> > DISPLAY=<laptop>:0.0 artsplay <soundfile>\n> \n> BTW, if you use exmhwrapper (found in the misc directory), you can generalize \n> this to\n> \n> DISPLAY=`cat $HOME/.exmh/.display` artsplay <soundfile>\n\nYes, but that probably means that you have to have exmh\nrunning on the laptop to get the notification?\nWith exmh getting upset by two instances running at the\nsame time, this creates the problem that I cannot  run to the\nclosest compter to check out the new mail.\n\nBut thanks for the hint, I might use that for some other\nhack ;-)\n\nBRGDS\n\nDag\n\n\n\n\n\n_______________________________________________\nExmh-users mailing list\nExmh-users@redhat.com\nhttps://listman.redhat.com/mailman/listinfo/exmh-users",
+  "threat_intel": {
+    "summary": {
+      "checked_hosts": 1,
+      "checked_urls": 1,
+      "checked_files": 0,
+      "vt_malicious_hosts": 0,
+      "vt_malicious_files": 0,
+      "vt_max_malicious_engines": 0,
+      "urlhaus_hits": 0,
+      "malwarebazaar_hits": 0
+    },
+    "hosts": {
+      "listman.redhat.com": {
+        "virustotal": {
+          "found": true,
+          "malicious": 0,
+          "suspicious": 0,
+          "harmless": 58,
+          "undetected": 34,
+          "reputation": 0,
+          "categories": {
+            "alphaMountain.ai": "Business/Economy, Information Technology (alphaMountain.ai)",
+            "BitDefender": "computersandsoftware",
+            "Sophos": "general business",
+            "Forcepoint ThreatSeeker": "information technology"
+          }
+        }
+      }
+    },
+    "urls": {
+      "https://listman.redhat.com/mailman/listinfo/exmh-users": {
+        "urlhaus": {
+          "found": false,
+          "query_status": "no_results",
+          "threat": null,
+          "url_status": null,
+          "tags": []
+        }
+      }
+    },
+    "files": {}
+  }
 }

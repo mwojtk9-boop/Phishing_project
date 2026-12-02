@@ -43,5 +43,66 @@
     "http://www.auracom.com/~teledyn"
   ],
   "attachments": [],
-  "body_text_preview": ">>>>> \"G\" == Geege Schuman <geege@barrera.org> writes:\n\n    G> SURELY you meant political extremes and not politics?  baisley?\n    G> help me out here.\n\nOK, but only if you also meant religious and alcoholic extremes ;)\n\nWhen the political canvassers come to my door during the campaigns,\nI always wonder why cigarette packages are labelled with warnings\nwhereas political brochures are not; the statistics clearly show\nwhich is the greater, more senseless, and more preventable killer.\n\n>>>>> \"R\" == Russell Turpin <deafbox@hotmail.com> writes:\n\n    R> It's difficult to measure which is the greater liability in a\n    R> potential mate, religiosity or alcoholism.\n\n    G> Or politics.\n\n\n\n\n\n\n-- \nGary Lawrence Murphy - garym@teledyn.com - TeleDynamics Communications\n - blog: http://www.auracom.com/~teledyn - biz: http://teledyn.com/ -\n  \"Computers are useless. They can only give you answers.\" (Picasso)"
+  "body_text_preview": ">>>>> \"G\" == Geege Schuman <geege@barrera.org> writes:\n\n    G> SURELY you meant political extremes and not politics?  baisley?\n    G> help me out here.\n\nOK, but only if you also meant religious and alcoholic extremes ;)\n\nWhen the political canvassers come to my door during the campaigns,\nI always wonder why cigarette packages are labelled with warnings\nwhereas political brochures are not; the statistics clearly show\nwhich is the greater, more senseless, and more preventable killer.\n\n>>>>> \"R\" == Russell Turpin <deafbox@hotmail.com> writes:\n\n    R> It's difficult to measure which is the greater liability in a\n    R> potential mate, religiosity or alcoholism.\n\n    G> Or politics.\n\n\n\n\n\n\n-- \nGary Lawrence Murphy - garym@teledyn.com - TeleDynamics Communications\n - blog: http://www.auracom.com/~teledyn - biz: http://teledyn.com/ -\n  \"Computers are useless. They can only give you answers.\" (Picasso)",
+  "threat_intel": {
+    "summary": {
+      "checked_hosts": 2,
+      "checked_urls": 2,
+      "checked_files": 0,
+      "vt_malicious_hosts": 0,
+      "vt_malicious_files": 0,
+      "vt_max_malicious_engines": 0,
+      "urlhaus_hits": 0,
+      "malwarebazaar_hits": 0
+    },
+    "hosts": {
+      "teledyn.com": {
+        "virustotal": {
+          "found": true,
+          "malicious": 0,
+          "suspicious": 0,
+          "harmless": 57,
+          "undetected": 35,
+          "reputation": 0,
+          "categories": {
+            "alphaMountain.ai": "Forums (alphaMountain.ai)",
+            "BitDefender": "business",
+            "Forcepoint ThreatSeeker": "message boards and forums"
+          }
+        }
+      },
+      "auracom.com": {
+        "virustotal": {
+          "found": true,
+          "malicious": 0,
+          "suspicious": 0,
+          "harmless": 57,
+          "undetected": 35,
+          "reputation": 0,
+          "categories": {}
+        }
+      }
+    },
+    "urls": {
+      "http://teledyn.com/": {
+        "urlhaus": {
+          "found": false,
+          "query_status": "no_results",
+          "threat": null,
+          "url_status": null,
+          "tags": []
+        }
+      },
+      "http://www.auracom.com/~teledyn": {
+        "urlhaus": {
+          "found": false,
+          "query_status": "no_results",
+          "threat": null,
+          "url_status": null,
+          "tags": []
+        }
+      }
+    },
+    "files": {}
+  }
 }

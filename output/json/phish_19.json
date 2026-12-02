@@ -40,5 +40,54 @@
     "http://vynczsaz.20.196.139.106.static.hostiran.name/6hzexN17784uYvE817zdsuwyzwdf322GXXLFGDKSBOTWAU266231RNWT141394W8"
   ],
   "attachments": [],
-  "body_text_preview": "IPTV-Angebot\n🔥 Exklusives IPTV-Angebot 🔥\nUnbegrenztes Streaming an einem Ort!\nGenieße\nüber 10.000 Live-TV-Kanäle\n, die neuesten Filme und Serien in HD-Qualität.  \n          Funktioniert nahtlos auf Smart TVs, Android, iOS und Webbrowsern.\nKein Vertrag, jederzeit kündbar.\nJetzt kostenlos testen\n✅ Über 10.000 Live- und VOD-Kanäle\n✅ Schnelles, stabiles HD-Streaming\n✅ Technischer Support rund um die Uhr\n✅ Kompatibel mit allen Geräten\n© 2025 {{CompanyName}} |\nAbmelden"
+  "body_text_preview": "IPTV-Angebot\n🔥 Exklusives IPTV-Angebot 🔥\nUnbegrenztes Streaming an einem Ort!\nGenieße\nüber 10.000 Live-TV-Kanäle\n, die neuesten Filme und Serien in HD-Qualität.  \n          Funktioniert nahtlos auf Smart TVs, Android, iOS und Webbrowsern.\nKein Vertrag, jederzeit kündbar.\nJetzt kostenlos testen\n✅ Über 10.000 Live- und VOD-Kanäle\n✅ Schnelles, stabiles HD-Streaming\n✅ Technischer Support rund um die Uhr\n✅ Kompatibel mit allen Geräten\n© 2025 {{CompanyName}} |\nAbmelden",
+  "threat_intel": {
+    "summary": {
+      "checked_hosts": 2,
+      "checked_urls": 2,
+      "checked_files": 0,
+      "vt_malicious_hosts": 0,
+      "vt_malicious_files": 0,
+      "vt_max_malicious_engines": 0,
+      "urlhaus_hits": 0,
+      "malwarebazaar_hits": 0
+    },
+    "hosts": {
+      "tkwxywdv.20.196.139.106.static.hostiran.name": {
+        "virustotal": {
+          "found": false,
+          "malicious": 0,
+          "suspicious": 0
+        }
+      },
+      "vynczsaz.20.196.139.106.static.hostiran.name": {
+        "virustotal": {
+          "found": false,
+          "malicious": 0,
+          "suspicious": 0
+        }
+      }
+    },
+    "urls": {
+      "http://tkwxywdv.20.196.139.106.static.hostiran.name/4bdXva17784HDOE817utbihujsrb322HJMBPIYEWJJXRSH266231DMIA141394Q8": {
+        "urlhaus": {
+          "found": false,
+          "query_status": "no_results",
+          "threat": null,
+          "url_status": null,
+          "tags": []
+        }
+      },
+      "http://vynczsaz.20.196.139.106.static.hostiran.name/6hzexN17784uYvE817zdsuwyzwdf322GXXLFGDKSBOTWAU266231RNWT141394W8": {
+        "urlhaus": {
+          "found": false,
+          "query_status": "no_results",
+          "threat": null,
+          "url_status": null,
+          "tags": []
+        }
+      }
+    },
+    "files": {}
+  }
 }

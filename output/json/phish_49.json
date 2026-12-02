@@ -53,5 +53,118 @@
       "saved_path": "/home/user/phishing-project/output/attachments/phish_49/invite.ics"
     }
   ],
-  "body_text_preview": "Hi, delivery approved for Shipment\r\nThursday Nov 20, 2025 ⋅ 9:56am\r\nSingapore Standard Time\r\n\r\n\r\n\r\nShipment date:- Wednesday, 19 November 2025Shipment no:-  \r\nNAJM62276VU4144Phone Support: +1 (864) 329-6068Service resumed  \r\nsuccessfully.Hi,Your Premium Membership will renew soon. A charge of  \r\n$510.22 will be automatically processed within 24 hours.Detailed Account  \r\nRecordItem: Closed Fist SecurityTenure: 48 MonthsAmount: $ 510.22Registered  \r\nID: FFXUJG8PMembership ID: 267d3f7a-bd22-4896-be1f-d23d9376de98Need  \r\nassistance? Contact us at +1 (864) 329-5448. Automated email, replies not  \r\nmonitored.Always Appreciative,,Norton LifeLock PremiumBilling team: Pablo  \r\nWallisContact Hours: 6 AM to 6 PMReach Us by Phone +1 (864)  \r\n329-5448Address: 343 Springfield Ave Apt.307 Anchorage Ak 99502  \r\nUSACopyright &copy;2025 Norton LifeLock Premium, All rights reserved.\r\n\r\nOrganizer\r\nJoyce Mullen\r\njoyce.mul891@sskhamiton.cfd\r\n\r\nReply for rodrigo-f-p@hotmail.com and view more details  \r\nhttps://calendar.google.com/calendar/event?action=VIEW&eid=THlpZW8wV0NqdTNsdktibXVzZHNpeFNqZ1ggcm9kcmlnby1mLXBAaG90bWFpbC5jb20&tok=Mjcjam95Y2UubXVsODkxQHNza2hhbWl0b24uY2ZkMjI4ZGQ3YTZiOWZmNWZlNjE2ZTNjMzZkNGFmOTAyN2E5MTMzNjJkMw&ctz=Asia%2FSingapore&hl=en&es=0\r\nYour attendance is optional.\r\n\r\n~~//~~\r\nInvitation from Google Calendar: https://calendar.google.com/calendar/\r\n\r\nYou are receiving this email because you are an attendee on the event.\r\n\r\nForwarding this invitation could allow any recipient to send a response to  \r\nthe organizer, be added to the guest list, invite others regardless of  \r\ntheir own invitation status, or modify your RSVP.\r\n\r\nLearn more https://support.google.com/calendar/answer/37135#forwarding"
+  "body_text_preview": "Hi, delivery approved for Shipment\r\nThursday Nov 20, 2025 ⋅ 9:56am\r\nSingapore Standard Time\r\n\r\n\r\n\r\nShipment date:- Wednesday, 19 November 2025Shipment no:-  \r\nNAJM62276VU4144Phone Support: +1 (864) 329-6068Service resumed  \r\nsuccessfully.Hi,Your Premium Membership will renew soon. A charge of  \r\n$510.22 will be automatically processed within 24 hours.Detailed Account  \r\nRecordItem: Closed Fist SecurityTenure: 48 MonthsAmount: $ 510.22Registered  \r\nID: FFXUJG8PMembership ID: 267d3f7a-bd22-4896-be1f-d23d9376de98Need  \r\nassistance? Contact us at +1 (864) 329-5448. Automated email, replies not  \r\nmonitored.Always Appreciative,,Norton LifeLock PremiumBilling team: Pablo  \r\nWallisContact Hours: 6 AM to 6 PMReach Us by Phone +1 (864)  \r\n329-5448Address: 343 Springfield Ave Apt.307 Anchorage Ak 99502  \r\nUSACopyright &copy;2025 Norton LifeLock Premium, All rights reserved.\r\n\r\nOrganizer\r\nJoyce Mullen\r\njoyce.mul891@sskhamiton.cfd\r\n\r\nReply for rodrigo-f-p@hotmail.com and view more details  \r\nhttps://calendar.google.com/calendar/event?action=VIEW&eid=THlpZW8wV0NqdTNsdktibXVzZHNpeFNqZ1ggcm9kcmlnby1mLXBAaG90bWFpbC5jb20&tok=Mjcjam95Y2UubXVsODkxQHNza2hhbWl0b24uY2ZkMjI4ZGQ3YTZiOWZmNWZlNjE2ZTNjMzZkNGFmOTAyN2E5MTMzNjJkMw&ctz=Asia%2FSingapore&hl=en&es=0\r\nYour attendance is optional.\r\n\r\n~~//~~\r\nInvitation from Google Calendar: https://calendar.google.com/calendar/\r\n\r\nYou are receiving this email because you are an attendee on the event.\r\n\r\nForwarding this invitation could allow any recipient to send a response to  \r\nthe organizer, be added to the guest list, invite others regardless of  \r\ntheir own invitation status, or modify your RSVP.\r\n\r\nLearn more https://support.google.com/calendar/answer/37135#forwarding",
+  "threat_intel": {
+    "summary": {
+      "checked_hosts": 2,
+      "checked_urls": 6,
+      "checked_files": 1,
+      "vt_malicious_hosts": 0,
+      "vt_malicious_files": 0,
+      "vt_max_malicious_engines": 0,
+      "urlhaus_hits": 0,
+      "malwarebazaar_hits": 0
+    },
+    "hosts": {
+      "calendar.google.com": {
+        "virustotal": {
+          "found": true,
+          "malicious": 0,
+          "suspicious": 0,
+          "harmless": 59,
+          "undetected": 33,
+          "reputation": 0,
+          "categories": {
+            "alphaMountain.ai": "Productivity Applications (alphaMountain.ai)",
+            "BitDefender": "computersandsoftware",
+            "Sophos": "information technology",
+            "Forcepoint ThreatSeeker": "hosted business applications"
+          }
+        }
+      },
+      "support.google.com": {
+        "virustotal": {
+          "found": true,
+          "malicious": 0,
+          "suspicious": 0,
+          "harmless": 60,
+          "undetected": 32,
+          "reputation": 4,
+          "categories": {}
+        }
+      }
+    },
+    "urls": {
+      "https://calendar.google.com/calendar/": {
+        "urlhaus": {
+          "found": false,
+          "query_status": "no_results",
+          "threat": null,
+          "url_status": null,
+          "tags": []
+        }
+      },
+      "https://calendar.google.com/calendar/event?action=RESPOND&eid=THlpZW8wV0NqdTNsdktibXVzZHNpeFNqZ1ggcm9kcmlnby1mLXBAaG90bWFpbC5jb20&rst=1&tok=Mjcjam95Y2UubXVsODkxQHNza2hhbWl0b24uY2ZkMjI4ZGQ3YTZiOWZmNWZlNjE2ZTNjMzZkNGFmOTAyN2E5MTMzNjJkMw&ctz=Asia%2FSingapore&hl=en&es=0": {
+        "urlhaus": {
+          "found": false,
+          "query_status": "no_results",
+          "threat": null,
+          "url_status": null,
+          "tags": []
+        }
+      },
+      "https://calendar.google.com/calendar/event?action=RESPOND&eid=THlpZW8wV0NqdTNsdktibXVzZHNpeFNqZ1ggcm9kcmlnby1mLXBAaG90bWFpbC5jb20&rst=2&tok=Mjcjam95Y2UubXVsODkxQHNza2hhbWl0b24uY2ZkMjI4ZGQ3YTZiOWZmNWZlNjE2ZTNjMzZkNGFmOTAyN2E5MTMzNjJkMw&ctz=Asia%2FSingapore&hl=en&es=0": {
+        "urlhaus": {
+          "found": false,
+          "query_status": "no_results",
+          "threat": null,
+          "url_status": null,
+          "tags": []
+        }
+      },
+      "https://calendar.google.com/calendar/event?action=RESPOND&eid=THlpZW8wV0NqdTNsdktibXVzZHNpeFNqZ1ggcm9kcmlnby1mLXBAaG90bWFpbC5jb20&rst=3&tok=Mjcjam95Y2UubXVsODkxQHNza2hhbWl0b24uY2ZkMjI4ZGQ3YTZiOWZmNWZlNjE2ZTNjMzZkNGFmOTAyN2E5MTMzNjJkMw&ctz=Asia%2FSingapore&hl=en&es=0": {
+        "urlhaus": {
+          "found": false,
+          "query_status": "no_results",
+          "threat": null,
+          "url_status": null,
+          "tags": []
+        }
+      },
+      "https://calendar.google.com/calendar/event?action=VIEW&eid=THlpZW8wV0NqdTNsdktibXVzZHNpeFNqZ1ggcm9kcmlnby1mLXBAaG90bWFpbC5jb20&tok=Mjcjam95Y2UubXVsODkxQHNza2hhbWl0b24uY2ZkMjI4ZGQ3YTZiOWZmNWZlNjE2ZTNjMzZkNGFmOTAyN2E5MTMzNjJkMw&ctz=Asia%2FSingapore&hl=en&es=0": {
+        "urlhaus": {
+          "found": false,
+          "query_status": "no_results",
+          "threat": null,
+          "url_status": null,
+          "tags": []
+        }
+      },
+      "https://support.google.com/calendar/answer/37135#forwarding": {
+        "urlhaus": {
+          "found": false,
+          "query_status": "no_results",
+          "threat": null,
+          "url_status": null,
+          "tags": []
+        }
+      }
+    },
+    "files": {
+      "450c6b49ca8d9d0d5d348cfb6440a3320b14164471e96ad2d8d350c2b872b5c4": {
+        "filename": "invite.ics",
+        "virustotal": {
+          "found": false,
+          "malicious": 0,
+          "suspicious": 0
+        },
+        "malwarebazaar": {
+          "found": false,
+          "query_status": "hash_not_found",
+          "signature": null,
+          "tags": []
+        }
+      }
+    }
+  }
 }

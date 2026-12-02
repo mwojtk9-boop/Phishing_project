@@ -43,5 +43,92 @@
     "https://www.typeform.com/help/report-abuse/"
   ],
   "attachments": [],
-  "body_text_preview": "Crypto Investment Fund\nDaily Payments from $1000 and up\nDear, User#778-286\nYou are invited to join our project for collaboration. We guarantee individual conditions and daily payments.\nYou have been granted a personal promo code worth $1000 for a one-time account top-up:\n1000$ PROMO CODE: U97SKM3EESTE\n- The promo code can only be used once.\n- The promo code can only be used with your email address.\n- Sharing the promo code with third parties is prohibited.\nJOIN NOW - https://translate.google.com/translate?sl=auto&tl=en&hl=en&u=dropsys.com.br/autentica/go/login.php?click=mix\ntn3vf4hzy6392na6gqdtn3vf4hnyj7x3\nTypeform sent you this email on behalf of a typeform creator. We aren't responsible for its content. If you suspect abuse, like suspicious links, please report it\nhere\n.\nIf you are the owner of this typeform you can edit or turn off email notifications\nhere\n."
+  "body_text_preview": "Crypto Investment Fund\nDaily Payments from $1000 and up\nDear, User#778-286\nYou are invited to join our project for collaboration. We guarantee individual conditions and daily payments.\nYou have been granted a personal promo code worth $1000 for a one-time account top-up:\n1000$ PROMO CODE: U97SKM3EESTE\n- The promo code can only be used once.\n- The promo code can only be used with your email address.\n- Sharing the promo code with third parties is prohibited.\nJOIN NOW - https://translate.google.com/translate?sl=auto&tl=en&hl=en&u=dropsys.com.br/autentica/go/login.php?click=mix\ntn3vf4hzy6392na6gqdtn3vf4hnyj7x3\nTypeform sent you this email on behalf of a typeform creator. We aren't responsible for its content. If you suspect abuse, like suspicious links, please report it\nhere\n.\nIf you are the owner of this typeform you can edit or turn off email notifications\nhere\n.",
+  "threat_intel": {
+    "summary": {
+      "checked_hosts": 3,
+      "checked_urls": 3,
+      "checked_files": 0,
+      "vt_malicious_hosts": 0,
+      "vt_malicious_files": 0,
+      "vt_max_malicious_engines": 0,
+      "urlhaus_hits": 0,
+      "malwarebazaar_hits": 0
+    },
+    "hosts": {
+      "admin.typeform.com": {
+        "virustotal": {
+          "found": true,
+          "malicious": 0,
+          "suspicious": 0,
+          "harmless": 60,
+          "undetected": 32,
+          "reputation": 1,
+          "categories": {}
+        }
+      },
+      "translate.google.com": {
+        "virustotal": {
+          "found": true,
+          "malicious": 0,
+          "suspicious": 0,
+          "harmless": 59,
+          "undetected": 33,
+          "reputation": -52,
+          "categories": {
+            "alphaMountain.ai": "Translation (alphaMountain.ai)",
+            "BitDefender": "education",
+            "Sophos": "translators",
+            "Forcepoint ThreatSeeker": "reference materials"
+          }
+        }
+      },
+      "typeform.com": {
+        "virustotal": {
+          "found": true,
+          "malicious": 0,
+          "suspicious": 0,
+          "harmless": 64,
+          "undetected": 28,
+          "reputation": -47,
+          "categories": {
+            "alphaMountain.ai": "Information Technology (alphaMountain.ai)",
+            "Sophos": "information technology",
+            "Forcepoint ThreatSeeker": "information technology",
+            "Google": "technology"
+          }
+        }
+      }
+    },
+    "urls": {
+      "https://admin.typeform.com/form/O2S3ED7l/create?notification-settings=show": {
+        "urlhaus": {
+          "found": false,
+          "query_status": "no_results",
+          "threat": null,
+          "url_status": null,
+          "tags": []
+        }
+      },
+      "https://translate.google.com/translate?sl=auto&tl=en&hl=en&u=dropsys.com.br/autentica/go/login.php?click=mix": {
+        "urlhaus": {
+          "found": false,
+          "query_status": "no_results",
+          "threat": null,
+          "url_status": null,
+          "tags": []
+        }
+      },
+      "https://www.typeform.com/help/report-abuse/": {
+        "urlhaus": {
+          "found": false,
+          "query_status": "no_results",
+          "threat": null,
+          "url_status": null,
+          "tags": []
+        }
+      }
+    },
+    "files": {}
+  }
 }

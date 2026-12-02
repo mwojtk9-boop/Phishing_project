@@ -45,5 +45,51 @@
     "https://crown.smarthouseer.co/5TpoPo2332XWrb260jysyneculj551SOKNXUZVADWADYS26ALIG11720f9"
   ],
   "attachments": [],
-  "body_text_preview": "Compare Rates in Minutes\nCompare Rates in Minutes\nMany homeowners are surprised to find out how much they can save just by comparing insurance quotes. RateKick make it easy.\nAnswer a few questions and see competitive offers from top home insurance companies.\nCheck Your Home Insurance Rates\nThis is a marketing message. If you no longer wish to receive messages from us, please\nclick here\nto unsubscribe.\nYou may also write to us at: 157 Yesler Way, Ste 400, Seattle, WA 98104"
+  "body_text_preview": "Compare Rates in Minutes\nCompare Rates in Minutes\nMany homeowners are surprised to find out how much they can save just by comparing insurance quotes. RateKick make it easy.\nAnswer a few questions and see competitive offers from top home insurance companies.\nCheck Your Home Insurance Rates\nThis is a marketing message. If you no longer wish to receive messages from us, please\nclick here\nto unsubscribe.\nYou may also write to us at: 157 Yesler Way, Ste 400, Seattle, WA 98104",
+  "threat_intel": {
+    "summary": {
+      "checked_hosts": 1,
+      "checked_urls": 2,
+      "checked_files": 0,
+      "vt_malicious_hosts": 1,
+      "vt_malicious_files": 0,
+      "vt_max_malicious_engines": 1,
+      "urlhaus_hits": 0,
+      "malwarebazaar_hits": 0
+    },
+    "hosts": {
+      "crown.smarthouseer.co": {
+        "virustotal": {
+          "found": true,
+          "malicious": 1,
+          "suspicious": 2,
+          "harmless": 52,
+          "undetected": 37,
+          "reputation": 0,
+          "categories": {}
+        }
+      }
+    },
+    "urls": {
+      "https://crown.smarthouseer.co/4zHCbz2332yNMj260pogfxgwquc551ZJMIUSBEXJSQWVQ26NAON11720b9": {
+        "urlhaus": {
+          "found": false,
+          "query_status": "no_results",
+          "threat": null,
+          "url_status": null,
+          "tags": []
+        }
+      },
+      "https://crown.smarthouseer.co/5TpoPo2332XWrb260jysyneculj551SOKNXUZVADWADYS26ALIG11720f9": {
+        "urlhaus": {
+          "found": false,
+          "query_status": "no_results",
+          "threat": null,
+          "url_status": null,
+          "tags": []
+        }
+      }
+    },
+    "files": {}
+  }
 }

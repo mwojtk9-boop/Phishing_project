@@ -42,5 +42,84 @@
     "https://www.lesechos.fr/industrie-services/automobile/la-start-up-francaise-hopium-devisse-apres-son-placement-en-redressement-judiciaire-1964213"
   ],
   "attachments": [],
-  "body_text_preview": "Withdrawals are now available\n\n\nDear customer,\n\n\nYou have been identified as an eligible client to begin \nwithdrawing digital assets from your FTX account.\n\n\nWithdrawals will be processed in USD-C, matching the balance of \ndigital assets you have in your Wallet account at the moment the \nplatform paused. You now have the option to withdraw to an \nexternal ERC-20 wallet by simply clicking the 'Withdraw Now' \nbutton below.\n\n\nYour Wallet account's balance has been calculated based on the \ndigital assets held when the platform paused.\nIf you initiated any trades, transfers, or withdrawal requests \nafter the platform pause, you can review the updated details in \nthe 'Transaction History' section on your account dashboard.\n\n\nPlease note that, due to the high volume of requests, withdrawals \nmay take 90 days or more to process once submitted. FTX will \nprocess withdrawals as quickly as possible while maintaining \nsecurity protocols. You can check the status of your withdrawal \nrequest in the Transaction History section of your FTX account \ndashboard page upon connecting an ERC-20 wallet. Additionally, \nwithdrawals are subject to any applicable third-party transaction \nfees and/or withdrawal fees, which are based on transaction \nprocessing costs and may be adjusted from time to time based on \nmarket conditions, as set forth in the FTX Terms of Service.\n\n \n\nWithdraw Now ( https://generalpaulochagas.com.br/b )\n\n\nWe appreciate your understanding and cooperation in following \nthis process. If you have any questions or need further \nclarification, our customer support team is ready to assist you. \nThank you for your attention to this matter.\n\n\nBest regards,\n\n\nFTX.\n\n\nFTX EU Ltd (ex.K-DNA Financial Services Ltd) is a company \nauthorized and regulated by the Cyprus Securities and Exchange \nCommission (license no. 273/15) with Registered Office at 23 \nSpyrou Kyprianou Protopapas Building 3rd floor 4001, Limassol, \nCyprus\n\n\n\n\n\n\n\n\n\n\n\nNous vivons une époque d'inégalités extrêmes. Il est encore temps \nde remettre les « privilèges carbone » en question. C’est ce qui \nressort du dernier rapport Oxfam  « Les inégalités des émissions \nen 2030 » \n( https://oxfambelgique.be/sites/default/files/2022-08/In%C3%A9galit%C3%A9s%20de%20Carbone%202030%20FR.pdf ) \n.\nUn fondateur qui s'éclipse, une direction resserrée, et de \nnouvelles suppressions de postes : Hopium, la jeune pousse qui \nambitionnait de lancer une berline carburant à l'hydrogène, \npoursuit son combat pour la survie après  son placement en \nredressement judiciaire \n( https://www.lesechos.fr/industrie-services/automobile/la-start-up-francaise-hopium-devisse-apres-son-placement-en-redressement-judiciaire-1964213 ) \n en juillet dernier."
+  "body_text_preview": "Withdrawals are now available\n\n\nDear customer,\n\n\nYou have been identified as an eligible client to begin \nwithdrawing digital assets from your FTX account.\n\n\nWithdrawals will be processed in USD-C, matching the balance of \ndigital assets you have in your Wallet account at the moment the \nplatform paused. You now have the option to withdraw to an \nexternal ERC-20 wallet by simply clicking the 'Withdraw Now' \nbutton below.\n\n\nYour Wallet account's balance has been calculated based on the \ndigital assets held when the platform paused.\nIf you initiated any trades, transfers, or withdrawal requests \nafter the platform pause, you can review the updated details in \nthe 'Transaction History' section on your account dashboard.\n\n\nPlease note that, due to the high volume of requests, withdrawals \nmay take 90 days or more to process once submitted. FTX will \nprocess withdrawals as quickly as possible while maintaining \nsecurity protocols. You can check the status of your withdrawal \nrequest in the Transaction History section of your FTX account \ndashboard page upon connecting an ERC-20 wallet. Additionally, \nwithdrawals are subject to any applicable third-party transaction \nfees and/or withdrawal fees, which are based on transaction \nprocessing costs and may be adjusted from time to time based on \nmarket conditions, as set forth in the FTX Terms of Service.\n\n \n\nWithdraw Now ( https://generalpaulochagas.com.br/b )\n\n\nWe appreciate your understanding and cooperation in following \nthis process. If you have any questions or need further \nclarification, our customer support team is ready to assist you. \nThank you for your attention to this matter.\n\n\nBest regards,\n\n\nFTX.\n\n\nFTX EU Ltd (ex.K-DNA Financial Services Ltd) is a company \nauthorized and regulated by the Cyprus Securities and Exchange \nCommission (license no. 273/15) with Registered Office at 23 \nSpyrou Kyprianou Protopapas Building 3rd floor 4001, Limassol, \nCyprus\n\n\n\n\n\n\n\n\n\n\n\nNous vivons une époque d'inégalités extrêmes. Il est encore temps \nde remettre les « privilèges carbone » en question. C’est ce qui \nressort du dernier rapport Oxfam  « Les inégalités des émissions \nen 2030 » \n( https://oxfambelgique.be/sites/default/files/2022-08/In%C3%A9galit%C3%A9s%20de%20Carbone%202030%20FR.pdf ) \n.\nUn fondateur qui s'éclipse, une direction resserrée, et de \nnouvelles suppressions de postes : Hopium, la jeune pousse qui \nambitionnait de lancer une berline carburant à l'hydrogène, \npoursuit son combat pour la survie après  son placement en \nredressement judiciaire \n( https://www.lesechos.fr/industrie-services/automobile/la-start-up-francaise-hopium-devisse-apres-son-placement-en-redressement-judiciaire-1964213 ) \n en juillet dernier.",
+  "threat_intel": {
+    "summary": {
+      "checked_hosts": 3,
+      "checked_urls": 3,
+      "checked_files": 0,
+      "vt_malicious_hosts": 1,
+      "vt_malicious_files": 0,
+      "vt_max_malicious_engines": 1,
+      "urlhaus_hits": 0,
+      "malwarebazaar_hits": 0
+    },
+    "hosts": {
+      "generalpaulochagas.com.br": {
+        "virustotal": {
+          "found": true,
+          "malicious": 1,
+          "suspicious": 0,
+          "harmless": 55,
+          "undetected": 36,
+          "reputation": 0,
+          "categories": {
+            "alphaMountain.ai": "Unrated (alphaMountain.ai)"
+          }
+        }
+      },
+      "oxfambelgique.be": {
+        "virustotal": {
+          "found": true,
+          "malicious": 0,
+          "suspicious": 0,
+          "harmless": 57,
+          "undetected": 35,
+          "reputation": 0,
+          "categories": {}
+        }
+      },
+      "lesechos.fr": {
+        "virustotal": {
+          "found": true,
+          "malicious": 0,
+          "suspicious": 0,
+          "harmless": 58,
+          "undetected": 34,
+          "reputation": 0,
+          "categories": {}
+        }
+      }
+    },
+    "urls": {
+      "https://generalpaulochagas.com.br/b": {
+        "urlhaus": {
+          "found": false,
+          "query_status": "no_results",
+          "threat": null,
+          "url_status": null,
+          "tags": []
+        }
+      },
+      "https://oxfambelgique.be/sites/default/files/2022-08/In%C3%A9galit%C3%A9s%20de%20Carbone%202030%20FR.pdf": {
+        "urlhaus": {
+          "found": false,
+          "query_status": "no_results",
+          "threat": null,
+          "url_status": null,
+          "tags": []
+        }
+      },
+      "https://www.lesechos.fr/industrie-services/automobile/la-start-up-francaise-hopium-devisse-apres-son-placement-en-redressement-judiciaire-1964213": {
+        "urlhaus": {
+          "found": false,
+          "query_status": "no_results",
+          "threat": null,
+          "url_status": null,
+          "tags": []
+        }
+      }
+    },
+    "files": {}
+  }
 }

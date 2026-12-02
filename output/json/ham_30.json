@@ -42,5 +42,62 @@
     "https://www.inphonic.com/r.asp?r=sourceforge1&refcode1=vs3390"
   ],
   "attachments": [],
-  "body_text_preview": "I have a spamd/spamc/razor/dcc setup.\n\nMy razor logs are full of:\n\nSep 10 09:48:48.411339 check[10200]: [ 1] [bootup] Logging initiated \nLogDebugLevel=3 to file:/home/omega13/.razor/razor-agent.log\nSep 10 09:48:49.391309 check[10200]: [ 3] mail 1 is not known spam.\n\nThe problem is that all the entries show \"is not known spam\"  I can't believe \nI'm that lucky.  So, how do I test to see that my razor installation is \nworking properly.  I've been up to my ears in documentation for the past few \ndays, so, if the reference is easy, just point me to it.  Otherwise a brief \nhint on how to, would be appreciated.\n-- \nRobin Lynn Frank\nParadigm-Omega, LLC\n==================================\nGandalf fell at Khazadum.\nSheridan fell at Z'ha'dum.\nAvoid high places in \nlocations ending in \"dum\"\n\n\n-------------------------------------------------------\nThis sf.net email is sponsored by: OSDN - Tired of that same old\ncell phone?  Get a new here for FREE!\nhttps://www.inphonic.com/r.asp?r=sourceforge1&refcode1=vs3390\n_______________________________________________\nRazor-users mailing list\nRazor-users@lists.sourceforge.net\nhttps://lists.sourceforge.net/lists/listinfo/razor-users"
+  "body_text_preview": "I have a spamd/spamc/razor/dcc setup.\n\nMy razor logs are full of:\n\nSep 10 09:48:48.411339 check[10200]: [ 1] [bootup] Logging initiated \nLogDebugLevel=3 to file:/home/omega13/.razor/razor-agent.log\nSep 10 09:48:49.391309 check[10200]: [ 3] mail 1 is not known spam.\n\nThe problem is that all the entries show \"is not known spam\"  I can't believe \nI'm that lucky.  So, how do I test to see that my razor installation is \nworking properly.  I've been up to my ears in documentation for the past few \ndays, so, if the reference is easy, just point me to it.  Otherwise a brief \nhint on how to, would be appreciated.\n-- \nRobin Lynn Frank\nParadigm-Omega, LLC\n==================================\nGandalf fell at Khazadum.\nSheridan fell at Z'ha'dum.\nAvoid high places in \nlocations ending in \"dum\"\n\n\n-------------------------------------------------------\nThis sf.net email is sponsored by: OSDN - Tired of that same old\ncell phone?  Get a new here for FREE!\nhttps://www.inphonic.com/r.asp?r=sourceforge1&refcode1=vs3390\n_______________________________________________\nRazor-users mailing list\nRazor-users@lists.sourceforge.net\nhttps://lists.sourceforge.net/lists/listinfo/razor-users",
+  "threat_intel": {
+    "summary": {
+      "checked_hosts": 2,
+      "checked_urls": 2,
+      "checked_files": 0,
+      "vt_malicious_hosts": 0,
+      "vt_malicious_files": 0,
+      "vt_max_malicious_engines": 0,
+      "urlhaus_hits": 0,
+      "malwarebazaar_hits": 0
+    },
+    "hosts": {
+      "lists.sourceforge.net": {
+        "virustotal": {
+          "found": true,
+          "malicious": 0,
+          "suspicious": 0,
+          "harmless": 58,
+          "undetected": 34,
+          "reputation": 0,
+          "categories": {}
+        }
+      },
+      "inphonic.com": {
+        "virustotal": {
+          "found": true,
+          "malicious": 0,
+          "suspicious": 0,
+          "harmless": 55,
+          "undetected": 37,
+          "reputation": 0,
+          "categories": {}
+        }
+      }
+    },
+    "urls": {
+      "https://lists.sourceforge.net/lists/listinfo/razor-users": {
+        "urlhaus": {
+          "found": false,
+          "query_status": "no_results",
+          "threat": null,
+          "url_status": null,
+          "tags": []
+        }
+      },
+      "https://www.inphonic.com/r.asp?r=sourceforge1&refcode1=vs3390": {
+        "urlhaus": {
+          "found": false,
+          "query_status": "no_results",
+          "threat": null,
+          "url_status": null,
+          "tags": []
+        }
+      }
+    },
+    "files": {}
+  }
 }

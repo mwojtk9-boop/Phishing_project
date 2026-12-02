@@ -44,5 +44,87 @@
     "http://emailservicesnetau.com/5XgPvL677ZLre2dadptubvnb25GKMEGZGDSHUIAAI1758866JILP147B1"
   ],
   "attachments": [],
-  "body_text_preview": "Kaufland feiert Geburtstag\nKaufland feiert Geburtstag mit Ihnen – Einkaufsgutschein 500 €\nMeine Bestellungen\n|\nHilfe\nKunden-Nr.: 8048798708\nKaufland feiert Geburtstag mit Ihnen\nHallo phishing@pot,\nIch war der 10. Gewinner dieses Monats zum Geburtstag von Kaufland.\nDas Geschenk\nKaufland-Einkaufsgutschein im Wert von 500 €!\nHolen Sie sich jetzt Ihren Gutschein\nHerzliche Grüße\nDein Kaufland-Marktplatz-Team\nKaufland Marketplace GmbH\nStiftsbergstraße 1, 74172 Neckarsulm\nHRB 774318, Amtsgericht Stuttgart\nUSt-IdNr.: DE340451093\nGeschäftsführer: Gerald Schönbucher, Claudia Bolten, Sebastian Schork\n© Kaufland Marketplace GmbH\nDies ist eine automatische E-Mail, auf die du nicht antworten kannst. Aber du kannst uns jederzeit Nachrichten über dein\nKaufland.de Kundenkonto\nschicken.\nWenn Sie keine weiteren E-Mails erhalten möchten, klicken Sie bitte\nhier\n."
+  "body_text_preview": "Kaufland feiert Geburtstag\nKaufland feiert Geburtstag mit Ihnen – Einkaufsgutschein 500 €\nMeine Bestellungen\n|\nHilfe\nKunden-Nr.: 8048798708\nKaufland feiert Geburtstag mit Ihnen\nHallo phishing@pot,\nIch war der 10. Gewinner dieses Monats zum Geburtstag von Kaufland.\nDas Geschenk\nKaufland-Einkaufsgutschein im Wert von 500 €!\nHolen Sie sich jetzt Ihren Gutschein\nHerzliche Grüße\nDein Kaufland-Marktplatz-Team\nKaufland Marketplace GmbH\nStiftsbergstraße 1, 74172 Neckarsulm\nHRB 774318, Amtsgericht Stuttgart\nUSt-IdNr.: DE340451093\nGeschäftsführer: Gerald Schönbucher, Claudia Bolten, Sebastian Schork\n© Kaufland Marketplace GmbH\nDies ist eine automatische E-Mail, auf die du nicht antworten kannst. Aber du kannst uns jederzeit Nachrichten über dein\nKaufland.de Kundenkonto\nschicken.\nWenn Sie keine weiteren E-Mails erhalten möchten, klicken Sie bitte\nhier\n.",
+  "threat_intel": {
+    "summary": {
+      "checked_hosts": 1,
+      "checked_urls": 6,
+      "checked_files": 0,
+      "vt_malicious_hosts": 1,
+      "vt_malicious_files": 0,
+      "vt_max_malicious_engines": 12,
+      "urlhaus_hits": 0,
+      "malwarebazaar_hits": 0
+    },
+    "hosts": {
+      "emailservicesnetau.com": {
+        "virustotal": {
+          "found": true,
+          "malicious": 12,
+          "suspicious": 1,
+          "harmless": 51,
+          "undetected": 28,
+          "reputation": 0,
+          "categories": {}
+        }
+      }
+    },
+    "urls": {
+      "http://emailservicesnetau.com/4Cofaz677blQW2jcjempqxdj25ISVYAQXILYGBTXK1758866WKKO147U1": {
+        "urlhaus": {
+          "found": false,
+          "query_status": "no_results",
+          "threat": null,
+          "url_status": null,
+          "tags": []
+        }
+      },
+      "http://emailservicesnetau.com/4FtYbZ677vGMO2rnfrdrtbpr25CYDWXANWEBHKPCH1758866HFXZ147I1": {
+        "urlhaus": {
+          "found": false,
+          "query_status": "no_results",
+          "threat": null,
+          "url_status": null,
+          "tags": []
+        }
+      },
+      "http://emailservicesnetau.com/4IKjAy677dlcY2tbfzjewhne25JCHWKGBROXIJAMP1758866LZEI147i1": {
+        "urlhaus": {
+          "found": false,
+          "query_status": "no_results",
+          "threat": null,
+          "url_status": null,
+          "tags": []
+        }
+      },
+      "http://emailservicesnetau.com/4TpIdq677fUyh2seeluurspe25ESYQSQQRKYTOQRM1758866WAHO147E1": {
+        "urlhaus": {
+          "found": false,
+          "query_status": "no_results",
+          "threat": null,
+          "url_status": null,
+          "tags": []
+        }
+      },
+      "http://emailservicesnetau.com/4ZoRqm677KyIU2agewcfvfvy25FLJXZVGKKHQSCIO1758866BFYI147c1": {
+        "urlhaus": {
+          "found": false,
+          "query_status": "no_results",
+          "threat": null,
+          "url_status": null,
+          "tags": []
+        }
+      },
+      "http://emailservicesnetau.com/5XgPvL677ZLre2dadptubvnb25GKMEGZGDSHUIAAI1758866JILP147B1": {
+        "urlhaus": {
+          "found": false,
+          "query_status": "no_results",
+          "threat": null,
+          "url_status": null,
+          "tags": []
+        }
+      }
+    },
+    "files": {}
+  }
 }

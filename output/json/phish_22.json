@@ -49,5 +49,87 @@
     "https://eaux.smedialy.com/5rLoYC2584nDDc88sislbjiyue551ZYMSDGDHQRVSFTN26UPUA11947J9"
   ],
   "attachments": [],
-  "body_text_preview": "Dear Reader,\nIn the spring of 2024…\nDr. Richard Gerhauser met in person with RFK Jr during his groundbreaking presidential campaign.\nAnd what he heard left him\nshaken to the core\n.\nNow, he’s giving full details on\n5 hidden epidemics we believe may destroy America\n.\nIf you’re an American citizen, you need to\nhear this critical warning now\n…\nAnd\nif you were born on or before January 1st, 1965, then you’re more at risk than anyone\n.\nSo please, stop what you’re doing and\nwatch this now\n.\nP.S. The first epidemic discussed in\nthis video\nalone, secretly affects hundreds-of-millions of Americans. It could also cost interested parties billions in profits, so watch this now while it’s still available online.\nThis ad is sent on behalf of NewMarket Health Publishing, LLC. P.O. Box 913, Frederick, MD 21705, USA. If you would like to unsubscribe from receiving offers from NewMarket Health Publishing, LLC, please click\nhere."
+  "body_text_preview": "Dear Reader,\nIn the spring of 2024…\nDr. Richard Gerhauser met in person with RFK Jr during his groundbreaking presidential campaign.\nAnd what he heard left him\nshaken to the core\n.\nNow, he’s giving full details on\n5 hidden epidemics we believe may destroy America\n.\nIf you’re an American citizen, you need to\nhear this critical warning now\n…\nAnd\nif you were born on or before January 1st, 1965, then you’re more at risk than anyone\n.\nSo please, stop what you’re doing and\nwatch this now\n.\nP.S. The first epidemic discussed in\nthis video\nalone, secretly affects hundreds-of-millions of Americans. It could also cost interested parties billions in profits, so watch this now while it’s still available online.\nThis ad is sent on behalf of NewMarket Health Publishing, LLC. P.O. Box 913, Frederick, MD 21705, USA. If you would like to unsubscribe from receiving offers from NewMarket Health Publishing, LLC, please click\nhere.",
+  "threat_intel": {
+    "summary": {
+      "checked_hosts": 1,
+      "checked_urls": 6,
+      "checked_files": 0,
+      "vt_malicious_hosts": 1,
+      "vt_malicious_files": 0,
+      "vt_max_malicious_engines": 7,
+      "urlhaus_hits": 0,
+      "malwarebazaar_hits": 0
+    },
+    "hosts": {
+      "eaux.smedialy.com": {
+        "virustotal": {
+          "found": true,
+          "malicious": 7,
+          "suspicious": 0,
+          "harmless": 50,
+          "undetected": 35,
+          "reputation": 0,
+          "categories": {}
+        }
+      }
+    },
+    "urls": {
+      "https://eaux.smedialy.com/4DMZOR2584LsMr88jmubxqpxzi551HSOOIIQIEKFNWST26VNNC11947q9": {
+        "urlhaus": {
+          "found": false,
+          "query_status": "no_results",
+          "threat": null,
+          "url_status": null,
+          "tags": []
+        }
+      },
+      "https://eaux.smedialy.com/4IWDLC2584QJcc88ckxlvziert551KBIWKEAKHKCEBFG26EPJR11947y9": {
+        "urlhaus": {
+          "found": false,
+          "query_status": "no_results",
+          "threat": null,
+          "url_status": null,
+          "tags": []
+        }
+      },
+      "https://eaux.smedialy.com/4lswEl2584vtaD88cwmkunbelg551DTRDFWQEOTLGEHB26CUOX11947w9": {
+        "urlhaus": {
+          "found": false,
+          "query_status": "no_results",
+          "threat": null,
+          "url_status": null,
+          "tags": []
+        }
+      },
+      "https://eaux.smedialy.com/4piKGg2584CkPL88ljkjczmfpi551MCNHWPSVENLMDBZ26WWYJ11947N9": {
+        "urlhaus": {
+          "found": false,
+          "query_status": "no_results",
+          "threat": null,
+          "url_status": null,
+          "tags": []
+        }
+      },
+      "https://eaux.smedialy.com/4vhkXa2584hTRF88ezsmvlkdjo551QVPVAJMNYRWHXAX26RAVL11947R9": {
+        "urlhaus": {
+          "found": false,
+          "query_status": "no_results",
+          "threat": null,
+          "url_status": null,
+          "tags": []
+        }
+      },
+      "https://eaux.smedialy.com/5rLoYC2584nDDc88sislbjiyue551ZYMSDGDHQRVSFTN26UPUA11947J9": {
+        "urlhaus": {
+          "found": false,
+          "query_status": "no_results",
+          "threat": null,
+          "url_status": null,
+          "tags": []
+        }
+      }
+    },
+    "files": {}
+  }
 }

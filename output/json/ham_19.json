@@ -45,5 +45,47 @@
     "https://listman.redhat.com/mailman/listinfo/exmh-workers"
   ],
   "attachments": [],
-  "body_text_preview": "I have some patches that seem to fix/avoid this problem now.   (It is\namazing what one can achieve when mains power fails, long enough for\nUPS's to run out, and all that is left operational is the laptop and\nits battery supply...)\n\nFirst, I put in some defensive code into the area where the problem was\noccurring, so that if exmh is attempting (for any reason) to expand a\nsequence that isn't either a number, or a range of numbers (or a list of\nsuch things) it will simply ignore the trash, rather than giving a traceback.\nThis one solves the initial problem:\n\n--- mh.tcl.WAS\tThu Aug 22 21:15:06 2002\n+++ mh.tcl\tWed Aug 28 12:39:11 2002\n@@ -487,6 +487,10 @@\n     set seq {}\n     set rseq {}\n     foreach range [split [string trim $sequence]] {\n+\tif ![regexp {^[0-9]+(-[0-9]+)?$} $range] {\n+\t    # just ignore anything bogus\n+\t    continue;\n+\t}\n \tset parts [split [string trim $range] -]\n \tif {[llength $parts] == 1} {\n \t    lappend seq $parts\n\n\nThat is amending proc MhSeqExpand which is where the error was occurring\nbefore (the code assumes that $range is either NNN or NNN-MMM so we should\nprobably make sure that's true - issue an error instead of just \"continue\"\nif you like, but I don't think an error is needed).\n\nBut that just allowed me to create a similar problem, in another place,\nby typing \"NNN-\" ... and rather than continue to fight fires like this,\nI thought I should think more about Brent's suggestion.   But rather than\nhave the selection code actually validate the input, which would mean it\nwould have to know what is to be valid, I decided that the right thing to\ndo is just to ignore any errors caused by invalid input, so I just stuck\na \"catch\" around the MsgShow that is processing the nonsense that the\nuser has typed.\n\nThis way, any later expansion to what MsgShow treats as legal (maybe\nallowing a sequence name, like \"prev\" or \"next\", or anything else can\nbe handled just there, without someone needing to remember that they have\nto go fix the selection processing code to allow it.\n\nBut, while I was playing there, I noticed something I never new before.\nIf you type \"66+\" the \"66\" changes to \"67\" (and so on, for each + that\nis typed).   I suspect that's perhaps an artifact of \"+ is bound to a\ndifferent function so it can be used as a toggle between changing the\ncurrent and the target folder, but it has to mean something if the current\ninput mode is a message number, so let it mean...\", but now I found it,\nI think its nice.    But if we can type 66+ why not 66- as well?  That\nkind of limitation bugs me, so I fixed it.\n\nAnd then I wondered about folders with names containing '+' - the special\nuse of + as the toggle character means there's no way to type those from\nthe keyboard.   So I fixed that as well.   This makes two different\nrestrictions - there's no way to type a folder name that has a name\nbeginning with '+' (but such a thing in MH would be a pain to use anyway,\nso I doubt this will bother anyone), and it is now only possible to\ntoggle between typing the current & target folder name when the name\nbeing typed is empty.   I'm less happy about that part, but I think I\ncan live with it in order to allow folder names with +'s in them to\nexist and be typed.\n\nThen, since I was there anyway, I decided to do something about another\nfeature that has always bugged me.   In \"normal\" keyboard mode, 's' is\nthe key used to show a message.    But if you've just typed 123, and\nthe FTOC is highlighting 123 as the current message, and you want to now\nshow that message, you can't type 's', you have to type \\r instead.\nSo I \"fixed\" this one as well.   \"Fixed\" here is in quotes, as it assumes\nthat the keybinding for MsgShow is 's', if you change that to something\nelse, it will remain 's' in here.   I don't know enough tk/tcl to have it\ndiscover what key is bound to a function in the external world in order\nto bind the same one here.   \\r continues to work of course.\n\nAnd now I got started in fixing irritants in this code, I also made it\nclear the"
+  "body_text_preview": "I have some patches that seem to fix/avoid this problem now.   (It is\namazing what one can achieve when mains power fails, long enough for\nUPS's to run out, and all that is left operational is the laptop and\nits battery supply...)\n\nFirst, I put in some defensive code into the area where the problem was\noccurring, so that if exmh is attempting (for any reason) to expand a\nsequence that isn't either a number, or a range of numbers (or a list of\nsuch things) it will simply ignore the trash, rather than giving a traceback.\nThis one solves the initial problem:\n\n--- mh.tcl.WAS\tThu Aug 22 21:15:06 2002\n+++ mh.tcl\tWed Aug 28 12:39:11 2002\n@@ -487,6 +487,10 @@\n     set seq {}\n     set rseq {}\n     foreach range [split [string trim $sequence]] {\n+\tif ![regexp {^[0-9]+(-[0-9]+)?$} $range] {\n+\t    # just ignore anything bogus\n+\t    continue;\n+\t}\n \tset parts [split [string trim $range] -]\n \tif {[llength $parts] == 1} {\n \t    lappend seq $parts\n\n\nThat is amending proc MhSeqExpand which is where the error was occurring\nbefore (the code assumes that $range is either NNN or NNN-MMM so we should\nprobably make sure that's true - issue an error instead of just \"continue\"\nif you like, but I don't think an error is needed).\n\nBut that just allowed me to create a similar problem, in another place,\nby typing \"NNN-\" ... and rather than continue to fight fires like this,\nI thought I should think more about Brent's suggestion.   But rather than\nhave the selection code actually validate the input, which would mean it\nwould have to know what is to be valid, I decided that the right thing to\ndo is just to ignore any errors caused by invalid input, so I just stuck\na \"catch\" around the MsgShow that is processing the nonsense that the\nuser has typed.\n\nThis way, any later expansion to what MsgShow treats as legal (maybe\nallowing a sequence name, like \"prev\" or \"next\", or anything else can\nbe handled just there, without someone needing to remember that they have\nto go fix the selection processing code to allow it.\n\nBut, while I was playing there, I noticed something I never new before.\nIf you type \"66+\" the \"66\" changes to \"67\" (and so on, for each + that\nis typed).   I suspect that's perhaps an artifact of \"+ is bound to a\ndifferent function so it can be used as a toggle between changing the\ncurrent and the target folder, but it has to mean something if the current\ninput mode is a message number, so let it mean...\", but now I found it,\nI think its nice.    But if we can type 66+ why not 66- as well?  That\nkind of limitation bugs me, so I fixed it.\n\nAnd then I wondered about folders with names containing '+' - the special\nuse of + as the toggle character means there's no way to type those from\nthe keyboard.   So I fixed that as well.   This makes two different\nrestrictions - there's no way to type a folder name that has a name\nbeginning with '+' (but such a thing in MH would be a pain to use anyway,\nso I doubt this will bother anyone), and it is now only possible to\ntoggle between typing the current & target folder name when the name\nbeing typed is empty.   I'm less happy about that part, but I think I\ncan live with it in order to allow folder names with +'s in them to\nexist and be typed.\n\nThen, since I was there anyway, I decided to do something about another\nfeature that has always bugged me.   In \"normal\" keyboard mode, 's' is\nthe key used to show a message.    But if you've just typed 123, and\nthe FTOC is highlighting 123 as the current message, and you want to now\nshow that message, you can't type 's', you have to type \\r instead.\nSo I \"fixed\" this one as well.   \"Fixed\" here is in quotes, as it assumes\nthat the keybinding for MsgShow is 's', if you change that to something\nelse, it will remain 's' in here.   I don't know enough tk/tcl to have it\ndiscover what key is bound to a function in the external world in order\nto bind the same one here.   \\r continues to work of course.\n\nAnd now I got started in fixing irritants in this code, I also made it\nclear the",
+  "threat_intel": {
+    "summary": {
+      "checked_hosts": 1,
+      "checked_urls": 1,
+      "checked_files": 0,
+      "vt_malicious_hosts": 0,
+      "vt_malicious_files": 0,
+      "vt_max_malicious_engines": 0,
+      "urlhaus_hits": 0,
+      "malwarebazaar_hits": 0
+    },
+    "hosts": {
+      "listman.redhat.com": {
+        "virustotal": {
+          "found": true,
+          "malicious": 0,
+          "suspicious": 0,
+          "harmless": 58,
+          "undetected": 34,
+          "reputation": 0,
+          "categories": {
+            "alphaMountain.ai": "Business/Economy, Information Technology (alphaMountain.ai)",
+            "BitDefender": "computersandsoftware",
+            "Sophos": "general business",
+            "Forcepoint ThreatSeeker": "information technology"
+          }
+        }
+      }
+    },
+    "urls": {
+      "https://listman.redhat.com/mailman/listinfo/exmh-workers": {
+        "urlhaus": {
+          "found": false,
+          "query_status": "no_results",
+          "threat": null,
+          "url_status": null,
+          "tags": []
+        }
+      }
+    },
+    "files": {}
+  }
 }

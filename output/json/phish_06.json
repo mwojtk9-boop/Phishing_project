@@ -40,5 +40,56 @@
     "https://kyempapu.org/?act=un&pid=630_rd&uid=20&cmpid=0&ofid=5003&lid=466&cid=6983baaef125cc1528f7e2f6"
   ],
   "attachments": [],
-  "body_text_preview": "Google Cloud – Action immédiate requise\nGoogle Cloud\nSi ce message se trouve dans votre dossier spam, veuillez le marquer comme \"Non-spam\".\n⚠️\nVotre compte est bloqué.\nVotre mode de paiement n'est plus valide et les services ont été suspendus.\n✖ Votre stockage Cloud a été désactivé\nL'abonnement n'a pas pu être renouvelé.\nSans forfait de stockage actif, vous risquez la\nsuppression définitive\nde vos photos, vidéos et documents.\nDétails de l'abonnement\nForfait :\n250 Go\nService :\nCloud Storage\nDate limite :\n05 mai 2026 ⚠️\n⚠️ DERNIER AVERTISSEMENT : Vos fichiers seront irrévocablement supprimés si le forfait n'est pas activé aujourd'hui.\nRéactiver le stockage maintenant\nÉquipe d'assistance Google Cloud © 2026\nGérer les préférences d'e-mail"
+  "body_text_preview": "Google Cloud – Action immédiate requise\nGoogle Cloud\nSi ce message se trouve dans votre dossier spam, veuillez le marquer comme \"Non-spam\".\n⚠️\nVotre compte est bloqué.\nVotre mode de paiement n'est plus valide et les services ont été suspendus.\n✖ Votre stockage Cloud a été désactivé\nL'abonnement n'a pas pu être renouvelé.\nSans forfait de stockage actif, vous risquez la\nsuppression définitive\nde vos photos, vidéos et documents.\nDétails de l'abonnement\nForfait :\n250 Go\nService :\nCloud Storage\nDate limite :\n05 mai 2026 ⚠️\n⚠️ DERNIER AVERTISSEMENT : Vos fichiers seront irrévocablement supprimés si le forfait n'est pas activé aujourd'hui.\nRéactiver le stockage maintenant\nÉquipe d'assistance Google Cloud © 2026\nGérer les préférences d'e-mail",
+  "threat_intel": {
+    "summary": {
+      "checked_hosts": 1,
+      "checked_urls": 2,
+      "checked_files": 0,
+      "vt_malicious_hosts": 1,
+      "vt_malicious_files": 0,
+      "vt_max_malicious_engines": 6,
+      "urlhaus_hits": 0,
+      "malwarebazaar_hits": 0
+    },
+    "hosts": {
+      "kyempapu.org": {
+        "virustotal": {
+          "found": true,
+          "malicious": 6,
+          "suspicious": 3,
+          "harmless": 51,
+          "undetected": 32,
+          "reputation": 0,
+          "categories": {
+            "alphaMountain.ai": "Spam, Suspicious (alphaMountain.ai)",
+            "Sophos": "spyware and malware",
+            "Forcepoint ThreatSeeker": "service and philanthropic organizations",
+            "Google": "domain_parking"
+          }
+        }
+      }
+    },
+    "urls": {
+      "https://kyempapu.org/?act=cl&pid=630_rd&uid=20&cmpid=0&ofid=5003&lid=466&cid=6983baaef125cc1528f7e2f6": {
+        "urlhaus": {
+          "found": false,
+          "query_status": "no_results",
+          "threat": null,
+          "url_status": null,
+          "tags": []
+        }
+      },
+      "https://kyempapu.org/?act=un&pid=630_rd&uid=20&cmpid=0&ofid=5003&lid=466&cid=6983baaef125cc1528f7e2f6": {
+        "urlhaus": {
+          "found": false,
+          "query_status": "no_results",
+          "threat": null,
+          "url_status": null,
+          "tags": []
+        }
+      }
+    },
+    "files": {}
+  }
 }

@@ -41,5 +41,44 @@
     "http://www.linux.ie/mailman/listinfo/ilug"
   ],
   "attachments": [],
-  "body_text_preview": "I think I'll ask this question again, as I sent on friday afternoon.  :-) \n\nJustin \n\n> Hi,\n> \n> Can anyone point me to a howto on running mailing lists. Not looking for\n> anything that is  package specific, but rather something that \n> gives general\n> info on the various Email headers and dealing with returned \n> mails, errors in\n> transport etc..\n> \n> Thanks\n> \n> Justin\n\n\n-- \nIrish Linux Users' Group: ilug@linux.ie\nhttp://www.linux.ie/mailman/listinfo/ilug for (un)subscription information.\nList maintainer: listmaster@linux.ie"
+  "body_text_preview": "I think I'll ask this question again, as I sent on friday afternoon.  :-) \n\nJustin \n\n> Hi,\n> \n> Can anyone point me to a howto on running mailing lists. Not looking for\n> anything that is  package specific, but rather something that \n> gives general\n> info on the various Email headers and dealing with returned \n> mails, errors in\n> transport etc..\n> \n> Thanks\n> \n> Justin\n\n\n-- \nIrish Linux Users' Group: ilug@linux.ie\nhttp://www.linux.ie/mailman/listinfo/ilug for (un)subscription information.\nList maintainer: listmaster@linux.ie",
+  "threat_intel": {
+    "summary": {
+      "checked_hosts": 1,
+      "checked_urls": 1,
+      "checked_files": 0,
+      "vt_malicious_hosts": 0,
+      "vt_malicious_files": 0,
+      "vt_max_malicious_engines": 0,
+      "urlhaus_hits": 0,
+      "malwarebazaar_hits": 0
+    },
+    "hosts": {
+      "linux.ie": {
+        "virustotal": {
+          "found": true,
+          "malicious": 0,
+          "suspicious": 0,
+          "harmless": 57,
+          "undetected": 35,
+          "reputation": 0,
+          "categories": {
+            "alphaMountain.ai": "Information Technology (alphaMountain.ai)"
+          }
+        }
+      }
+    },
+    "urls": {
+      "http://www.linux.ie/mailman/listinfo/ilug": {
+        "urlhaus": {
+          "found": false,
+          "query_status": "no_results",
+          "threat": null,
+          "url_status": null,
+          "tags": []
+        }
+      }
+    },
+    "files": {}
+  }
 }

@@ -40,5 +40,48 @@
     "http://www.theage.com.au/articles/2002/10/04/1033538774048.html"
   ],
   "attachments": [],
-  "body_text_preview": "Greetings,\n\nCarey wants you to know about a story on www.theage.com.au\n\n\nPersonal Message:\nAh the Ig Nobels, always worth a read :)  If only they had a cat-mood decipherer.  ^__^\n\nNavel gazing wins an Ig Nobel\nBy Jay Lindsay <br>Boston\nOctober 05 2002\n\nURL: http://www.theage.com.au/articles/2002/10/04/1033538774048.html"
+  "body_text_preview": "Greetings,\n\nCarey wants you to know about a story on www.theage.com.au\n\n\nPersonal Message:\nAh the Ig Nobels, always worth a read :)  If only they had a cat-mood decipherer.  ^__^\n\nNavel gazing wins an Ig Nobel\nBy Jay Lindsay <br>Boston\nOctober 05 2002\n\nURL: http://www.theage.com.au/articles/2002/10/04/1033538774048.html",
+  "threat_intel": {
+    "summary": {
+      "checked_hosts": 1,
+      "checked_urls": 1,
+      "checked_files": 0,
+      "vt_malicious_hosts": 0,
+      "vt_malicious_files": 0,
+      "vt_max_malicious_engines": 0,
+      "urlhaus_hits": 0,
+      "malwarebazaar_hits": 0
+    },
+    "hosts": {
+      "theage.com.au": {
+        "virustotal": {
+          "found": true,
+          "malicious": 0,
+          "suspicious": 0,
+          "harmless": 59,
+          "undetected": 33,
+          "reputation": 0,
+          "categories": {
+            "alphaMountain.ai": "News (alphaMountain.ai)",
+            "BitDefender": "news",
+            "Sophos": "news",
+            "Forcepoint ThreatSeeker": "news and media",
+            "Google": "news"
+          }
+        }
+      }
+    },
+    "urls": {
+      "http://www.theage.com.au/articles/2002/10/04/1033538774048.html": {
+        "urlhaus": {
+          "found": false,
+          "query_status": "no_results",
+          "threat": null,
+          "url_status": null,
+          "tags": []
+        }
+      }
+    },
+    "files": {}
+  }
 }

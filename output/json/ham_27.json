@@ -33,5 +33,44 @@
     "http://www.newsisfree.com/click/-3,8483155,1440/"
   ],
   "attachments": [],
-  "body_text_preview": "URL: http://www.newsisfree.com/click/-3,8483155,1440/\nDate: Not supplied\n\nAirlines are facing fresh calls to fit fuel tank inerting systems, following \nwarnings from Boeing about potentially faulty fuel pumps"
+  "body_text_preview": "URL: http://www.newsisfree.com/click/-3,8483155,1440/\nDate: Not supplied\n\nAirlines are facing fresh calls to fit fuel tank inerting systems, following \nwarnings from Boeing about potentially faulty fuel pumps",
+  "threat_intel": {
+    "summary": {
+      "checked_hosts": 1,
+      "checked_urls": 1,
+      "checked_files": 0,
+      "vt_malicious_hosts": 0,
+      "vt_malicious_files": 0,
+      "vt_max_malicious_engines": 0,
+      "urlhaus_hits": 0,
+      "malwarebazaar_hits": 0
+    },
+    "hosts": {
+      "newsisfree.com": {
+        "virustotal": {
+          "found": true,
+          "malicious": 0,
+          "suspicious": 0,
+          "harmless": 57,
+          "undetected": 35,
+          "reputation": 0,
+          "categories": {
+            "alphaMountain.ai": "News (alphaMountain.ai)"
+          }
+        }
+      }
+    },
+    "urls": {
+      "http://www.newsisfree.com/click/-3,8483155,1440/": {
+        "urlhaus": {
+          "found": false,
+          "query_status": "no_results",
+          "threat": null,
+          "url_status": null,
+          "tags": []
+        }
+      }
+    },
+    "files": {}
+  }
 }

@@ -37,5 +37,20 @@
   },
   "urls": [],
   "attachments": [],
-  "body_text_preview": "On Tue, 2002-09-17 at 12:50, Justin Mason wrote:\n> What about Tibetan Buddhism BTW?  They seem like an awfully nice bunch\n> of chaps (and chapesses).\n\nThey were the ruling class of a feudal, farming society for quite some\ntime; I believe there were more than a few issues there. Certainly, not\neveryone in Tibet is as excited about the Dalai Lama as Hollywood\nappears to be. [Not that the Chinese are much better rights-wise, but\nthey've actually built roads and such, which led to the creation of\nmerchant classes and the like that never existed under the Tibetans.]\n\nLuis"
+  "body_text_preview": "On Tue, 2002-09-17 at 12:50, Justin Mason wrote:\n> What about Tibetan Buddhism BTW?  They seem like an awfully nice bunch\n> of chaps (and chapesses).\n\nThey were the ruling class of a feudal, farming society for quite some\ntime; I believe there were more than a few issues there. Certainly, not\neveryone in Tibet is as excited about the Dalai Lama as Hollywood\nappears to be. [Not that the Chinese are much better rights-wise, but\nthey've actually built roads and such, which led to the creation of\nmerchant classes and the like that never existed under the Tibetans.]\n\nLuis",
+  "threat_intel": {
+    "summary": {
+      "checked_hosts": 0,
+      "checked_urls": 0,
+      "checked_files": 0,
+      "vt_malicious_hosts": 0,
+      "vt_malicious_files": 0,
+      "vt_max_malicious_engines": 0,
+      "urlhaus_hits": 0,
+      "malwarebazaar_hits": 0
+    },
+    "hosts": {},
+    "urls": {},
+    "files": {}
+  }
 }

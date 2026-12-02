@@ -49,5 +49,42 @@
     "http://zcweight.com/f.html"
   ],
   "attachments": [],
-  "body_text_preview": "SALE\nSave 5-10% at Express Pharmacy\nDear customer, here is the price of our drugs with coupon:\nMedication\nPrice:\nCialis\n$0.54 / pill\nViagra\n$0.36 / pill\nLevitra\n$0.99 / pill\nFemale Viagra\n$0.76 / pill\nAntibiotics/Anti-Depressant/Allergies/Acne\nAnd other medications\nVisit website\nYes, I want a 5-10% discount\nNo\n© 2024 Express Pharmacy. All rights reserved."
+  "body_text_preview": "SALE\nSave 5-10% at Express Pharmacy\nDear customer, here is the price of our drugs with coupon:\nMedication\nPrice:\nCialis\n$0.54 / pill\nViagra\n$0.36 / pill\nLevitra\n$0.99 / pill\nFemale Viagra\n$0.76 / pill\nAntibiotics/Anti-Depressant/Allergies/Acne\nAnd other medications\nVisit website\nYes, I want a 5-10% discount\nNo\n© 2024 Express Pharmacy. All rights reserved.",
+  "threat_intel": {
+    "summary": {
+      "checked_hosts": 1,
+      "checked_urls": 1,
+      "checked_files": 0,
+      "vt_malicious_hosts": 0,
+      "vt_malicious_files": 0,
+      "vt_max_malicious_engines": 0,
+      "urlhaus_hits": 0,
+      "malwarebazaar_hits": 0
+    },
+    "hosts": {
+      "zcweight.com": {
+        "virustotal": {
+          "found": true,
+          "malicious": 0,
+          "suspicious": 0,
+          "harmless": 57,
+          "undetected": 35,
+          "reputation": 0,
+          "categories": {}
+        }
+      }
+    },
+    "urls": {
+      "http://zcweight.com/f.html": {
+        "urlhaus": {
+          "found": false,
+          "query_status": "no_results",
+          "threat": null,
+          "url_status": null,
+          "tags": []
+        }
+      }
+    },
+    "files": {}
+  }
 }

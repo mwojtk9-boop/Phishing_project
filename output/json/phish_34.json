@@ -40,5 +40,47 @@
     "https://wa.me/+5511919219501?text=Olá%20estou%20interessado%20no%20aumento%20de%20crédito%20aprovado"
   ],
   "attachments": [],
-  "body_text_preview": "25 Anos de Mercado Pago | Aniversário com Crédito Aprovado\n25 Anos de Mercado Pago!\nParabéns rodrigo-f-p@hotmail.com\n,\nEstamos comemorando 25 anos de Mercado Pago e quem ganha é você! Seu crédito de até\nR$ 15.000\nfoi aprovado.\n\n                Aproveite essa oportunidade para realizar suas compras, pagar suas contas ou investir no que quiser.\nNosso crédito é rápido, fácil e pensado para você. Consulte seu limite e fale diretamente conosco para mais informações.\nConsulte no WhatsApp\nSe precisar de mais informações, acesse nossa\nCentral de Ajuda\n.\n© 2024 Mercado Pago. Todos os direitos reservados."
+  "body_text_preview": "25 Anos de Mercado Pago | Aniversário com Crédito Aprovado\n25 Anos de Mercado Pago!\nParabéns rodrigo-f-p@hotmail.com\n,\nEstamos comemorando 25 anos de Mercado Pago e quem ganha é você! Seu crédito de até\nR$ 15.000\nfoi aprovado.\n\n                Aproveite essa oportunidade para realizar suas compras, pagar suas contas ou investir no que quiser.\nNosso crédito é rápido, fácil e pensado para você. Consulte seu limite e fale diretamente conosco para mais informações.\nConsulte no WhatsApp\nSe precisar de mais informações, acesse nossa\nCentral de Ajuda\n.\n© 2024 Mercado Pago. Todos os direitos reservados.",
+  "threat_intel": {
+    "summary": {
+      "checked_hosts": 1,
+      "checked_urls": 1,
+      "checked_files": 0,
+      "vt_malicious_hosts": 1,
+      "vt_malicious_files": 0,
+      "vt_max_malicious_engines": 1,
+      "urlhaus_hits": 0,
+      "malwarebazaar_hits": 0
+    },
+    "hosts": {
+      "wa.me": {
+        "virustotal": {
+          "found": true,
+          "malicious": 1,
+          "suspicious": 0,
+          "harmless": 57,
+          "undetected": 34,
+          "reputation": -46,
+          "categories": {
+            "BitDefender": "im",
+            "Forcepoint ThreatSeeker": "instant messaging",
+            "Sophos": "online chat",
+            "alphaMountain.ai": "Chat/IM/SMS (alphaMountain.ai)"
+          }
+        }
+      }
+    },
+    "urls": {
+      "https://wa.me/+5511919219501?text=Olá%20estou%20interessado%20no%20aumento%20de%20crédito%20aprovado": {
+        "urlhaus": {
+          "found": false,
+          "query_status": "invalid_url",
+          "threat": null,
+          "url_status": null,
+          "tags": []
+        }
+      }
+    },
+    "files": {}
+  }
 }

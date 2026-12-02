@@ -40,5 +40,67 @@
     "http://www.wired.com/news/print/0,1294,53928,00.html"
   ],
   "attachments": [],
-  "body_text_preview": "John Hall wrote:\n\n>Why so fast?  Normal terminal velocity is much slower.\n>  \n>\nNot at 40,000 m. I found this article \n(http://www.wired.com/news/print/0,1294,53928,00.html) :\n\n\"The last person to try to break the highest free fall record died in \nthe attempt. In 1965, New Jersey truck driver Nick Piantanida suffered \ncatastrophic equipment failure when his facemask blew out at 57,000 \nfeet. Lack of oxygen caused such severe brain damage that he went into a \ncoma and died four months later.\"\n\nAnd in amongst the flash at\nhttp://www.legrandsaut.org/site_en/\n\nyou can discover that he will break the sound barrier at 35,000 m,\npresumably reaching top speed somewhere above 30,000.\n\nOwen\n\n>  \n>\n>>-----Original Message-----\n>>From: fork-admin@xent.com [mailto:fork-admin@xent.com] On Behalf Of\n>>bitbitch@magnesium.net\n>>Sent: Sunday, September 08, 2002 8:36 AM\n>>To: (Robert Harley)\n>>Cc: fork@spamassassin.taint.org\n>>Subject: Re: The Big Jump\n>>\n>>\n>>\n>>So uh, would this qualify for the Darwin awards if he doesn't make it?\n>>\n>>Freaking french people...\n>>   :-)\n>>-BB\n>>RH> Today a French officer called Michel Fournier is supposed to get\n>>    \n>>\n>in a\n>  \n>\n>>RH> 350-metre tall helium balloon, ride it up to the edge of space (40\n>>    \n>>\n>km\n>  \n>\n>>RH> altitude) and jump out.  His fall should last 6.5 minutes and\n>>    \n>>\n>reach\n>  \n>\n>>RH> speeds of Mach 1.5.  He hopes to open his parachute manually at\n>>    \n>>\n>the\n>  \n>\n>>RH> end, although with an automatic backup if he is 7 seconds from the\n>>RH> ground and still hasn't opened it.\n>>\n>>RH> R\n>>\n>>RH> ObQuote:\n>>RH>   \"Vederò, si averò si grossi li coglioni, come ha il re di\n>>    \n>>\n>Franza.\"\n>  \n>\n>>RH>   (\"Let's see if I've got as much balls as the King of France!\")\n>>RH>   - Pope Julius II, 2 January 1511\n>>\n>>\n>>\n>>--\n>>Best regards,\n>> bitbitch                            mailto:bitbitch@magnesium.net\n>>    \n>>\n>\n>\n>  \n>"
+  "body_text_preview": "John Hall wrote:\n\n>Why so fast?  Normal terminal velocity is much slower.\n>  \n>\nNot at 40,000 m. I found this article \n(http://www.wired.com/news/print/0,1294,53928,00.html) :\n\n\"The last person to try to break the highest free fall record died in \nthe attempt. In 1965, New Jersey truck driver Nick Piantanida suffered \ncatastrophic equipment failure when his facemask blew out at 57,000 \nfeet. Lack of oxygen caused such severe brain damage that he went into a \ncoma and died four months later.\"\n\nAnd in amongst the flash at\nhttp://www.legrandsaut.org/site_en/\n\nyou can discover that he will break the sound barrier at 35,000 m,\npresumably reaching top speed somewhere above 30,000.\n\nOwen\n\n>  \n>\n>>-----Original Message-----\n>>From: fork-admin@xent.com [mailto:fork-admin@xent.com] On Behalf Of\n>>bitbitch@magnesium.net\n>>Sent: Sunday, September 08, 2002 8:36 AM\n>>To: (Robert Harley)\n>>Cc: fork@spamassassin.taint.org\n>>Subject: Re: The Big Jump\n>>\n>>\n>>\n>>So uh, would this qualify for the Darwin awards if he doesn't make it?\n>>\n>>Freaking french people...\n>>   :-)\n>>-BB\n>>RH> Today a French officer called Michel Fournier is supposed to get\n>>    \n>>\n>in a\n>  \n>\n>>RH> 350-metre tall helium balloon, ride it up to the edge of space (40\n>>    \n>>\n>km\n>  \n>\n>>RH> altitude) and jump out.  His fall should last 6.5 minutes and\n>>    \n>>\n>reach\n>  \n>\n>>RH> speeds of Mach 1.5.  He hopes to open his parachute manually at\n>>    \n>>\n>the\n>  \n>\n>>RH> end, although with an automatic backup if he is 7 seconds from the\n>>RH> ground and still hasn't opened it.\n>>\n>>RH> R\n>>\n>>RH> ObQuote:\n>>RH>   \"Vederò, si averò si grossi li coglioni, come ha il re di\n>>    \n>>\n>Franza.\"\n>  \n>\n>>RH>   (\"Let's see if I've got as much balls as the King of France!\")\n>>RH>   - Pope Julius II, 2 January 1511\n>>\n>>\n>>\n>>--\n>>Best regards,\n>> bitbitch                            mailto:bitbitch@magnesium.net\n>>    \n>>\n>\n>\n>  \n>",
+  "threat_intel": {
+    "summary": {
+      "checked_hosts": 2,
+      "checked_urls": 2,
+      "checked_files": 0,
+      "vt_malicious_hosts": 1,
+      "vt_malicious_files": 0,
+      "vt_max_malicious_engines": 4,
+      "urlhaus_hits": 0,
+      "malwarebazaar_hits": 0
+    },
+    "hosts": {
+      "legrandsaut.org": {
+        "virustotal": {
+          "found": true,
+          "malicious": 4,
+          "suspicious": 1,
+          "harmless": 54,
+          "undetected": 33,
+          "reputation": 0,
+          "categories": {
+            "alphaMountain.ai": "Phishing, Sports (alphaMountain.ai)",
+            "Webroot": "Phishing and Other Frauds",
+            "Forcepoint ThreatSeeker": "sports",
+            "Google": "gambling"
+          }
+        }
+      },
+      "wired.com": {
+        "virustotal": {
+          "found": true,
+          "malicious": 0,
+          "suspicious": 0,
+          "harmless": 60,
+          "undetected": 32,
+          "reputation": 0,
+          "categories": {}
+        }
+      }
+    },
+    "urls": {
+      "http://www.legrandsaut.org/site_en/": {
+        "urlhaus": {
+          "found": false,
+          "query_status": "no_results",
+          "threat": null,
+          "url_status": null,
+          "tags": []
+        }
+      },
+      "http://www.wired.com/news/print/0,1294,53928,00.html": {
+        "urlhaus": {
+          "found": false,
+          "query_status": "no_results",
+          "threat": null,
+          "url_status": null,
+          "tags": []
+        }
+      }
+    },
+    "files": {}
+  }
 }

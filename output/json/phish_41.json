@@ -46,5 +46,39 @@
       "saved_path": "/home/user/phishing-project/output/attachments/phish_41/D_e_t_a_i_I_s__S_t_a_t_e_m_e_n_t__A_M_Z__263005726.pdf"
     }
   ],
-  "body_text_preview": ""
+  "body_text_preview": "",
+  "threat_intel": {
+    "summary": {
+      "checked_hosts": 0,
+      "checked_urls": 0,
+      "checked_files": 1,
+      "vt_malicious_hosts": 0,
+      "vt_malicious_files": 1,
+      "vt_max_malicious_engines": 21,
+      "urlhaus_hits": 0,
+      "malwarebazaar_hits": 0
+    },
+    "hosts": {},
+    "urls": {},
+    "files": {
+      "68176d9fc424e3645c36ae67d1d08f83cf59000df21adcf325d81527f2311c57": {
+        "filename": "D͏e͏t͏a͏i͏I͏s͏_S͏t͏a͏t͏e͏m͏e͏n͏t͏_A͏M͏Z͏_263005726.pdf",
+        "virustotal": {
+          "found": true,
+          "malicious": 21,
+          "suspicious": 0,
+          "harmless": 0,
+          "undetected": 41,
+          "reputation": -55,
+          "categories": {}
+        },
+        "malwarebazaar": {
+          "found": false,
+          "query_status": "hash_not_found",
+          "signature": null,
+          "tags": []
+        }
+      }
+    }
+  }
 }

@@ -5,7 +5,7 @@ Pipeline do automatycznej analizy zgłoszeń phishingowych (od parsowania wiadom
 ## Status realizacji wymagań
 - [x] PH.1 – Parsowanie `.eml` i `.msg`
 - [x] PH.2 – Analiza nagłówków (SPF, DKIM, DMARC, ścieżka relayów)
-- [ ] PH.3 – Ekstrakcja i wzbogacanie URL oraz załączników (TI)
+- [x] PH.3 – Ekstrakcja i wzbogacanie URL oraz załączników (TI)
 - [ ] PH.4 – Detonacja w CAPE Sandbox oraz skanowanie YARA
 - [ ] PH.5 – Werdykt z uzasadnieniem
 - [ ] PH.6 – Korpus 100 wiadomości (50 phishing / 50 ham) i macierz pomyłek

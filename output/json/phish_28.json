@@ -40,5 +40,44 @@
     "https://correios-rastreamentoseguro.com.ua/rastreamento/taxa565"
   ],
   "attachments": [],
-  "body_text_preview": "Coloca uma mensagem opcional aqui caso o HTML não possa ser carregado"
+  "body_text_preview": "Coloca uma mensagem opcional aqui caso o HTML não possa ser carregado",
+  "threat_intel": {
+    "summary": {
+      "checked_hosts": 1,
+      "checked_urls": 1,
+      "checked_files": 0,
+      "vt_malicious_hosts": 1,
+      "vt_malicious_files": 0,
+      "vt_max_malicious_engines": 2,
+      "urlhaus_hits": 0,
+      "malwarebazaar_hits": 0
+    },
+    "hosts": {
+      "correios-rastreamentoseguro.com.ua": {
+        "virustotal": {
+          "found": true,
+          "malicious": 2,
+          "suspicious": 0,
+          "harmless": 54,
+          "undetected": 36,
+          "reputation": 0,
+          "categories": {
+            "alphaMountain.ai": "Phishing (alphaMountain.ai)"
+          }
+        }
+      }
+    },
+    "urls": {
+      "https://correios-rastreamentoseguro.com.ua/rastreamento/taxa565": {
+        "urlhaus": {
+          "found": false,
+          "query_status": "no_results",
+          "threat": null,
+          "url_status": null,
+          "tags": []
+        }
+      }
+    },
+    "files": {}
+  }
 }

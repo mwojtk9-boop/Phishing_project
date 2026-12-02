@@ -44,5 +44,20 @@
   },
   "urls": [],
   "attachments": [],
-  "body_text_preview": "________________________________\nDe: Laura <contact@ciziu.com>\nEnviado: domingo, 30 de abril de 2023 00:00\nPara: phishing@pot <merciayanmact@hotmail.com>\nAssunto: I wish to aggressive talk:) My excellent Attractive.\n\nciao!\n\nat present Im searching for yummy male) Write to: lencinuckols321@gmail.com ,\n\nI'm going to send You my photo attach)\nTalk to you later"
+  "body_text_preview": "________________________________\nDe: Laura <contact@ciziu.com>\nEnviado: domingo, 30 de abril de 2023 00:00\nPara: phishing@pot <merciayanmact@hotmail.com>\nAssunto: I wish to aggressive talk:) My excellent Attractive.\n\nciao!\n\nat present Im searching for yummy male) Write to: lencinuckols321@gmail.com ,\n\nI'm going to send You my photo attach)\nTalk to you later",
+  "threat_intel": {
+    "summary": {
+      "checked_hosts": 0,
+      "checked_urls": 0,
+      "checked_files": 0,
+      "vt_malicious_hosts": 0,
+      "vt_malicious_files": 0,
+      "vt_max_malicious_engines": 0,
+      "urlhaus_hits": 0,
+      "malwarebazaar_hits": 0
+    },
+    "hosts": {},
+    "urls": {},
+    "files": {}
+  }
 }

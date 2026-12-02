@@ -33,5 +33,44 @@
     "http://www.newsisfree.com/click/-5,8560348,215/"
   ],
   "attachments": [],
-  "body_text_preview": "URL: http://www.newsisfree.com/click/-5,8560348,215/\nDate: 2002-10-04T17:55:51+01:00\n\n*Brussels dispatch:* Calls for an inquiry into Belgium's complicated wartime \npast are gathering pace, writes *Andrew Osborn*."
+  "body_text_preview": "URL: http://www.newsisfree.com/click/-5,8560348,215/\nDate: 2002-10-04T17:55:51+01:00\n\n*Brussels dispatch:* Calls for an inquiry into Belgium's complicated wartime \npast are gathering pace, writes *Andrew Osborn*.",
+  "threat_intel": {
+    "summary": {
+      "checked_hosts": 1,
+      "checked_urls": 1,
+      "checked_files": 0,
+      "vt_malicious_hosts": 0,
+      "vt_malicious_files": 0,
+      "vt_max_malicious_engines": 0,
+      "urlhaus_hits": 0,
+      "malwarebazaar_hits": 0
+    },
+    "hosts": {
+      "newsisfree.com": {
+        "virustotal": {
+          "found": true,
+          "malicious": 0,
+          "suspicious": 0,
+          "harmless": 57,
+          "undetected": 35,
+          "reputation": 0,
+          "categories": {
+            "alphaMountain.ai": "News (alphaMountain.ai)"
+          }
+        }
+      }
+    },
+    "urls": {
+      "http://www.newsisfree.com/click/-5,8560348,215/": {
+        "urlhaus": {
+          "found": false,
+          "query_status": "no_results",
+          "threat": null,
+          "url_status": null,
+          "tags": []
+        }
+      }
+    },
+    "files": {}
+  }
 }

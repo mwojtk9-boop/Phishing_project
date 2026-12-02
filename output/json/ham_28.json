@@ -41,5 +41,62 @@
     "https://lists.sourceforge.net/lists/listinfo/razor-users"
   ],
   "attachments": [],
-  "body_text_preview": "trying to report spam [razor chooses hubris] I timeout on the connection\n(which seems to have gotten slower all morning) and receive the following\nerror message:\n\nrazor-report error: connect4: nextserver: discover1: Error reading socket\nconnect4: nextserver: discover1: Error reading socket\n\nI then try to run razor-admin -discover and receive the same error .....\nproblems with the servers today? only one discovery server?\n\nSven\n\n\n\n-------------------------------------------------------\nThis sf.net email is sponsored by:ThinkGeek\nWelcome to geek heaven.\nhttp://thinkgeek.com/sf\n_______________________________________________\nRazor-users mailing list\nRazor-users@lists.sourceforge.net\nhttps://lists.sourceforge.net/lists/listinfo/razor-users"
+  "body_text_preview": "trying to report spam [razor chooses hubris] I timeout on the connection\n(which seems to have gotten slower all morning) and receive the following\nerror message:\n\nrazor-report error: connect4: nextserver: discover1: Error reading socket\nconnect4: nextserver: discover1: Error reading socket\n\nI then try to run razor-admin -discover and receive the same error .....\nproblems with the servers today? only one discovery server?\n\nSven\n\n\n\n-------------------------------------------------------\nThis sf.net email is sponsored by:ThinkGeek\nWelcome to geek heaven.\nhttp://thinkgeek.com/sf\n_______________________________________________\nRazor-users mailing list\nRazor-users@lists.sourceforge.net\nhttps://lists.sourceforge.net/lists/listinfo/razor-users",
+  "threat_intel": {
+    "summary": {
+      "checked_hosts": 2,
+      "checked_urls": 2,
+      "checked_files": 0,
+      "vt_malicious_hosts": 0,
+      "vt_malicious_files": 0,
+      "vt_max_malicious_engines": 0,
+      "urlhaus_hits": 0,
+      "malwarebazaar_hits": 0
+    },
+    "hosts": {
+      "thinkgeek.com": {
+        "virustotal": {
+          "found": true,
+          "malicious": 0,
+          "suspicious": 0,
+          "harmless": 60,
+          "undetected": 32,
+          "reputation": 0,
+          "categories": {}
+        }
+      },
+      "lists.sourceforge.net": {
+        "virustotal": {
+          "found": true,
+          "malicious": 0,
+          "suspicious": 0,
+          "harmless": 58,
+          "undetected": 34,
+          "reputation": 0,
+          "categories": {}
+        }
+      }
+    },
+    "urls": {
+      "http://thinkgeek.com/sf": {
+        "urlhaus": {
+          "found": false,
+          "query_status": "no_results",
+          "threat": null,
+          "url_status": null,
+          "tags": []
+        }
+      },
+      "https://lists.sourceforge.net/lists/listinfo/razor-users": {
+        "urlhaus": {
+          "found": false,
+          "query_status": "no_results",
+          "threat": null,
+          "url_status": null,
+          "tags": []
+        }
+      }
+    },
+    "files": {}
+  }
 }

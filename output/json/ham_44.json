@@ -44,5 +44,47 @@
     "https://listman.redhat.com/mailman/listinfo/exmh-users"
   ],
   "attachments": [],
-  "body_text_preview": "On Tue, 10 Sep 2002 01:20:56 PDT,\n\tJ C Lawrence <claw@kanga.nu> wrote:\n\n> On Mon, 09 Sep 2002 15:36:37 -0400 \n> Tom Reingold <noglider@pobox.com> wrote:\n> \n> > At work, I have to use Outlook.  Ick.  I hate it.  \n> \n> Ahh.  At work we fire people who use Outlook (Literally true: They get\n> escorted to the door, their badge confiscated, and told to return the\n> next day to collect their office contents).\n\nWhy?  What threat does Outlook pose to your organization?\n\n> > But it does a few things right.  Like making indices for each folder,\n> > and not just by date, but also by sender, message size, subject.  So I\n> > can sort by any column instantly.\n> \n> Have you looked into using a custom sequences file?\n\nMore detail please?  I do use sequences, so I'm familiar with their\nuse, but how can I make indices with them, and how can I keep them\nup to date?\n\n> > And mime handling is pretty bad compared with modern mailers.\n> \n> The only thing I actually miss in that regard is support for S/MIME.\n\nYou're probably running exmh on a local machine.  I'm running it on\na very remote machine.  In this scenario, the mime handling is weak.\n\n\n\n_______________________________________________\nExmh-users mailing list\nExmh-users@redhat.com\nhttps://listman.redhat.com/mailman/listinfo/exmh-users"
+  "body_text_preview": "On Tue, 10 Sep 2002 01:20:56 PDT,\n\tJ C Lawrence <claw@kanga.nu> wrote:\n\n> On Mon, 09 Sep 2002 15:36:37 -0400 \n> Tom Reingold <noglider@pobox.com> wrote:\n> \n> > At work, I have to use Outlook.  Ick.  I hate it.  \n> \n> Ahh.  At work we fire people who use Outlook (Literally true: They get\n> escorted to the door, their badge confiscated, and told to return the\n> next day to collect their office contents).\n\nWhy?  What threat does Outlook pose to your organization?\n\n> > But it does a few things right.  Like making indices for each folder,\n> > and not just by date, but also by sender, message size, subject.  So I\n> > can sort by any column instantly.\n> \n> Have you looked into using a custom sequences file?\n\nMore detail please?  I do use sequences, so I'm familiar with their\nuse, but how can I make indices with them, and how can I keep them\nup to date?\n\n> > And mime handling is pretty bad compared with modern mailers.\n> \n> The only thing I actually miss in that regard is support for S/MIME.\n\nYou're probably running exmh on a local machine.  I'm running it on\na very remote machine.  In this scenario, the mime handling is weak.\n\n\n\n_______________________________________________\nExmh-users mailing list\nExmh-users@redhat.com\nhttps://listman.redhat.com/mailman/listinfo/exmh-users",
+  "threat_intel": {
+    "summary": {
+      "checked_hosts": 1,
+      "checked_urls": 1,
+      "checked_files": 0,
+      "vt_malicious_hosts": 0,
+      "vt_malicious_files": 0,
+      "vt_max_malicious_engines": 0,
+      "urlhaus_hits": 0,
+      "malwarebazaar_hits": 0
+    },
+    "hosts": {
+      "listman.redhat.com": {
+        "virustotal": {
+          "found": true,
+          "malicious": 0,
+          "suspicious": 0,
+          "harmless": 58,
+          "undetected": 34,
+          "reputation": 0,
+          "categories": {
+            "alphaMountain.ai": "Business/Economy, Information Technology (alphaMountain.ai)",
+            "BitDefender": "computersandsoftware",
+            "Sophos": "general business",
+            "Forcepoint ThreatSeeker": "information technology"
+          }
+        }
+      }
+    },
+    "urls": {
+      "https://listman.redhat.com/mailman/listinfo/exmh-users": {
+        "urlhaus": {
+          "found": false,
+          "query_status": "no_results",
+          "threat": null,
+          "url_status": null,
+          "tags": []
+        }
+      }
+    },
+    "files": {}
+  }
 }

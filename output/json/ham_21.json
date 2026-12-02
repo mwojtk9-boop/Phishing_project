@@ -33,5 +33,42 @@
     "http://www.askbjoernhansen.com/archives/2002/09/26.html"
   ],
   "attachments": [],
-  "body_text_preview": "URL: http://www.askbjoernhansen.com/archives/2002/09/26.html\nDate: 2002-09-26T16:16:43-08:00\n\nLast week my hands and shoulders were starting to really act up on me again. \nThe pain. I will spare you the details of my emotions when work all day with \npain and discomfort in what feels like my whole body. Tuesday I dragged myself \nto yoga class at the Iyengar Yoga Institute of Los Angeles. Actually, that's \nnot quite true. Viridiana dragged me there. Look how messed up that is. I only \ngo when I'm in pain, and..."
+  "body_text_preview": "URL: http://www.askbjoernhansen.com/archives/2002/09/26.html\nDate: 2002-09-26T16:16:43-08:00\n\nLast week my hands and shoulders were starting to really act up on me again. \nThe pain. I will spare you the details of my emotions when work all day with \npain and discomfort in what feels like my whole body. Tuesday I dragged myself \nto yoga class at the Iyengar Yoga Institute of Los Angeles. Actually, that's \nnot quite true. Viridiana dragged me there. Look how messed up that is. I only \ngo when I'm in pain, and...",
+  "threat_intel": {
+    "summary": {
+      "checked_hosts": 1,
+      "checked_urls": 1,
+      "checked_files": 0,
+      "vt_malicious_hosts": 0,
+      "vt_malicious_files": 0,
+      "vt_max_malicious_engines": 0,
+      "urlhaus_hits": 0,
+      "malwarebazaar_hits": 0
+    },
+    "hosts": {
+      "askbjoernhansen.com": {
+        "virustotal": {
+          "found": true,
+          "malicious": 0,
+          "suspicious": 0,
+          "harmless": 59,
+          "undetected": 33,
+          "reputation": 0,
+          "categories": {}
+        }
+      }
+    },
+    "urls": {
+      "http://www.askbjoernhansen.com/archives/2002/09/26.html": {
+        "urlhaus": {
+          "found": false,
+          "query_status": "no_results",
+          "threat": null,
+          "url_status": null,
+          "tags": []
+        }
+      }
+    },
+    "files": {}
+  }
 }

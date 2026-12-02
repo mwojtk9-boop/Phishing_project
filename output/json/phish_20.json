@@ -41,5 +41,53 @@
     "https://worldwidesupp.com/6OhEIf46721BhFRX966QIDF0FSz0WIsr0rXeV4"
   ],
   "attachments": [],
-  "body_text_preview": "EXKLUSIVER VIP-ZUGANG: VERIFIZIERT\r\n\r\n\r\nTIKITAKA\r\n\r\n\r\n\r\n\r\nHERZLICHEN GLÜCKWUNSCH, SPIELER\r\n\r\nDein Kontostatus wurde auf Elite-Level erhöht. Dein persönliches Bonuspaket  \r\nsteht zur Auszahlung bereit.\r\n\r\n\r\n\r\n\r\n\r\nGESAMTGUTHABEN VERFÜGBAR\r\n\r\n€ 50.000,00\r\n\r\n+ 200 ROYAL SPINS\r\n\r\n\r\n\r\nVERIFIZIERUNG: 85% ABGESCHLOSSEN\r\n\r\n\r\n\r\n\r\n\r\nAls ausgewählter VIP-Gast bei TikiTaka hast du sofort Anspruch auf unser  \r\nexklusivstes Willkommensangebot. Keine versteckten Gebühren, keine  \r\nEinzahlung bei der Registrierung erforderlich.\r\n\r\n\r\nMEIN GUTHABEN ANFORDERN ➔\r\n\r\n\r\n⚠️ DIESER LINK LÄUFT HEUTE AB\r\n\r\n\r\n\r\n\r\n\r\n✔ Schnelle Auszahlungen\r\n\r\n✔ 24/7 VIP-Support\r\n\r\n✔ Krypto & Banküberweisung\r\n\r\n\r\n\r\n\r\n\r\nMöchten Sie keine Nachrichten und Promotionen mehr erhalten? Abmelden"
+  "body_text_preview": "EXKLUSIVER VIP-ZUGANG: VERIFIZIERT\r\n\r\n\r\nTIKITAKA\r\n\r\n\r\n\r\n\r\nHERZLICHEN GLÜCKWUNSCH, SPIELER\r\n\r\nDein Kontostatus wurde auf Elite-Level erhöht. Dein persönliches Bonuspaket  \r\nsteht zur Auszahlung bereit.\r\n\r\n\r\n\r\n\r\n\r\nGESAMTGUTHABEN VERFÜGBAR\r\n\r\n€ 50.000,00\r\n\r\n+ 200 ROYAL SPINS\r\n\r\n\r\n\r\nVERIFIZIERUNG: 85% ABGESCHLOSSEN\r\n\r\n\r\n\r\n\r\n\r\nAls ausgewählter VIP-Gast bei TikiTaka hast du sofort Anspruch auf unser  \r\nexklusivstes Willkommensangebot. Keine versteckten Gebühren, keine  \r\nEinzahlung bei der Registrierung erforderlich.\r\n\r\n\r\nMEIN GUTHABEN ANFORDERN ➔\r\n\r\n\r\n⚠️ DIESER LINK LÄUFT HEUTE AB\r\n\r\n\r\n\r\n\r\n\r\n✔ Schnelle Auszahlungen\r\n\r\n✔ 24/7 VIP-Support\r\n\r\n✔ Krypto & Banküberweisung\r\n\r\n\r\n\r\n\r\n\r\nMöchten Sie keine Nachrichten und Promotionen mehr erhalten? Abmelden",
+  "threat_intel": {
+    "summary": {
+      "checked_hosts": 1,
+      "checked_urls": 2,
+      "checked_files": 0,
+      "vt_malicious_hosts": 1,
+      "vt_malicious_files": 0,
+      "vt_max_malicious_engines": 10,
+      "urlhaus_hits": 0,
+      "malwarebazaar_hits": 0
+    },
+    "hosts": {
+      "worldwidesupp.com": {
+        "virustotal": {
+          "found": true,
+          "malicious": 10,
+          "suspicious": 0,
+          "harmless": 48,
+          "undetected": 34,
+          "reputation": 0,
+          "categories": {
+            "alphaMountain.ai": "Phishing (alphaMountain.ai)"
+          }
+        }
+      }
+    },
+    "urls": {
+      "https://worldwidesupp.com/4trpoe46721UARfV966ErZV0BSA0jrbv0WGqH4": {
+        "urlhaus": {
+          "found": false,
+          "query_status": "no_results",
+          "threat": null,
+          "url_status": null,
+          "tags": []
+        }
+      },
+      "https://worldwidesupp.com/6OhEIf46721BhFRX966QIDF0FSz0WIsr0rXeV4": {
+        "urlhaus": {
+          "found": false,
+          "query_status": "no_results",
+          "threat": null,
+          "url_status": null,
+          "tags": []
+        }
+      }
+    },
+    "files": {}
+  }
 }

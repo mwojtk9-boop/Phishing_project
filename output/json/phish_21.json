@@ -41,5 +41,60 @@
     "http://emailservicesnetau.com/6jbrzh925NeqW93trzwzfayzb19DRZYJPQUXRCPANU127587OHJE93e1"
   ],
   "attachments": [],
-  "body_text_preview": "Gratis Brandveiligheidsset Aanbieding\nVraag nu uw gratis Brandveiligheidsset aan!\nGeachte Gamma-lid,\nIn het kader van onze inzet voor uw veiligheid en welzijn bieden wij al onze gewaardeerde leden in  een\ngratis Brandveiligheidsset\naan. Dit pakket bevat een schuimblusser, een blusdeken, een EHBO-koffer en zowel rook- als CO-melders — alles wat u nodig heeft om uw gezin te beschermen.\nHoe kunt u uw gratis pakket aanvragen:\nLog in op uw\nGamma-account\n.\nGa naar het gedeelte \"Aanbiedingen\".\nKlik op de knop \"Gratis Brandveiligheidsset aanvragen\" en bevestig uw gegevens.\nPakket nu aanvragen\nAls u vragen heeft, kunt u contact opnemen met ons ondersteuningsteam via\nsupport@Gamma.nl\nof ons bellen op\n+31 65 59 48 68 322\n.\nGamma(Centraal Beheer), Voor een veilige rit in Nederland.\nAls u geen verdere e-mails wilt ontvangen, klik dan\nhier\n."
+  "body_text_preview": "Gratis Brandveiligheidsset Aanbieding\nVraag nu uw gratis Brandveiligheidsset aan!\nGeachte Gamma-lid,\nIn het kader van onze inzet voor uw veiligheid en welzijn bieden wij al onze gewaardeerde leden in  een\ngratis Brandveiligheidsset\naan. Dit pakket bevat een schuimblusser, een blusdeken, een EHBO-koffer en zowel rook- als CO-melders — alles wat u nodig heeft om uw gezin te beschermen.\nHoe kunt u uw gratis pakket aanvragen:\nLog in op uw\nGamma-account\n.\nGa naar het gedeelte \"Aanbiedingen\".\nKlik op de knop \"Gratis Brandveiligheidsset aanvragen\" en bevestig uw gegevens.\nPakket nu aanvragen\nAls u vragen heeft, kunt u contact opnemen met ons ondersteuningsteam via\nsupport@Gamma.nl\nof ons bellen op\n+31 65 59 48 68 322\n.\nGamma(Centraal Beheer), Voor een veilige rit in Nederland.\nAls u geen verdere e-mails wilt ontvangen, klik dan\nhier\n.",
+  "threat_intel": {
+    "summary": {
+      "checked_hosts": 1,
+      "checked_urls": 3,
+      "checked_files": 0,
+      "vt_malicious_hosts": 1,
+      "vt_malicious_files": 0,
+      "vt_max_malicious_engines": 12,
+      "urlhaus_hits": 0,
+      "malwarebazaar_hits": 0
+    },
+    "hosts": {
+      "emailservicesnetau.com": {
+        "virustotal": {
+          "found": true,
+          "malicious": 12,
+          "suspicious": 1,
+          "harmless": 51,
+          "undetected": 28,
+          "reputation": 0,
+          "categories": {}
+        }
+      }
+    },
+    "urls": {
+      "http://emailservicesnetau.com/4jrzdf925WgXM93dzbaxduagn19EBQPFBNVXIQRLSM127587SNCV93r1": {
+        "urlhaus": {
+          "found": false,
+          "query_status": "no_results",
+          "threat": null,
+          "url_status": null,
+          "tags": []
+        }
+      },
+      "http://emailservicesnetau.com/4pECaY925LAOp93mlcpzksxpm19RQMWORCBROXURIG127587WWUE93p1": {
+        "urlhaus": {
+          "found": false,
+          "query_status": "no_results",
+          "threat": null,
+          "url_status": null,
+          "tags": []
+        }
+      },
+      "http://emailservicesnetau.com/6jbrzh925NeqW93trzwzfayzb19DRZYJPQUXRCPANU127587OHJE93e1": {
+        "urlhaus": {
+          "found": false,
+          "query_status": "no_results",
+          "threat": null,
+          "url_status": null,
+          "tags": []
+        }
+      }
+    },
+    "files": {}
+  }
 }

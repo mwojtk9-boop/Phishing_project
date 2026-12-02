@@ -36,5 +36,113 @@
     "http://www.quicktopic.com/boing/H/RCCGA7ixhETnc"
   ],
   "attachments": [],
-  "body_text_preview": "URL: http://boingboing.net/#85528777\nDate: Not supplied\n\nModern Living is a series of about 100 tiny Flash animations that use \nrecursions, gloomy music and simple interactivity to make inarticulate yet \ncompelling existentialist morality plays. This stuff is like Philip K Dick \nrendered as a series of five-second interactive animations. I've just killed an \nentire hour on this thing, and now I want to go watch a Pinter play. Link[1] \nDiscuss[2] (_Thanks, Rich[3]!_)\n\n[1] http://www.hoogerbrugge.com/ml.html\n[2] http://www.quicktopic.com/boing/H/RCCGA7ixhETnc\n[3] http://www.imparte.com"
+  "body_text_preview": "URL: http://boingboing.net/#85528777\nDate: Not supplied\n\nModern Living is a series of about 100 tiny Flash animations that use \nrecursions, gloomy music and simple interactivity to make inarticulate yet \ncompelling existentialist morality plays. This stuff is like Philip K Dick \nrendered as a series of five-second interactive animations. I've just killed an \nentire hour on this thing, and now I want to go watch a Pinter play. Link[1] \nDiscuss[2] (_Thanks, Rich[3]!_)\n\n[1] http://www.hoogerbrugge.com/ml.html\n[2] http://www.quicktopic.com/boing/H/RCCGA7ixhETnc\n[3] http://www.imparte.com",
+  "threat_intel": {
+    "summary": {
+      "checked_hosts": 4,
+      "checked_urls": 4,
+      "checked_files": 0,
+      "vt_malicious_hosts": 0,
+      "vt_malicious_files": 0,
+      "vt_max_malicious_engines": 0,
+      "urlhaus_hits": 0,
+      "malwarebazaar_hits": 0
+    },
+    "hosts": {
+      "boingboing.net": {
+        "virustotal": {
+          "found": true,
+          "malicious": 0,
+          "suspicious": 0,
+          "harmless": 60,
+          "undetected": 32,
+          "reputation": 0,
+          "categories": {}
+        }
+      },
+      "hoogerbrugge.com": {
+        "virustotal": {
+          "found": true,
+          "malicious": 0,
+          "suspicious": 0,
+          "harmless": 56,
+          "undetected": 36,
+          "reputation": 0,
+          "categories": {
+            "BitDefender": "business",
+            "Forcepoint ThreatSeeker": "entertainment",
+            "alphaMountain.ai": "Arts/Culture, Entertainment (alphaMountain.ai)"
+          }
+        }
+      },
+      "imparte.com": {
+        "virustotal": {
+          "found": true,
+          "malicious": 0,
+          "suspicious": 0,
+          "harmless": 57,
+          "undetected": 35,
+          "reputation": 0,
+          "categories": {
+            "alphaMountain.ai": "Parked Site (alphaMountain.ai)"
+          }
+        }
+      },
+      "quicktopic.com": {
+        "virustotal": {
+          "found": true,
+          "malicious": 0,
+          "suspicious": 0,
+          "harmless": 56,
+          "undetected": 36,
+          "reputation": 0,
+          "categories": {
+            "alphaMountain.ai": "Forums, Information Technology (alphaMountain.ai)",
+            "BitDefender": "computersandsoftware",
+            "Forcepoint ThreatSeeker": "information technology",
+            "Xcitium Verdict Cloud": "moderated forums"
+          }
+        }
+      }
+    },
+    "urls": {
+      "http://boingboing.net/#85528777": {
+        "urlhaus": {
+          "found": false,
+          "query_status": "no_results",
+          "threat": null,
+          "url_status": null,
+          "tags": []
+        }
+      },
+      "http://www.hoogerbrugge.com/ml.html": {
+        "urlhaus": {
+          "found": false,
+          "query_status": "no_results",
+          "threat": null,
+          "url_status": null,
+          "tags": []
+        }
+      },
+      "http://www.imparte.com": {
+        "urlhaus": {
+          "found": false,
+          "query_status": "no_results",
+          "threat": null,
+          "url_status": null,
+          "tags": []
+        }
+      },
+      "http://www.quicktopic.com/boing/H/RCCGA7ixhETnc": {
+        "urlhaus": {
+          "found": false,
+          "query_status": "no_results",
+          "threat": null,
+          "url_status": null,
+          "tags": []
+        }
+      }
+    },
+    "files": {}
+  }
 }

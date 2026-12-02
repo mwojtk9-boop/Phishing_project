@@ -36,5 +36,112 @@
     "http://www.quicktopic.com/boing/H/LMHmGmnSwgPG"
   ],
   "attachments": [],
-  "body_text_preview": "URL: http://boingboing.net/#85513605\nDate: Not supplied\n\nThe French and the iPod aren't getting along -- the iPod outputs more decibels \nthrough its headphones than are legal in La Belle France. Link[1] Discuss[2] (_\nThanks, Ernie[3]!_)\n\n[1] http://translate.google.com/translate?u=http%3A%2F%2Fwww.macgeneration.com%2Fmgnews%2Fdepeche.php%3FaIdDepeche%3D93540&langpair=fr%7Cen&hl=en&ie=ISO-8859-1&prev=%2Flanguage_tools\n[2] http://www.quicktopic.com/boing/H/LMHmGmnSwgPG\n[3] http://www.psylux.com"
+  "body_text_preview": "URL: http://boingboing.net/#85513605\nDate: Not supplied\n\nThe French and the iPod aren't getting along -- the iPod outputs more decibels \nthrough its headphones than are legal in La Belle France. Link[1] Discuss[2] (_\nThanks, Ernie[3]!_)\n\n[1] http://translate.google.com/translate?u=http%3A%2F%2Fwww.macgeneration.com%2Fmgnews%2Fdepeche.php%3FaIdDepeche%3D93540&langpair=fr%7Cen&hl=en&ie=ISO-8859-1&prev=%2Flanguage_tools\n[2] http://www.quicktopic.com/boing/H/LMHmGmnSwgPG\n[3] http://www.psylux.com",
+  "threat_intel": {
+    "summary": {
+      "checked_hosts": 4,
+      "checked_urls": 4,
+      "checked_files": 0,
+      "vt_malicious_hosts": 0,
+      "vt_malicious_files": 0,
+      "vt_max_malicious_engines": 0,
+      "urlhaus_hits": 0,
+      "malwarebazaar_hits": 0
+    },
+    "hosts": {
+      "boingboing.net": {
+        "virustotal": {
+          "found": true,
+          "malicious": 0,
+          "suspicious": 0,
+          "harmless": 60,
+          "undetected": 32,
+          "reputation": 0,
+          "categories": {}
+        }
+      },
+      "translate.google.com": {
+        "virustotal": {
+          "found": true,
+          "malicious": 0,
+          "suspicious": 0,
+          "harmless": 59,
+          "undetected": 33,
+          "reputation": -52,
+          "categories": {
+            "alphaMountain.ai": "Translation (alphaMountain.ai)",
+            "BitDefender": "education",
+            "Sophos": "translators",
+            "Forcepoint ThreatSeeker": "reference materials"
+          }
+        }
+      },
+      "psylux.com": {
+        "virustotal": {
+          "found": true,
+          "malicious": 0,
+          "suspicious": 0,
+          "harmless": 55,
+          "undetected": 37,
+          "reputation": 0,
+          "categories": {}
+        }
+      },
+      "quicktopic.com": {
+        "virustotal": {
+          "found": true,
+          "malicious": 0,
+          "suspicious": 0,
+          "harmless": 56,
+          "undetected": 36,
+          "reputation": 0,
+          "categories": {
+            "alphaMountain.ai": "Forums, Information Technology (alphaMountain.ai)",
+            "BitDefender": "computersandsoftware",
+            "Forcepoint ThreatSeeker": "information technology",
+            "Xcitium Verdict Cloud": "moderated forums"
+          }
+        }
+      }
+    },
+    "urls": {
+      "http://boingboing.net/#85513605": {
+        "urlhaus": {
+          "found": false,
+          "query_status": "no_results",
+          "threat": null,
+          "url_status": null,
+          "tags": []
+        }
+      },
+      "http://translate.google.com/translate?u=http%3A%2F%2Fwww.macgeneration.com%2Fmgnews%2Fdepeche.php%3FaIdDepeche%3D93540&langpair=fr%7Cen&hl=en&ie=ISO-8859-1&prev=%2Flanguage_tools": {
+        "urlhaus": {
+          "found": false,
+          "query_status": "no_results",
+          "threat": null,
+          "url_status": null,
+          "tags": []
+        }
+      },
+      "http://www.psylux.com": {
+        "urlhaus": {
+          "found": false,
+          "query_status": "no_results",
+          "threat": null,
+          "url_status": null,
+          "tags": []
+        }
+      },
+      "http://www.quicktopic.com/boing/H/LMHmGmnSwgPG": {
+        "urlhaus": {
+          "found": false,
+          "query_status": "no_results",
+          "threat": null,
+          "url_status": null,
+          "tags": []
+        }
+      }
+    },
+    "files": {}
+  }
 }

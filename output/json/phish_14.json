@@ -40,5 +40,58 @@
     "http://ktztzuvo.20.196.139.106.static.hostiran.name/6QQwxY13703WVTG817nwcsztqbzr322GKEHGLWOZVYFDAX266231YQNX132143v8"
   ],
   "attachments": [],
-  "body_text_preview": "Discover Premium IPTV Streaming\n📺 Entfesseln Sie die Leistung von IPTV\nStreamen Sie Live-TV, Sport, Filme und Serien – jederzeit und überall 🌍\nWillkommen in der Zukunft des Home Entertainments! Mit unserem\nPremium-IPTV-Service\nerhalten Sie sofortigen Zugriff auf Tausende von Live-TV-Kanälen und On-Demand-Inhalten aus aller Welt 🌐.\nOb Sport-, Film-, Nachrichten- oder internationale Sender – bei uns sind Sie an der richtigen Adresse. Alles, was Sie brauchen, ist ein Gerät und eine Internetverbindung! 📡\nÜber 10.000 Live-Kanäle und Video-on-Demand 📺\nHD-, Full HD- und 4K-Qualität 🎥\nFunktioniert auf Smart-TVs, Android, iOS, Firestick und mehr 📱🖥️\nMehrsprachige Kanäle und Untertitel 🌐\nKundensupport rund um die Uhr 🛠️\nEinfache Einrichtung – keine technischen Kenntnisse erforderlich ⚡\nKeine Vertragsbindung, jederzeit kündbar ❌\n👉 Jetzt streamen\nHaben Sie noch Fragen? Unser Support-Team hilft Ihnen in wenigen Minuten beim Einstieg! 💬\nSie erhalten diese E-Mail, weil Sie Interesse an IPTV-Diensten bekundet haben.\nAbbestellen"
+  "body_text_preview": "Discover Premium IPTV Streaming\n📺 Entfesseln Sie die Leistung von IPTV\nStreamen Sie Live-TV, Sport, Filme und Serien – jederzeit und überall 🌍\nWillkommen in der Zukunft des Home Entertainments! Mit unserem\nPremium-IPTV-Service\nerhalten Sie sofortigen Zugriff auf Tausende von Live-TV-Kanälen und On-Demand-Inhalten aus aller Welt 🌐.\nOb Sport-, Film-, Nachrichten- oder internationale Sender – bei uns sind Sie an der richtigen Adresse. Alles, was Sie brauchen, ist ein Gerät und eine Internetverbindung! 📡\nÜber 10.000 Live-Kanäle und Video-on-Demand 📺\nHD-, Full HD- und 4K-Qualität 🎥\nFunktioniert auf Smart-TVs, Android, iOS, Firestick und mehr 📱🖥️\nMehrsprachige Kanäle und Untertitel 🌐\nKundensupport rund um die Uhr 🛠️\nEinfache Einrichtung – keine technischen Kenntnisse erforderlich ⚡\nKeine Vertragsbindung, jederzeit kündbar ❌\n👉 Jetzt streamen\nHaben Sie noch Fragen? Unser Support-Team hilft Ihnen in wenigen Minuten beim Einstieg! 💬\nSie erhalten diese E-Mail, weil Sie Interesse an IPTV-Diensten bekundet haben.\nAbbestellen",
+  "threat_intel": {
+    "summary": {
+      "checked_hosts": 2,
+      "checked_urls": 2,
+      "checked_files": 0,
+      "vt_malicious_hosts": 0,
+      "vt_malicious_files": 0,
+      "vt_max_malicious_engines": 0,
+      "urlhaus_hits": 0,
+      "malwarebazaar_hits": 0
+    },
+    "hosts": {
+      "djtsagpj.20.196.139.106.static.hostiran.name": {
+        "virustotal": {
+          "found": false,
+          "malicious": 0,
+          "suspicious": 0
+        }
+      },
+      "ktztzuvo.20.196.139.106.static.hostiran.name": {
+        "virustotal": {
+          "found": true,
+          "malicious": 0,
+          "suspicious": 0,
+          "harmless": 0,
+          "undetected": 92,
+          "reputation": 0,
+          "categories": {}
+        }
+      }
+    },
+    "urls": {
+      "http://djtsagpj.20.196.139.106.static.hostiran.name/4GyPPo13703zvdd817kuyddzigtf322EKXLMIUDVBTXSLR266231LMIK132143D8": {
+        "urlhaus": {
+          "found": false,
+          "query_status": "no_results",
+          "threat": null,
+          "url_status": null,
+          "tags": []
+        }
+      },
+      "http://ktztzuvo.20.196.139.106.static.hostiran.name/6QQwxY13703WVTG817nwcsztqbzr322GKEHGLWOZVYFDAX266231YQNX132143v8": {
+        "urlhaus": {
+          "found": false,
+          "query_status": "no_results",
+          "threat": null,
+          "url_status": null,
+          "tags": []
+        }
+      }
+    },
+    "files": {}
+  }
 }

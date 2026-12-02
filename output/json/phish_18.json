@@ -45,5 +45,51 @@
     "https://deck.socialja.com/5KiAPQ2594zzcZ252nddnyvkgoy551WTDMUSKTKELPPKY26JEXT11979V9"
   ],
   "attachments": [],
-  "body_text_preview": "Tired of Shaving Every Day?\nTired of Shaving Every Day?\nDitch razor burn, ingrown hairs, and endless routines. LaserAway’s medical-grade laser hair removal targets hair at the root for smoother skin that lasts.\nWith quick sessions and experienced providers, staying hair-free can actually fit into your schedule.\nSee Hair Removal Options\nIf you wish to unsubscribe from future mailings please\nclick here\nor write to: 307 South Robertson Blvd. Beverly Hills, CA 90211.\nThis is an advertisement."
+  "body_text_preview": "Tired of Shaving Every Day?\nTired of Shaving Every Day?\nDitch razor burn, ingrown hairs, and endless routines. LaserAway’s medical-grade laser hair removal targets hair at the root for smoother skin that lasts.\nWith quick sessions and experienced providers, staying hair-free can actually fit into your schedule.\nSee Hair Removal Options\nIf you wish to unsubscribe from future mailings please\nclick here\nor write to: 307 South Robertson Blvd. Beverly Hills, CA 90211.\nThis is an advertisement.",
+  "threat_intel": {
+    "summary": {
+      "checked_hosts": 1,
+      "checked_urls": 2,
+      "checked_files": 0,
+      "vt_malicious_hosts": 0,
+      "vt_malicious_files": 0,
+      "vt_max_malicious_engines": 0,
+      "urlhaus_hits": 0,
+      "malwarebazaar_hits": 0
+    },
+    "hosts": {
+      "deck.socialja.com": {
+        "virustotal": {
+          "found": true,
+          "malicious": 0,
+          "suspicious": 0,
+          "harmless": 57,
+          "undetected": 35,
+          "reputation": 0,
+          "categories": {}
+        }
+      }
+    },
+    "urls": {
+      "https://deck.socialja.com/4LTTPj2594DMsd252qypaybkzin551QDLANZBSJROVKMQ26GCWC11979e9": {
+        "urlhaus": {
+          "found": false,
+          "query_status": "no_results",
+          "threat": null,
+          "url_status": null,
+          "tags": []
+        }
+      },
+      "https://deck.socialja.com/5KiAPQ2594zzcZ252nddnyvkgoy551WTDMUSKTKELPPKY26JEXT11979V9": {
+        "urlhaus": {
+          "found": false,
+          "query_status": "no_results",
+          "threat": null,
+          "url_status": null,
+          "tags": []
+        }
+      }
+    },
+    "files": {}
+  }
 }

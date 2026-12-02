@@ -49,5 +49,39 @@
       "saved_path": "/home/user/phishing-project/output/attachments/phish_40/Mining.balance.0.7495.BTCP3pW4vUEz9sS7yH4YM7qBgDdG5UYdVaOQc9EkO.pdf"
     }
   ],
-  "body_text_preview": "You are now rich +28,282$ on your balance!\n\nShe seemed horribly flustered."
+  "body_text_preview": "You are now rich +28,282$ on your balance!\n\nShe seemed horribly flustered.",
+  "threat_intel": {
+    "summary": {
+      "checked_hosts": 0,
+      "checked_urls": 0,
+      "checked_files": 1,
+      "vt_malicious_hosts": 0,
+      "vt_malicious_files": 1,
+      "vt_max_malicious_engines": 22,
+      "urlhaus_hits": 0,
+      "malwarebazaar_hits": 0
+    },
+    "hosts": {},
+    "urls": {},
+    "files": {
+      "557fa3c8903e37ae3ce06e6ff62389e50f33d37811c1e7fc406be000ace1541e": {
+        "filename": "Mining.balance.0.7495.BTCP3pW4vUEz9sS7yH4YM7qBgDdG5UYdVaOQc9EkO.pdf",
+        "virustotal": {
+          "found": true,
+          "malicious": 22,
+          "suspicious": 0,
+          "harmless": 0,
+          "undetected": 42,
+          "reputation": 0,
+          "categories": {}
+        },
+        "malwarebazaar": {
+          "found": false,
+          "query_status": "hash_not_found",
+          "signature": null,
+          "tags": []
+        }
+      }
+    }
+  }
 }

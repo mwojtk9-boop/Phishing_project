@@ -42,5 +42,44 @@
     "https://app-ladioactivemail.cfd/?bjtykptv&qrc=phishing@pot"
   ],
   "attachments": [],
-  "body_text_preview": "Document to Sign - DocuSign\nYou have new documents to review and sign.\nREVIEW DOCUMENTS\nDocuSign\nphishing@pot\nAs we discussed, kindly review and sign the documentation using the link above.\nIf you have any questions, don't hesitate to get in touch with us.\nThank you and have a great day!\nDo Not Share This Email\nThis email contains a secure link to DocuSign. Please do not share this email, link, or access code with others.\nAbout DocuSign\nSign documents electronically in just minutes. It's safe, secure, and legally binding. Whether you're in an office, at home, on-the-go -- or even across the globe -- DocuSign provides a professional trusted solution for Digital Transaction Management™."
+  "body_text_preview": "Document to Sign - DocuSign\nYou have new documents to review and sign.\nREVIEW DOCUMENTS\nDocuSign\nphishing@pot\nAs we discussed, kindly review and sign the documentation using the link above.\nIf you have any questions, don't hesitate to get in touch with us.\nThank you and have a great day!\nDo Not Share This Email\nThis email contains a secure link to DocuSign. Please do not share this email, link, or access code with others.\nAbout DocuSign\nSign documents electronically in just minutes. It's safe, secure, and legally binding. Whether you're in an office, at home, on-the-go -- or even across the globe -- DocuSign provides a professional trusted solution for Digital Transaction Management™.",
+  "threat_intel": {
+    "summary": {
+      "checked_hosts": 1,
+      "checked_urls": 1,
+      "checked_files": 0,
+      "vt_malicious_hosts": 1,
+      "vt_malicious_files": 0,
+      "vt_max_malicious_engines": 8,
+      "urlhaus_hits": 0,
+      "malwarebazaar_hits": 0
+    },
+    "hosts": {
+      "app-ladioactivemail.cfd": {
+        "virustotal": {
+          "found": true,
+          "malicious": 8,
+          "suspicious": 1,
+          "harmless": 48,
+          "undetected": 35,
+          "reputation": 0,
+          "categories": {
+            "alphaMountain.ai": "Parked Site, Phishing (alphaMountain.ai)"
+          }
+        }
+      }
+    },
+    "urls": {
+      "https://app-ladioactivemail.cfd/?bjtykptv&qrc=phishing@pot": {
+        "urlhaus": {
+          "found": false,
+          "query_status": "no_results",
+          "threat": null,
+          "url_status": null,
+          "tags": []
+        }
+      }
+    },
+    "files": {}
+  }
 }

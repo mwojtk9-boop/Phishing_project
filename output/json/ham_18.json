@@ -39,5 +39,62 @@
     "http://lists.freshrpms.net/mailman/listinfo/rpm-list"
   ],
   "attachments": [],
-  "body_text_preview": "Once upon a time, Chris wrote :\n\n> On Tue, 2002-10-08 at 10:36, Matthias Saou wrote:\n> > Hi there,\n> > \n> > Two new things today :\n> > \n> > 1) I've had to install a Red Hat Linux 6.2 server because of an old\n> > proprietary IVR software that doesn't work on newer releases :-( So\n> > I've recompiled both the latest apt and openssh packages for it, and\n> > they are now available with a complete \"os, updates & freshrpms\" apt\n> > repository at apt.freshrpms.net, for those who might be interested.\n> \n> Gack. Did you try 7.3 with the compat-glibc first? Or does it require an\n> antique kernel?\n\nIt requires a 2.2 kernel, plus antique just-about-everything :-/ Real crap!\n\nMatthias\n\n-- \nClean custom Red Hat Linux rpm packages : http://freshrpms.net/\nRed Hat Linux release 7.3 (Valhalla) running Linux kernel 2.4.18-10acpi\nLoad : 0.00 0.03 0.00\n\n_______________________________________________\nRPM-List mailing list <RPM-List@freshrpms.net>\nhttp://lists.freshrpms.net/mailman/listinfo/rpm-list"
+  "body_text_preview": "Once upon a time, Chris wrote :\n\n> On Tue, 2002-10-08 at 10:36, Matthias Saou wrote:\n> > Hi there,\n> > \n> > Two new things today :\n> > \n> > 1) I've had to install a Red Hat Linux 6.2 server because of an old\n> > proprietary IVR software that doesn't work on newer releases :-( So\n> > I've recompiled both the latest apt and openssh packages for it, and\n> > they are now available with a complete \"os, updates & freshrpms\" apt\n> > repository at apt.freshrpms.net, for those who might be interested.\n> \n> Gack. Did you try 7.3 with the compat-glibc first? Or does it require an\n> antique kernel?\n\nIt requires a 2.2 kernel, plus antique just-about-everything :-/ Real crap!\n\nMatthias\n\n-- \nClean custom Red Hat Linux rpm packages : http://freshrpms.net/\nRed Hat Linux release 7.3 (Valhalla) running Linux kernel 2.4.18-10acpi\nLoad : 0.00 0.03 0.00\n\n_______________________________________________\nRPM-List mailing list <RPM-List@freshrpms.net>\nhttp://lists.freshrpms.net/mailman/listinfo/rpm-list",
+  "threat_intel": {
+    "summary": {
+      "checked_hosts": 2,
+      "checked_urls": 2,
+      "checked_files": 0,
+      "vt_malicious_hosts": 0,
+      "vt_malicious_files": 0,
+      "vt_max_malicious_engines": 0,
+      "urlhaus_hits": 0,
+      "malwarebazaar_hits": 0
+    },
+    "hosts": {
+      "freshrpms.net": {
+        "virustotal": {
+          "found": true,
+          "malicious": 0,
+          "suspicious": 0,
+          "harmless": 58,
+          "undetected": 34,
+          "reputation": 0,
+          "categories": {}
+        }
+      },
+      "lists.freshrpms.net": {
+        "virustotal": {
+          "found": true,
+          "malicious": 0,
+          "suspicious": 0,
+          "harmless": 0,
+          "undetected": 92,
+          "reputation": 0,
+          "categories": {}
+        }
+      }
+    },
+    "urls": {
+      "http://freshrpms.net/": {
+        "urlhaus": {
+          "found": false,
+          "query_status": "no_results",
+          "threat": null,
+          "url_status": null,
+          "tags": []
+        }
+      },
+      "http://lists.freshrpms.net/mailman/listinfo/rpm-list": {
+        "urlhaus": {
+          "found": false,
+          "query_status": "no_results",
+          "threat": null,
+          "url_status": null,
+          "tags": []
+        }
+      }
+    },
+    "files": {}
+  }
 }

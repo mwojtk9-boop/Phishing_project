@@ -35,5 +35,92 @@
     "http://www.quicktopic.com/16/H/rwiEsrBZkX8p"
   ],
   "attachments": [],
-  "body_text_preview": "URL: http://boingboing.net/#85521686\nDate: Not supplied\n\nThe President's niece will no longer have to forge prescriptions for Valium. \nAll she'll have to do is participate in an unruly public demonstration to get a \nfree dose. Unfortunately for her, the government has no plans to shoot rocks of \ncocaine at demonstrators, so she'll still have to depend on her drug dealer for \nthat. \n\n    The U.S. military is exploring ways to use drugs such as Valium to calm \n    people without killing them during riots or other crowd control situations \n    where lethal weapons are inappropriate. \n\nLink[1] Discuss[2]\n\n[1] http://abcnews.go.com/wire/Politics/ap20020925_1716.html\n[2] http://www.quicktopic.com/16/H/rwiEsrBZkX8p"
+  "body_text_preview": "URL: http://boingboing.net/#85521686\nDate: Not supplied\n\nThe President's niece will no longer have to forge prescriptions for Valium. \nAll she'll have to do is participate in an unruly public demonstration to get a \nfree dose. Unfortunately for her, the government has no plans to shoot rocks of \ncocaine at demonstrators, so she'll still have to depend on her drug dealer for \nthat. \n\n    The U.S. military is exploring ways to use drugs such as Valium to calm \n    people without killing them during riots or other crowd control situations \n    where lethal weapons are inappropriate. \n\nLink[1] Discuss[2]\n\n[1] http://abcnews.go.com/wire/Politics/ap20020925_1716.html\n[2] http://www.quicktopic.com/16/H/rwiEsrBZkX8p",
+  "threat_intel": {
+    "summary": {
+      "checked_hosts": 3,
+      "checked_urls": 3,
+      "checked_files": 0,
+      "vt_malicious_hosts": 0,
+      "vt_malicious_files": 0,
+      "vt_max_malicious_engines": 0,
+      "urlhaus_hits": 0,
+      "malwarebazaar_hits": 0
+    },
+    "hosts": {
+      "abcnews.go.com": {
+        "virustotal": {
+          "found": true,
+          "malicious": 0,
+          "suspicious": 0,
+          "harmless": 61,
+          "undetected": 31,
+          "reputation": 0,
+          "categories": {
+            "BitDefender": "tabloids",
+            "Sophos": "entertainment",
+            "Forcepoint ThreatSeeker": "news and media",
+            "Google": "news"
+          }
+        }
+      },
+      "boingboing.net": {
+        "virustotal": {
+          "found": true,
+          "malicious": 0,
+          "suspicious": 0,
+          "harmless": 60,
+          "undetected": 32,
+          "reputation": 0,
+          "categories": {}
+        }
+      },
+      "quicktopic.com": {
+        "virustotal": {
+          "found": true,
+          "malicious": 0,
+          "suspicious": 0,
+          "harmless": 56,
+          "undetected": 36,
+          "reputation": 0,
+          "categories": {
+            "alphaMountain.ai": "Forums, Information Technology (alphaMountain.ai)",
+            "BitDefender": "computersandsoftware",
+            "Forcepoint ThreatSeeker": "information technology",
+            "Xcitium Verdict Cloud": "moderated forums"
+          }
+        }
+      }
+    },
+    "urls": {
+      "http://abcnews.go.com/wire/Politics/ap20020925_1716.html": {
+        "urlhaus": {
+          "found": false,
+          "query_status": "no_results",
+          "threat": null,
+          "url_status": null,
+          "tags": []
+        }
+      },
+      "http://boingboing.net/#85521686": {
+        "urlhaus": {
+          "found": false,
+          "query_status": "no_results",
+          "threat": null,
+          "url_status": null,
+          "tags": []
+        }
+      },
+      "http://www.quicktopic.com/16/H/rwiEsrBZkX8p": {
+        "urlhaus": {
+          "found": false,
+          "query_status": "no_results",
+          "threat": null,
+          "url_status": null,
+          "tags": []
+        }
+      }
+    },
+    "files": {}
+  }
 }

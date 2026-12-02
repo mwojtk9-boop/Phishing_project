@@ -35,5 +35,87 @@
     "http://www.quicktopic.com/boing/H/THKNJnrnHdDd"
   ],
   "attachments": [],
-  "body_text_preview": "URL: http://boingboing.net/#85537496\nDate: Not supplied\n\nCurcumin, the chemical that makes curry yellow, turns out to be a good compound \nfor treating radiation burns resulting from cancer therapy. Link[1] Discuss[2] \n(_Thanks, Cheryl!_)\n\n[1] http://www.alertnet.org/thenews/newsdesk/N07347915\n[2] http://www.quicktopic.com/boing/H/THKNJnrnHdDd"
+  "body_text_preview": "URL: http://boingboing.net/#85537496\nDate: Not supplied\n\nCurcumin, the chemical that makes curry yellow, turns out to be a good compound \nfor treating radiation burns resulting from cancer therapy. Link[1] Discuss[2] \n(_Thanks, Cheryl!_)\n\n[1] http://www.alertnet.org/thenews/newsdesk/N07347915\n[2] http://www.quicktopic.com/boing/H/THKNJnrnHdDd",
+  "threat_intel": {
+    "summary": {
+      "checked_hosts": 3,
+      "checked_urls": 3,
+      "checked_files": 0,
+      "vt_malicious_hosts": 0,
+      "vt_malicious_files": 0,
+      "vt_max_malicious_engines": 0,
+      "urlhaus_hits": 0,
+      "malwarebazaar_hits": 0
+    },
+    "hosts": {
+      "boingboing.net": {
+        "virustotal": {
+          "found": true,
+          "malicious": 0,
+          "suspicious": 0,
+          "harmless": 60,
+          "undetected": 32,
+          "reputation": 0,
+          "categories": {}
+        }
+      },
+      "alertnet.org": {
+        "virustotal": {
+          "found": true,
+          "malicious": 0,
+          "suspicious": 0,
+          "harmless": 58,
+          "undetected": 34,
+          "reputation": 0,
+          "categories": {}
+        }
+      },
+      "quicktopic.com": {
+        "virustotal": {
+          "found": true,
+          "malicious": 0,
+          "suspicious": 0,
+          "harmless": 56,
+          "undetected": 36,
+          "reputation": 0,
+          "categories": {
+            "alphaMountain.ai": "Forums, Information Technology (alphaMountain.ai)",
+            "BitDefender": "computersandsoftware",
+            "Forcepoint ThreatSeeker": "information technology",
+            "Xcitium Verdict Cloud": "moderated forums"
+          }
+        }
+      }
+    },
+    "urls": {
+      "http://boingboing.net/#85537496": {
+        "urlhaus": {
+          "found": false,
+          "query_status": "no_results",
+          "threat": null,
+          "url_status": null,
+          "tags": []
+        }
+      },
+      "http://www.alertnet.org/thenews/newsdesk/N07347915": {
+        "urlhaus": {
+          "found": false,
+          "query_status": "no_results",
+          "threat": null,
+          "url_status": null,
+          "tags": []
+        }
+      },
+      "http://www.quicktopic.com/boing/H/THKNJnrnHdDd": {
+        "urlhaus": {
+          "found": false,
+          "query_status": "no_results",
+          "threat": null,
+          "url_status": null,
+          "tags": []
+        }
+      }
+    },
+    "files": {}
+  }
 }

@@ -47,5 +47,82 @@
     "http://www.guardian.co.uk/international/story/0,3604,806579,00.html"
   ],
   "attachments": [],
-  "body_text_preview": "http://www.guardian.co.uk/international/story/0,3604,806579,00.html\n\nLioness adopts fifth antelope\n\nRory Carroll, Africa correspondent\nTuesday October 8, 2002\nThe Guardian\n\nKamuniak the dysfunctional lioness has forfeited another meal by adopting\nher fifth baby oryx this year, an aberration of nature which has baffled\nwildlife experts.\nThe young lioness in the Samburu national park in northern Kenay adopted her\nlatest baby at the weekend, a wildlife service warden said yesterday.\nEach time Kamuniak, whose name means \"the blessed one\" in the local Samburu\ntongue, has tried to protect the antelopes from other predators and allowed\nthe natural mothers to feed them.\nUnfortunately for her, one oryx ended up in the belly of a male lion while\nKamuniak slept; the others were either rescued by wardens or retrieved by\ntheir natural mothers.\nThe wardens think the latest adoptee, nicknamed Naisimari (\"taken by\nforce\"), was adopted at the weekend.\n\"She must have adopted her on Sunday because they are in harmony,\" said\nGabriel Lepariyo, a warden.\nNaisimari's natural mother has been seen shadowing the odd couple at a\ndistance.\nTheories to explain the phenonemon abound: not having her own cubs, Kamuniak\nis lonely; she is colour-blind and short-sighted and thinks the calves are\ncubs; the oryx were too frail to flee, breaking the classic prey behaviour\nand confusing the hunter; Kamuniak wants to be a vegetarian; Kamuniak wants\nto be loved. \n\n------------------------ Yahoo! Groups Sponsor ---------------------~-->\nSell a Home with Ease!\nhttp://us.click.yahoo.com/SrPZMC/kTmEAA/MVfIAA/7gSolB/TM\n---------------------------------------------------------------------~->\n\nTo unsubscribe from this group, send an email to:\nforteana-unsubscribe@egroups.com\n\n \n\nYour use of Yahoo! Groups is subject to http://docs.yahoo.com/info/terms/"
+  "body_text_preview": "http://www.guardian.co.uk/international/story/0,3604,806579,00.html\n\nLioness adopts fifth antelope\n\nRory Carroll, Africa correspondent\nTuesday October 8, 2002\nThe Guardian\n\nKamuniak the dysfunctional lioness has forfeited another meal by adopting\nher fifth baby oryx this year, an aberration of nature which has baffled\nwildlife experts.\nThe young lioness in the Samburu national park in northern Kenay adopted her\nlatest baby at the weekend, a wildlife service warden said yesterday.\nEach time Kamuniak, whose name means \"the blessed one\" in the local Samburu\ntongue, has tried to protect the antelopes from other predators and allowed\nthe natural mothers to feed them.\nUnfortunately for her, one oryx ended up in the belly of a male lion while\nKamuniak slept; the others were either rescued by wardens or retrieved by\ntheir natural mothers.\nThe wardens think the latest adoptee, nicknamed Naisimari (\"taken by\nforce\"), was adopted at the weekend.\n\"She must have adopted her on Sunday because they are in harmony,\" said\nGabriel Lepariyo, a warden.\nNaisimari's natural mother has been seen shadowing the odd couple at a\ndistance.\nTheories to explain the phenonemon abound: not having her own cubs, Kamuniak\nis lonely; she is colour-blind and short-sighted and thinks the calves are\ncubs; the oryx were too frail to flee, breaking the classic prey behaviour\nand confusing the hunter; Kamuniak wants to be a vegetarian; Kamuniak wants\nto be loved. \n\n------------------------ Yahoo! Groups Sponsor ---------------------~-->\nSell a Home with Ease!\nhttp://us.click.yahoo.com/SrPZMC/kTmEAA/MVfIAA/7gSolB/TM\n---------------------------------------------------------------------~->\n\nTo unsubscribe from this group, send an email to:\nforteana-unsubscribe@egroups.com\n\n \n\nYour use of Yahoo! Groups is subject to http://docs.yahoo.com/info/terms/",
+  "threat_intel": {
+    "summary": {
+      "checked_hosts": 3,
+      "checked_urls": 3,
+      "checked_files": 0,
+      "vt_malicious_hosts": 0,
+      "vt_malicious_files": 0,
+      "vt_max_malicious_engines": 0,
+      "urlhaus_hits": 0,
+      "malwarebazaar_hits": 0
+    },
+    "hosts": {
+      "docs.yahoo.com": {
+        "virustotal": {
+          "found": true,
+          "malicious": 0,
+          "suspicious": 1,
+          "harmless": 59,
+          "undetected": 32,
+          "reputation": 0,
+          "categories": {}
+        }
+      },
+      "us.click.yahoo.com": {
+        "virustotal": {
+          "found": true,
+          "malicious": 0,
+          "suspicious": 0,
+          "harmless": 0,
+          "undetected": 92,
+          "reputation": 0,
+          "categories": {}
+        }
+      },
+      "guardian.co.uk": {
+        "virustotal": {
+          "found": true,
+          "malicious": 0,
+          "suspicious": 0,
+          "harmless": 59,
+          "undetected": 33,
+          "reputation": 0,
+          "categories": {}
+        }
+      }
+    },
+    "urls": {
+      "http://docs.yahoo.com/info/terms/": {
+        "urlhaus": {
+          "found": false,
+          "query_status": "no_results",
+          "threat": null,
+          "url_status": null,
+          "tags": []
+        }
+      },
+      "http://us.click.yahoo.com/SrPZMC/kTmEAA/MVfIAA/7gSolB/TM": {
+        "urlhaus": {
+          "found": false,
+          "query_status": "no_results",
+          "threat": null,
+          "url_status": null,
+          "tags": []
+        }
+      },
+      "http://www.guardian.co.uk/international/story/0,3604,806579,00.html": {
+        "urlhaus": {
+          "found": false,
+          "query_status": "no_results",
+          "threat": null,
+          "url_status": null,
+          "tags": []
+        }
+      }
+    },
+    "files": {}
+  }
 }

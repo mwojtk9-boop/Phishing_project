@@ -43,5 +43,66 @@
     "http://www.auracom.com/~teledyn"
   ],
   "attachments": [],
-  "body_text_preview": ">>>>> \"B\" == Bill Humphries <bill@whump.com> writes:\n\n    B> Yes, but this is what normally happened:\n\n    B> Engineer: we can put ...\n    B> Designer: there's a ...\n    B> Creative Director: I want it in blue ...\n\n\nYup, seen it happen oodles of times, only all three of those folks\nare one and the same person.  The fourth is the business manager\nwho says \"whatever, so long as you do it on your own time\"\n\n-- \nGary Lawrence Murphy - garym@teledyn.com - TeleDynamics Communications\n - blog: http://www.auracom.com/~teledyn - biz: http://teledyn.com/ -\n  \"Computers are useless. They can only give you answers.\" (Picasso)"
+  "body_text_preview": ">>>>> \"B\" == Bill Humphries <bill@whump.com> writes:\n\n    B> Yes, but this is what normally happened:\n\n    B> Engineer: we can put ...\n    B> Designer: there's a ...\n    B> Creative Director: I want it in blue ...\n\n\nYup, seen it happen oodles of times, only all three of those folks\nare one and the same person.  The fourth is the business manager\nwho says \"whatever, so long as you do it on your own time\"\n\n-- \nGary Lawrence Murphy - garym@teledyn.com - TeleDynamics Communications\n - blog: http://www.auracom.com/~teledyn - biz: http://teledyn.com/ -\n  \"Computers are useless. They can only give you answers.\" (Picasso)",
+  "threat_intel": {
+    "summary": {
+      "checked_hosts": 2,
+      "checked_urls": 2,
+      "checked_files": 0,
+      "vt_malicious_hosts": 0,
+      "vt_malicious_files": 0,
+      "vt_max_malicious_engines": 0,
+      "urlhaus_hits": 0,
+      "malwarebazaar_hits": 0
+    },
+    "hosts": {
+      "teledyn.com": {
+        "virustotal": {
+          "found": true,
+          "malicious": 0,
+          "suspicious": 0,
+          "harmless": 57,
+          "undetected": 35,
+          "reputation": 0,
+          "categories": {
+            "alphaMountain.ai": "Forums (alphaMountain.ai)",
+            "BitDefender": "business",
+            "Forcepoint ThreatSeeker": "message boards and forums"
+          }
+        }
+      },
+      "auracom.com": {
+        "virustotal": {
+          "found": true,
+          "malicious": 0,
+          "suspicious": 0,
+          "harmless": 57,
+          "undetected": 35,
+          "reputation": 0,
+          "categories": {}
+        }
+      }
+    },
+    "urls": {
+      "http://teledyn.com/": {
+        "urlhaus": {
+          "found": false,
+          "query_status": "no_results",
+          "threat": null,
+          "url_status": null,
+          "tags": []
+        }
+      },
+      "http://www.auracom.com/~teledyn": {
+        "urlhaus": {
+          "found": false,
+          "query_status": "no_results",
+          "threat": null,
+          "url_status": null,
+          "tags": []
+        }
+      }
+    },
+    "files": {}
+  }
 }

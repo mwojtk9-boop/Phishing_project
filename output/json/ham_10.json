@@ -39,5 +39,42 @@
     "http://www.mithral.com/~beberg/"
   ],
   "attachments": [],
-  "body_text_preview": "On Tue, 3 Sep 2002, Russell Turpin wrote:\n\n> For the most part, these were angry, middle-aged men. A column in this\n> table shows their age at the time:\n\nMainly they were a bunch of rich people (the white/old/male is irrelivant\nbut how it happened to be at the time) that didnt want to pay their taxes to\nda man er... king. So they had a revolution and formed a no-tax zone,\nleading to a very fast growing economy and dreams for all - amazing what\nan economy without 40% of everything disappearing to taxes. It was a great\nmany years before their were federal taxes in the US.\n\nNow we give rich men who dont want to pay any taxes corporations to run,\nwith enough writeoffs and loopholes that they dont have to pay any :)\n\n- Adam L. \"Duncan\" Beberg\n  http://www.mithral.com/~beberg/\n  beberg@mithral.com"
+  "body_text_preview": "On Tue, 3 Sep 2002, Russell Turpin wrote:\n\n> For the most part, these were angry, middle-aged men. A column in this\n> table shows their age at the time:\n\nMainly they were a bunch of rich people (the white/old/male is irrelivant\nbut how it happened to be at the time) that didnt want to pay their taxes to\nda man er... king. So they had a revolution and formed a no-tax zone,\nleading to a very fast growing economy and dreams for all - amazing what\nan economy without 40% of everything disappearing to taxes. It was a great\nmany years before their were federal taxes in the US.\n\nNow we give rich men who dont want to pay any taxes corporations to run,\nwith enough writeoffs and loopholes that they dont have to pay any :)\n\n- Adam L. \"Duncan\" Beberg\n  http://www.mithral.com/~beberg/\n  beberg@mithral.com",
+  "threat_intel": {
+    "summary": {
+      "checked_hosts": 1,
+      "checked_urls": 1,
+      "checked_files": 0,
+      "vt_malicious_hosts": 0,
+      "vt_malicious_files": 0,
+      "vt_max_malicious_engines": 0,
+      "urlhaus_hits": 0,
+      "malwarebazaar_hits": 0
+    },
+    "hosts": {
+      "mithral.com": {
+        "virustotal": {
+          "found": true,
+          "malicious": 0,
+          "suspicious": 0,
+          "harmless": 57,
+          "undetected": 35,
+          "reputation": 0,
+          "categories": {}
+        }
+      }
+    },
+    "urls": {
+      "http://www.mithral.com/~beberg/": {
+        "urlhaus": {
+          "found": false,
+          "query_status": "no_results",
+          "threat": null,
+          "url_status": null,
+          "tags": []
+        }
+      }
+    },
+    "files": {}
+  }
 }

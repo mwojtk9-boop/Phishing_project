@@ -45,5 +45,20 @@
     "http://026250572540/5stdNv8120aqqm233fhwelffaud80URHAEAEMYIPLFZI285239JDBB429698d1"
   ],
   "attachments": [],
-  "body_text_preview": "Cloud Account Suspended\n☁️\nYour Cloud Account Is Suspended\nRestore access by updating your payment information\n⚠ Urgent Action Required\nYour subscription has been suspended. Update now to avoid permanent data loss.\n50GB Used / 50GB Total\nSubscription ID:\nXAS05668UK892\nDate Exp:\n01-23-2026\nUser:\nphishing@pot\nProduct:\n50GB Cloud Storage Space\nEmail:\nphishing@pot\nError:\nAccount suspended — data inaccessible\nUpdate Your Information\n*Eligible for 50GB bonus storage after updating account.\nTo stop messages like this,\nunsubscribe here\n."
+  "body_text_preview": "Cloud Account Suspended\n☁️\nYour Cloud Account Is Suspended\nRestore access by updating your payment information\n⚠ Urgent Action Required\nYour subscription has been suspended. Update now to avoid permanent data loss.\n50GB Used / 50GB Total\nSubscription ID:\nXAS05668UK892\nDate Exp:\n01-23-2026\nUser:\nphishing@pot\nProduct:\n50GB Cloud Storage Space\nEmail:\nphishing@pot\nError:\nAccount suspended — data inaccessible\nUpdate Your Information\n*Eligible for 50GB bonus storage after updating account.\nTo stop messages like this,\nunsubscribe here\n.",
+  "threat_intel": {
+    "summary": {
+      "checked_hosts": 0,
+      "checked_urls": 0,
+      "checked_files": 0,
+      "vt_malicious_hosts": 0,
+      "vt_malicious_files": 0,
+      "vt_max_malicious_engines": 0,
+      "urlhaus_hits": 0,
+      "malwarebazaar_hits": 0
+    },
+    "hosts": {},
+    "urls": {},
+    "files": {}
+  }
 }

@@ -46,5 +46,71 @@
     "https://truspeed.io/jacuzzi/media/jbr_warranty_ra07jdc19dcjm41n2yyh1.pdf"
   ],
   "attachments": [],
-  "body_text_preview": "Template\nNo Payments for 12 Months*\n**Limited Lifetime Warranty\n*With purchase and installation of any complete bath/shower system from participating third-party Jacuzzi Bath Remodel dealer in your area (\"Dealer\"). Offer and options will vary by Dealer/location. Not combinable with other offers. Add’l terms apply. Subject to change. Expires December 27, 2026.\n†Financing offer available through third-party lenders under terms of applicable loan program. No interest for 12 months if paid in full within 12 months. Interest will be charged to you from purchase date if purchase balance is not paid in full within 12 months. Subject to credit approval—not all buyers will qualify. Add’l terms apply. See or call Dealer for details.\n          If you wish to unsubscribe from future mailings, please click\nhere\nor write to:\n950 Tower Lane Suite 1200, Foster City, CA 94404\nThis is an advertisement."
+  "body_text_preview": "Template\nNo Payments for 12 Months*\n**Limited Lifetime Warranty\n*With purchase and installation of any complete bath/shower system from participating third-party Jacuzzi Bath Remodel dealer in your area (\"Dealer\"). Offer and options will vary by Dealer/location. Not combinable with other offers. Add’l terms apply. Subject to change. Expires December 27, 2026.\n†Financing offer available through third-party lenders under terms of applicable loan program. No interest for 12 months if paid in full within 12 months. Interest will be charged to you from purchase date if purchase balance is not paid in full within 12 months. Subject to credit approval—not all buyers will qualify. Add’l terms apply. See or call Dealer for details.\n          If you wish to unsubscribe from future mailings, please click\nhere\nor write to:\n950 Tower Lane Suite 1200, Foster City, CA 94404\nThis is an advertisement.",
+  "threat_intel": {
+    "summary": {
+      "checked_hosts": 2,
+      "checked_urls": 3,
+      "checked_files": 0,
+      "vt_malicious_hosts": 1,
+      "vt_malicious_files": 0,
+      "vt_max_malicious_engines": 7,
+      "urlhaus_hits": 0,
+      "malwarebazaar_hits": 0
+    },
+    "hosts": {
+      "eaux.smedialy.com": {
+        "virustotal": {
+          "found": true,
+          "malicious": 7,
+          "suspicious": 0,
+          "harmless": 50,
+          "undetected": 35,
+          "reputation": 0,
+          "categories": {}
+        }
+      },
+      "truspeed.io": {
+        "virustotal": {
+          "found": true,
+          "malicious": 0,
+          "suspicious": 0,
+          "harmless": 56,
+          "undetected": 36,
+          "reputation": 0,
+          "categories": {}
+        }
+      }
+    },
+    "urls": {
+      "https://eaux.smedialy.com/4AGAGW2560GINN259dpsxskkkel551KJJYBSBHBVRLKMM26VMXJ11951f9": {
+        "urlhaus": {
+          "found": false,
+          "query_status": "no_results",
+          "threat": null,
+          "url_status": null,
+          "tags": []
+        }
+      },
+      "https://eaux.smedialy.com/5pEbks2560mZTr259cvlhilsysx551YMWZAAEHTFXRGYH26ULIY11951h9": {
+        "urlhaus": {
+          "found": false,
+          "query_status": "no_results",
+          "threat": null,
+          "url_status": null,
+          "tags": []
+        }
+      },
+      "https://truspeed.io/jacuzzi/media/jbr_warranty_ra07jdc19dcjm41n2yyh1.pdf": {
+        "urlhaus": {
+          "found": false,
+          "query_status": "no_results",
+          "threat": null,
+          "url_status": null,
+          "tags": []
+        }
+      }
+    },
+    "files": {}
+  }
 }

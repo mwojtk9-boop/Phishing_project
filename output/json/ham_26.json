@@ -40,5 +40,44 @@
     "http://www.linux.ie/mailman/listinfo/ilug"
   ],
   "attachments": [],
-  "body_text_preview": "Hi all\n\n\nI have a prob when trying to install Linux (tried RedHat, Suse) on my\nlaptop. I can start the install but after about 2min, the whole pc just\ndies.\nI know it's not a Linux prob and here is what I have encountered:\n\nI had the same problem when installing Win on it and eventually sorted it\nout by disabling the infrared port. I'm guessing this might be same prob\nalthough I'm not sure. I am very new to Linux so it's not that easy for me\nto work it out. I did manage to follow the setup procedure at one stage\n(using images on disks) and it cuts out either as it's trying to verify what\nCD-Rom I have or just after (hence my suspicion of the infrared port again).\n\ncan anyone help ?\n\nthanks\nGianni\n\n\n************************************************************************\nThis e-mail and any files transmitted with it are confidential\nand intended solely for the use of the individual or entity to\nwhich they are addressed. If you have received this e-mail\nin error, please notify the EPA postmaster - postmaster@epa.ie\n\nThe opinions contained within are personal to the sender and \ndo not necessarily reflect the policy of the Environmental \nProtection Agency.\n\nThis footnote also confirms that this e-mail message has been\nswept by MIMEsweeper for the presence of computer viruses.\n\n************************************************************************\n-- \nIrish Linux Users' Group: ilug@linux.ie\nhttp://www.linux.ie/mailman/listinfo/ilug for (un)subscription information.\nList maintainer: listmaster@linux.ie"
+  "body_text_preview": "Hi all\n\n\nI have a prob when trying to install Linux (tried RedHat, Suse) on my\nlaptop. I can start the install but after about 2min, the whole pc just\ndies.\nI know it's not a Linux prob and here is what I have encountered:\n\nI had the same problem when installing Win on it and eventually sorted it\nout by disabling the infrared port. I'm guessing this might be same prob\nalthough I'm not sure. I am very new to Linux so it's not that easy for me\nto work it out. I did manage to follow the setup procedure at one stage\n(using images on disks) and it cuts out either as it's trying to verify what\nCD-Rom I have or just after (hence my suspicion of the infrared port again).\n\ncan anyone help ?\n\nthanks\nGianni\n\n\n************************************************************************\nThis e-mail and any files transmitted with it are confidential\nand intended solely for the use of the individual or entity to\nwhich they are addressed. If you have received this e-mail\nin error, please notify the EPA postmaster - postmaster@epa.ie\n\nThe opinions contained within are personal to the sender and \ndo not necessarily reflect the policy of the Environmental \nProtection Agency.\n\nThis footnote also confirms that this e-mail message has been\nswept by MIMEsweeper for the presence of computer viruses.\n\n************************************************************************\n-- \nIrish Linux Users' Group: ilug@linux.ie\nhttp://www.linux.ie/mailman/listinfo/ilug for (un)subscription information.\nList maintainer: listmaster@linux.ie",
+  "threat_intel": {
+    "summary": {
+      "checked_hosts": 1,
+      "checked_urls": 1,
+      "checked_files": 0,
+      "vt_malicious_hosts": 0,
+      "vt_malicious_files": 0,
+      "vt_max_malicious_engines": 0,
+      "urlhaus_hits": 0,
+      "malwarebazaar_hits": 0
+    },
+    "hosts": {
+      "linux.ie": {
+        "virustotal": {
+          "found": true,
+          "malicious": 0,
+          "suspicious": 0,
+          "harmless": 57,
+          "undetected": 35,
+          "reputation": 0,
+          "categories": {
+            "alphaMountain.ai": "Information Technology (alphaMountain.ai)"
+          }
+        }
+      }
+    },
+    "urls": {
+      "http://www.linux.ie/mailman/listinfo/ilug": {
+        "urlhaus": {
+          "found": false,
+          "query_status": "no_results",
+          "threat": null,
+          "url_status": null,
+          "tags": []
+        }
+      }
+    },
+    "files": {}
+  }
 }

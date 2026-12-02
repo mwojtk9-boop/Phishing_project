@@ -33,5 +33,42 @@
     "http://jeremy.zawodny.com/blog/archives/000231.html"
   ],
   "attachments": [],
-  "body_text_preview": "URL: http://jeremy.zawodny.com/blog/archives/000231.html\nDate: 2002-10-09T22:50:35-08:00\n\nMy Tivo has been picking up the Twilight Zone for the last few weeks. I have to \nsay, I'm really enjoying it. It reminds me of the old ones. It's good to have \nit back on the air...."
+  "body_text_preview": "URL: http://jeremy.zawodny.com/blog/archives/000231.html\nDate: 2002-10-09T22:50:35-08:00\n\nMy Tivo has been picking up the Twilight Zone for the last few weeks. I have to \nsay, I'm really enjoying it. It reminds me of the old ones. It's good to have \nit back on the air....",
+  "threat_intel": {
+    "summary": {
+      "checked_hosts": 1,
+      "checked_urls": 1,
+      "checked_files": 0,
+      "vt_malicious_hosts": 0,
+      "vt_malicious_files": 0,
+      "vt_max_malicious_engines": 0,
+      "urlhaus_hits": 0,
+      "malwarebazaar_hits": 0
+    },
+    "hosts": {
+      "jeremy.zawodny.com": {
+        "virustotal": {
+          "found": true,
+          "malicious": 0,
+          "suspicious": 0,
+          "harmless": 56,
+          "undetected": 36,
+          "reputation": 0,
+          "categories": {}
+        }
+      }
+    },
+    "urls": {
+      "http://jeremy.zawodny.com/blog/archives/000231.html": {
+        "urlhaus": {
+          "found": false,
+          "query_status": "no_results",
+          "threat": null,
+          "url_status": null,
+          "tags": []
+        }
+      }
+    },
+    "files": {}
+  }
 }

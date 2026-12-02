@@ -41,5 +41,53 @@
     "https://worldwidesupp.com/6UOVrP45630biyZZ891cVhV0kFL0wPTn0Pzcy4"
   ],
   "attachments": [],
-  "body_text_preview": "Heute ist dein großer Gewinntag 💰💰\r\n\r\n400 Freispiele bei der Registrierung\r\n\r\n💎 Keine Einzahlung erforderlich! 💎\r\n\r\nErstellen Sie ganz einfach Ihr Konto, indem Sie auf die Schaltfläche unten  \r\nklicken oder diesem Link 👉 folgen. Sie erhalten ein Willkommenspaket von  \r\nbis zu 15.000 € + 400 Freispiele.\r\nJETZT REGISTRIEREN!\r\n\r\n\r\n\r\n\r\n28/01/2026\r\nGutschrift für: *********@******.***\r\n\r\nBenutzer-ID: 654684\r\n\r\nKontostand: 15.000€\r\n\r\nZahlung: 15.000€\r\n\r\nHier bestätigen\r\n\r\n\r\n\r\n\r\nZahlungszweck Zahlung Unterschrift ********\r\n\r\n\r\n\r\nAbmelden"
+  "body_text_preview": "Heute ist dein großer Gewinntag 💰💰\r\n\r\n400 Freispiele bei der Registrierung\r\n\r\n💎 Keine Einzahlung erforderlich! 💎\r\n\r\nErstellen Sie ganz einfach Ihr Konto, indem Sie auf die Schaltfläche unten  \r\nklicken oder diesem Link 👉 folgen. Sie erhalten ein Willkommenspaket von  \r\nbis zu 15.000 € + 400 Freispiele.\r\nJETZT REGISTRIEREN!\r\n\r\n\r\n\r\n\r\n28/01/2026\r\nGutschrift für: *********@******.***\r\n\r\nBenutzer-ID: 654684\r\n\r\nKontostand: 15.000€\r\n\r\nZahlung: 15.000€\r\n\r\nHier bestätigen\r\n\r\n\r\n\r\n\r\nZahlungszweck Zahlung Unterschrift ********\r\n\r\n\r\n\r\nAbmelden",
+  "threat_intel": {
+    "summary": {
+      "checked_hosts": 1,
+      "checked_urls": 2,
+      "checked_files": 0,
+      "vt_malicious_hosts": 1,
+      "vt_malicious_files": 0,
+      "vt_max_malicious_engines": 10,
+      "urlhaus_hits": 0,
+      "malwarebazaar_hits": 0
+    },
+    "hosts": {
+      "worldwidesupp.com": {
+        "virustotal": {
+          "found": true,
+          "malicious": 10,
+          "suspicious": 0,
+          "harmless": 48,
+          "undetected": 34,
+          "reputation": 0,
+          "categories": {
+            "alphaMountain.ai": "Phishing (alphaMountain.ai)"
+          }
+        }
+      }
+    },
+    "urls": {
+      "https://worldwidesupp.com/4UOVrP45630biyZZ891cVhV0kFL0wPTn0Pzcy4": {
+        "urlhaus": {
+          "found": false,
+          "query_status": "no_results",
+          "threat": null,
+          "url_status": null,
+          "tags": []
+        }
+      },
+      "https://worldwidesupp.com/6UOVrP45630biyZZ891cVhV0kFL0wPTn0Pzcy4": {
+        "urlhaus": {
+          "found": false,
+          "query_status": "no_results",
+          "threat": null,
+          "url_status": null,
+          "tags": []
+        }
+      }
+    },
+    "files": {}
+  }
 }

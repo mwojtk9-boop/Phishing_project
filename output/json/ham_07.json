@@ -33,5 +33,44 @@
     "http://www.newsisfree.com/click/-2,8418830,215/"
   ],
   "attachments": [],
-  "body_text_preview": "URL: http://www.newsisfree.com/click/-2,8418830,215/\nDate: 2002-10-01T04:33:54+01:00\n\n*Comment:* The suppression of debate shows Labour's leadership at its worst, \nwrites *Jonathan Freedland*."
+  "body_text_preview": "URL: http://www.newsisfree.com/click/-2,8418830,215/\nDate: 2002-10-01T04:33:54+01:00\n\n*Comment:* The suppression of debate shows Labour's leadership at its worst, \nwrites *Jonathan Freedland*.",
+  "threat_intel": {
+    "summary": {
+      "checked_hosts": 1,
+      "checked_urls": 1,
+      "checked_files": 0,
+      "vt_malicious_hosts": 0,
+      "vt_malicious_files": 0,
+      "vt_max_malicious_engines": 0,
+      "urlhaus_hits": 0,
+      "malwarebazaar_hits": 0
+    },
+    "hosts": {
+      "newsisfree.com": {
+        "virustotal": {
+          "found": true,
+          "malicious": 0,
+          "suspicious": 0,
+          "harmless": 57,
+          "undetected": 35,
+          "reputation": 0,
+          "categories": {
+            "alphaMountain.ai": "News (alphaMountain.ai)"
+          }
+        }
+      }
+    },
+    "urls": {
+      "http://www.newsisfree.com/click/-2,8418830,215/": {
+        "urlhaus": {
+          "found": false,
+          "query_status": "no_results",
+          "threat": null,
+          "url_status": null,
+          "tags": []
+        }
+      }
+    },
+    "files": {}
+  }
 }

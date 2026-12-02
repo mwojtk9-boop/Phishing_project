@@ -46,5 +46,47 @@
     "https://listman.redhat.com/mailman/listinfo/exmh-workers"
   ],
   "attachments": [],
-  "body_text_preview": "Date:        Wed, 02 Oct 2002 11:39:13 -0500\n    From:        Hal DeVore <haldevore@acm.org>\n    Message-ID:  <9288.1033576753@dimebox.bmc.com>\n\n  | Restarting exmh was necessary.\n\nProbably not.   Next time try clicking on the folder name in the\nsequences window for the sequence.   That is, request that sequence\nbe the one displayed in the FTOC.   If the sequence doesn't exist,\nit will be cleaned up then.\n\nPerhaps it would be nicer if flist would do it as well, but this\nis effective enough.\n\nkre\n\n\n\n_______________________________________________\nExmh-workers mailing list\nExmh-workers@redhat.com\nhttps://listman.redhat.com/mailman/listinfo/exmh-workers"
+  "body_text_preview": "Date:        Wed, 02 Oct 2002 11:39:13 -0500\n    From:        Hal DeVore <haldevore@acm.org>\n    Message-ID:  <9288.1033576753@dimebox.bmc.com>\n\n  | Restarting exmh was necessary.\n\nProbably not.   Next time try clicking on the folder name in the\nsequences window for the sequence.   That is, request that sequence\nbe the one displayed in the FTOC.   If the sequence doesn't exist,\nit will be cleaned up then.\n\nPerhaps it would be nicer if flist would do it as well, but this\nis effective enough.\n\nkre\n\n\n\n_______________________________________________\nExmh-workers mailing list\nExmh-workers@redhat.com\nhttps://listman.redhat.com/mailman/listinfo/exmh-workers",
+  "threat_intel": {
+    "summary": {
+      "checked_hosts": 1,
+      "checked_urls": 1,
+      "checked_files": 0,
+      "vt_malicious_hosts": 0,
+      "vt_malicious_files": 0,
+      "vt_max_malicious_engines": 0,
+      "urlhaus_hits": 0,
+      "malwarebazaar_hits": 0
+    },
+    "hosts": {
+      "listman.redhat.com": {
+        "virustotal": {
+          "found": true,
+          "malicious": 0,
+          "suspicious": 0,
+          "harmless": 58,
+          "undetected": 34,
+          "reputation": 0,
+          "categories": {
+            "alphaMountain.ai": "Business/Economy, Information Technology (alphaMountain.ai)",
+            "BitDefender": "computersandsoftware",
+            "Sophos": "general business",
+            "Forcepoint ThreatSeeker": "information technology"
+          }
+        }
+      }
+    },
+    "urls": {
+      "https://listman.redhat.com/mailman/listinfo/exmh-workers": {
+        "urlhaus": {
+          "found": false,
+          "query_status": "no_results",
+          "threat": null,
+          "url_status": null,
+          "tags": []
+        }
+      }
+    },
+    "files": {}
+  }
 }

@@ -47,5 +47,39 @@
       "saved_path": "/home/user/phishing-project/output/attachments/phish_37/You_have_24_hours_to_withdraw_16.343_24-4416.pdf"
     }
   ],
-  "body_text_preview": "You've been using our platform for automatic cloud Bitcoin mining\n(collecting) for 364 days.\nYou're in for a pleasant surprise when you log into your account, as\nyou now have $25.745 in funds accumulated through automatic Bitcoin\nearnings over the past year.\nYour account is facing blockage. Withdraw your funds as soon as possible.\nYou can access your account by following the instructions provided in\nthe attached PDF."
+  "body_text_preview": "You've been using our platform for automatic cloud Bitcoin mining\n(collecting) for 364 days.\nYou're in for a pleasant surprise when you log into your account, as\nyou now have $25.745 in funds accumulated through automatic Bitcoin\nearnings over the past year.\nYour account is facing blockage. Withdraw your funds as soon as possible.\nYou can access your account by following the instructions provided in\nthe attached PDF.",
+  "threat_intel": {
+    "summary": {
+      "checked_hosts": 0,
+      "checked_urls": 0,
+      "checked_files": 1,
+      "vt_malicious_hosts": 0,
+      "vt_malicious_files": 1,
+      "vt_max_malicious_engines": 26,
+      "urlhaus_hits": 0,
+      "malwarebazaar_hits": 0
+    },
+    "hosts": {},
+    "urls": {},
+    "files": {
+      "290b152e8d0aa43415323ac98933eca7bcbf39ac8f9e493b455dfaa0cb3c7aa4": {
+        "filename": "You_have_24_hours_to_withdraw_16.343%24-4416.pdf",
+        "virustotal": {
+          "found": true,
+          "malicious": 26,
+          "suspicious": 0,
+          "harmless": 0,
+          "undetected": 35,
+          "reputation": 0,
+          "categories": {}
+        },
+        "malwarebazaar": {
+          "found": false,
+          "query_status": "hash_not_found",
+          "signature": null,
+          "tags": []
+        }
+      }
+    }
+  }
 }

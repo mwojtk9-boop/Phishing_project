@@ -33,5 +33,42 @@
     "http://www.askbjoernhansen.com/archives/2002/09/12.html"
   ],
   "attachments": [],
-  "body_text_preview": "URL: http://www.askbjoernhansen.com/archives/2002/09/12.html\nDate: 2002-09-12T04:04:00-08:00\n\nIt seems like ATTWS will offer a service that'll tell you where your friends \n(or children or spouse or whatever) are ... I haven't seen it announced, but \nfrom their \"Explanation of Rates and Charges. \"Find Friends service will only \nlocate a compatible mobile device with mMode service that (1) has granted you \npermission, (2) is turned on, (3) is registered on the AT&T Wireless GSM/GPRS \nnetwork, and (4) has not activated Be Invisible. Location services only provide \nthe location..."
+  "body_text_preview": "URL: http://www.askbjoernhansen.com/archives/2002/09/12.html\nDate: 2002-09-12T04:04:00-08:00\n\nIt seems like ATTWS will offer a service that'll tell you where your friends \n(or children or spouse or whatever) are ... I haven't seen it announced, but \nfrom their \"Explanation of Rates and Charges. \"Find Friends service will only \nlocate a compatible mobile device with mMode service that (1) has granted you \npermission, (2) is turned on, (3) is registered on the AT&T Wireless GSM/GPRS \nnetwork, and (4) has not activated Be Invisible. Location services only provide \nthe location...",
+  "threat_intel": {
+    "summary": {
+      "checked_hosts": 1,
+      "checked_urls": 1,
+      "checked_files": 0,
+      "vt_malicious_hosts": 0,
+      "vt_malicious_files": 0,
+      "vt_max_malicious_engines": 0,
+      "urlhaus_hits": 0,
+      "malwarebazaar_hits": 0
+    },
+    "hosts": {
+      "askbjoernhansen.com": {
+        "virustotal": {
+          "found": true,
+          "malicious": 0,
+          "suspicious": 0,
+          "harmless": 59,
+          "undetected": 33,
+          "reputation": 0,
+          "categories": {}
+        }
+      }
+    },
+    "urls": {
+      "http://www.askbjoernhansen.com/archives/2002/09/12.html": {
+        "urlhaus": {
+          "found": false,
+          "query_status": "no_results",
+          "threat": null,
+          "url_status": null,
+          "tags": []
+        }
+      }
+    },
+    "files": {}
+  }
 }

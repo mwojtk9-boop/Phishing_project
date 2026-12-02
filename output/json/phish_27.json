@@ -37,5 +37,20 @@
   },
   "urls": [],
   "attachments": [],
-  "body_text_preview": "Microsoft account\nUnusual sign.in activity\nWe detected something unusual about a recent sign-in to the Microsoft account\nphishing@pot\n.\nSign-in details\nCountry/region:\nRussia/Moscow\nIP address:\n103.225.77.255\nDate:\nThu, 28 Dec 2023 18:20:35 +0000\nPlatform:\nWindows 10\nBrowser:\nFirefox\nA user from\nRussia/Moscow\njust logged into your account from a new device, If this wasn't you, please report the user. If this was you, we'll trust similar activity in the future.\nReport The User\nTo opt out or change where you receive security notifications,\nclick here\n.\nThanks,\nThe Microsoft account team"
+  "body_text_preview": "Microsoft account\nUnusual sign.in activity\nWe detected something unusual about a recent sign-in to the Microsoft account\nphishing@pot\n.\nSign-in details\nCountry/region:\nRussia/Moscow\nIP address:\n103.225.77.255\nDate:\nThu, 28 Dec 2023 18:20:35 +0000\nPlatform:\nWindows 10\nBrowser:\nFirefox\nA user from\nRussia/Moscow\njust logged into your account from a new device, If this wasn't you, please report the user. If this was you, we'll trust similar activity in the future.\nReport The User\nTo opt out or change where you receive security notifications,\nclick here\n.\nThanks,\nThe Microsoft account team",
+  "threat_intel": {
+    "summary": {
+      "checked_hosts": 0,
+      "checked_urls": 0,
+      "checked_files": 0,
+      "vt_malicious_hosts": 0,
+      "vt_malicious_files": 0,
+      "vt_max_malicious_engines": 0,
+      "urlhaus_hits": 0,
+      "malwarebazaar_hits": 0
+    },
+    "hosts": {},
+    "urls": {},
+    "files": {}
+  }
 }
