@@ -1,4 +1,4 @@
-# Automated Phishing Analysis Pipeline (PH.2–PH.5)
+# [KRYCY26Z] Projekt 13: Automatyzacja obsługi zgłoszeń phishingowych
 
 Modularny, deterministyczny pipeline w języku Python do zautomatyzowanej analizy wiadomości e-mail (`.eml` / `.msg`) pod kątem phishingu. Łączy analizę nagłówków i autentykacji poczty, wzbogacanie Threat Intelligence, wielowarstwową inspekcję załączników (w tym statyczną inspekcję OOXML) oraz wyjaśnialny silnik scoringowy z generowaniem metryk skuteczności.
 
