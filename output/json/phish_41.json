@@ -187,5 +187,46 @@
         }
       }
     ]
+  },
+  "scoring": {
+    "score": 100,
+    "raw_score": 165,
+    "verdict": "PHISHING",
+    "thresholds": {
+      "suspicious": 30,
+      "phishing": 60
+    },
+    "layer_scores": {
+      "ph2": 20,
+      "ph3": 65,
+      "ph4": 80
+    },
+    "reasons": [
+      {
+        "layer": "PH.2",
+        "points": 20,
+        "code": "auth_spf_fail",
+        "detail": "Błąd autentykacji SPF (softfail)"
+      },
+      {
+        "layer": "PH.3",
+        "points": 65,
+        "code": "vt_file_high",
+        "detail": "VirusTotal: załącznik (68176d9fc424...) wykryty przez 21 silników"
+      },
+      {
+        "layer": "PH.4",
+        "points": 15,
+        "code": "yara_low",
+        "detail": "YARA (low): dopasowano reguły Phish_PDF_External_Link_Annotation"
+      },
+      {
+        "layer": "PH.4",
+        "points": 65,
+        "code": "sandbox_malicious",
+        "detail": "Sandbox (filescan.io): werdykt MALICIOUS"
+      }
+    ],
+    "summary_explanation": "[PH.2] +20 pkt: Błąd autentykacji SPF (softfail); [PH.3] +65 pkt: VirusTotal: załącznik (68176d9fc424...) wykryty przez 21 silników; [PH.4] +15 pkt: YARA (low): dopasowano reguły Phish_PDF_External_Link_Annotation; [PH.4] +65 pkt: Sandbox (filescan.io): werdykt MALICIOUS"
   }
 }

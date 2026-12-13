@@ -255,5 +255,34 @@
         }
       }
     ]
+  },
+  "scoring": {
+    "score": 20,
+    "raw_score": 20,
+    "verdict": "BENIGN",
+    "thresholds": {
+      "suspicious": 30,
+      "phishing": 60
+    },
+    "layer_scores": {
+      "ph2": 5,
+      "ph3": 0,
+      "ph4": 15
+    },
+    "reasons": [
+      {
+        "layer": "PH.2",
+        "points": 5,
+        "code": "reply_to_mismatch",
+        "detail": "Niezgodność domen nagłówków From i Reply-To"
+      },
+      {
+        "layer": "PH.4",
+        "points": 15,
+        "code": "yara_low",
+        "detail": "YARA (low): dopasowano reguły Phish_PDF_External_Link_Annotation"
+      }
+    ],
+    "summary_explanation": "[PH.2] +5 pkt: Niezgodność domen nagłówków From i Reply-To; [PH.4] +15 pkt: YARA (low): dopasowano reguły Phish_PDF_External_Link_Annotation"
   }
 }

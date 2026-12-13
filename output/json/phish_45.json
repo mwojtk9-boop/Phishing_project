@@ -170,5 +170,34 @@
         }
       }
     ]
+  },
+  "scoring": {
+    "score": 50,
+    "raw_score": 50,
+    "verdict": "SUSPICIOUS",
+    "thresholds": {
+      "suspicious": 30,
+      "phishing": 60
+    },
+    "layer_scores": {
+      "ph2": 15,
+      "ph3": 0,
+      "ph4": 35
+    },
+    "reasons": [
+      {
+        "layer": "PH.2",
+        "points": 15,
+        "code": "social_engineering_lure",
+        "detail": "Wzorce socjotechniki w temacie/treści (płatność/faktura)"
+      },
+      {
+        "layer": "PH.4",
+        "points": 35,
+        "code": "ooxml_toad_callback_lure",
+        "detail": "OOXML: wykryto wskaźniki callback phishingu (TOAD) wewnątrz pliku .docx"
+      }
+    ],
+    "summary_explanation": "[PH.2] +15 pkt: Wzorce socjotechniki w temacie/treści (płatność/faktura); [PH.4] +35 pkt: OOXML: wykryto wskaźniki callback phishingu (TOAD) wewnątrz pliku .docx"
   }
 }

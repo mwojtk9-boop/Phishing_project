@@ -123,5 +123,28 @@
       "sandbox_verdicts": []
     },
     "items": []
+  },
+  "scoring": {
+    "score": 60,
+    "raw_score": 60,
+    "verdict": "PHISHING",
+    "thresholds": {
+      "suspicious": 30,
+      "phishing": 60
+    },
+    "layer_scores": {
+      "ph2": 0,
+      "ph3": 60,
+      "ph4": 0
+    },
+    "reasons": [
+      {
+        "layer": "PH.3",
+        "points": 60,
+        "code": "vt_host_high",
+        "detail": "VirusTotal: host eaux.smedialy.com oznaczony jako złośliwy przez 7 silników"
+      }
+    ],
+    "summary_explanation": "[PH.3] +60 pkt: VirusTotal: host eaux.smedialy.com oznaczony jako złośliwy przez 7 silników"
   }
 }

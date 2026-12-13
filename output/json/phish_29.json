@@ -65,5 +65,28 @@
       "sandbox_verdicts": []
     },
     "items": []
+  },
+  "scoring": {
+    "score": 5,
+    "raw_score": 5,
+    "verdict": "BENIGN",
+    "thresholds": {
+      "suspicious": 30,
+      "phishing": 60
+    },
+    "layer_scores": {
+      "ph2": 5,
+      "ph3": 0,
+      "ph4": 0
+    },
+    "reasons": [
+      {
+        "layer": "PH.2",
+        "points": 5,
+        "code": "reply_to_mismatch",
+        "detail": "Niezgodność domen nagłówków From i Reply-To"
+      }
+    ],
+    "summary_explanation": "[PH.2] +5 pkt: Niezgodność domen nagłówków From i Reply-To"
   }
 }

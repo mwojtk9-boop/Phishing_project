@@ -97,5 +97,34 @@
       "sandbox_verdicts": []
     },
     "items": []
+  },
+  "scoring": {
+    "score": 40,
+    "raw_score": 40,
+    "verdict": "SUSPICIOUS",
+    "thresholds": {
+      "suspicious": 30,
+      "phishing": 60
+    },
+    "layer_scores": {
+      "ph2": 40,
+      "ph3": 0,
+      "ph4": 0
+    },
+    "reasons": [
+      {
+        "layer": "PH.2",
+        "points": 20,
+        "code": "auth_spf_fail",
+        "detail": "Błąd autentykacji SPF (fail)"
+      },
+      {
+        "layer": "PH.2",
+        "points": 20,
+        "code": "auth_dmarc_fail",
+        "detail": "Błąd polityki DMARC (fail)"
+      }
+    ],
+    "summary_explanation": "[PH.2] +20 pkt: Błąd autentykacji SPF (fail); [PH.2] +20 pkt: Błąd polityki DMARC (fail)"
   }
 }

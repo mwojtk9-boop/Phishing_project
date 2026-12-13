@@ -209,5 +209,40 @@
         }
       }
     ]
+  },
+  "scoring": {
+    "score": 100,
+    "raw_score": 160,
+    "verdict": "PHISHING",
+    "thresholds": {
+      "suspicious": 30,
+      "phishing": 60
+    },
+    "layer_scores": {
+      "ph2": 0,
+      "ph3": 65,
+      "ph4": 95
+    },
+    "reasons": [
+      {
+        "layer": "PH.3",
+        "points": 65,
+        "code": "vt_file_high",
+        "detail": "VirusTotal: załącznik (290b152e8d0a...) wykryty przez 26 silników"
+      },
+      {
+        "layer": "PH.4",
+        "points": 50,
+        "code": "yara_high",
+        "detail": "YARA (high): dopasowano reguły Phish_PDF_Active_Actions, Phish_PDF_External_Link_Annotation"
+      },
+      {
+        "layer": "PH.4",
+        "points": 45,
+        "code": "sandbox_likely_malicious",
+        "detail": "Sandbox (filescan.io): werdykt LIKELY_MALICIOUS"
+      }
+    ],
+    "summary_explanation": "[PH.3] +65 pkt: VirusTotal: załącznik (290b152e8d0a...) wykryty przez 26 silników; [PH.4] +50 pkt: YARA (high): dopasowano reguły Phish_PDF_Active_Actions, Phish_PDF_External_Link_Annotation; [PH.4] +45 pkt: Sandbox (filescan.io): werdykt LIKELY_MALICIOUS"
   }
 }

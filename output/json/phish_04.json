@@ -111,5 +111,40 @@
       "sandbox_verdicts": []
     },
     "items": []
+  },
+  "scoring": {
+    "score": 95,
+    "raw_score": 95,
+    "verdict": "PHISHING",
+    "thresholds": {
+      "suspicious": 30,
+      "phishing": 60
+    },
+    "layer_scores": {
+      "ph2": 35,
+      "ph3": 60,
+      "ph4": 0
+    },
+    "reasons": [
+      {
+        "layer": "PH.2",
+        "points": 20,
+        "code": "auth_spf_fail",
+        "detail": "Błąd autentykacji SPF (fail)"
+      },
+      {
+        "layer": "PH.2",
+        "points": 15,
+        "code": "social_engineering_lure",
+        "detail": "Wzorce socjotechniki w temacie/treści (nagroda/bonus)"
+      },
+      {
+        "layer": "PH.3",
+        "points": 60,
+        "code": "vt_host_high",
+        "detail": "VirusTotal: host woondsplay.com oznaczony jako złośliwy przez 9 silników"
+      }
+    ],
+    "summary_explanation": "[PH.2] +20 pkt: Błąd autentykacji SPF (fail); [PH.2] +15 pkt: Wzorce socjotechniki w temacie/treści (nagroda/bonus); [PH.3] +60 pkt: VirusTotal: host woondsplay.com oznaczony jako złośliwy przez 9 silników"
   }
 }

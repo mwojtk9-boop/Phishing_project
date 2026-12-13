@@ -92,5 +92,34 @@
       "sandbox_verdicts": []
     },
     "items": []
+  },
+  "scoring": {
+    "score": 75,
+    "raw_score": 75,
+    "verdict": "PHISHING",
+    "thresholds": {
+      "suspicious": 30,
+      "phishing": 60
+    },
+    "layer_scores": {
+      "ph2": 0,
+      "ph3": 75,
+      "ph4": 0
+    },
+    "reasons": [
+      {
+        "layer": "PH.3",
+        "points": 60,
+        "code": "vt_host_high",
+        "detail": "VirusTotal: host app-ladioactivemail.cfd oznaczony jako złośliwy przez 8 silników"
+      },
+      {
+        "layer": "PH.3",
+        "points": 15,
+        "code": "vt_phishing_category",
+        "detail": "VirusTotal: kategoria phishing/malware dla domeny (app-ladioactivemail.cfd)"
+      }
+    ],
+    "summary_explanation": "[PH.3] +60 pkt: VirusTotal: host app-ladioactivemail.cfd oznaczony jako złośliwy przez 8 silników; [PH.3] +15 pkt: VirusTotal: kategoria phishing/malware dla domeny (app-ladioactivemail.cfd)"
   }
 }

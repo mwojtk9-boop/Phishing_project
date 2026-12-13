@@ -166,5 +166,34 @@
       "sandbox_verdicts": []
     },
     "items": []
+  },
+  "scoring": {
+    "score": 40,
+    "raw_score": 40,
+    "verdict": "SUSPICIOUS",
+    "thresholds": {
+      "suspicious": 30,
+      "phishing": 60
+    },
+    "layer_scores": {
+      "ph2": 5,
+      "ph3": 35,
+      "ph4": 0
+    },
+    "reasons": [
+      {
+        "layer": "PH.2",
+        "points": 5,
+        "code": "reply_to_mismatch",
+        "detail": "Niezgodność domen nagłówków From i Reply-To"
+      },
+      {
+        "layer": "PH.3",
+        "points": 35,
+        "code": "vt_host_medium",
+        "detail": "VirusTotal: host na01.safelinks.protection.outlook.com oznaczony jako złośliwy przez 2 silniki"
+      }
+    ],
+    "summary_explanation": "[PH.2] +5 pkt: Niezgodność domen nagłówków From i Reply-To; [PH.3] +35 pkt: VirusTotal: host na01.safelinks.protection.outlook.com oznaczony jako złośliwy przez 2 silniki"
   }
 }

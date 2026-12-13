@@ -215,5 +215,46 @@
         }
       }
     ]
+  },
+  "scoring": {
+    "score": 100,
+    "raw_score": 215,
+    "verdict": "PHISHING",
+    "thresholds": {
+      "suspicious": 30,
+      "phishing": 60
+    },
+    "layer_scores": {
+      "ph2": 0,
+      "ph3": 65,
+      "ph4": 150
+    },
+    "reasons": [
+      {
+        "layer": "PH.3",
+        "points": 65,
+        "code": "vt_file_high",
+        "detail": "VirusTotal: załącznik (b9cd6b1450e5...) wykryty przez 22 silników"
+      },
+      {
+        "layer": "PH.4",
+        "points": 40,
+        "code": "mime_extension_mismatch",
+        "detail": "Niezgodność rozszerzenia załącznika z rzeczywistym typem MIME (python-magic)"
+      },
+      {
+        "layer": "PH.4",
+        "points": 45,
+        "code": "yara_high",
+        "detail": "YARA (high): dopasowano reguły Phish_HTML_Smuggling_Or_Obfuscation"
+      },
+      {
+        "layer": "PH.4",
+        "points": 65,
+        "code": "sandbox_malicious",
+        "detail": "Sandbox (filescan.io): werdykt MALICIOUS"
+      }
+    ],
+    "summary_explanation": "[PH.3] +65 pkt: VirusTotal: załącznik (b9cd6b1450e5...) wykryty przez 22 silników; [PH.4] +40 pkt: Niezgodność rozszerzenia załącznika z rzeczywistym typem MIME (python-magic); [PH.4] +45 pkt: YARA (high): dopasowano reguły Phish_HTML_Smuggling_Or_Obfuscation; [PH.4] +65 pkt: Sandbox (filescan.io): werdykt MALICIOUS"
   }
 }

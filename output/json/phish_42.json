@@ -228,5 +228,28 @@
         }
       }
     ]
+  },
+  "scoring": {
+    "score": 30,
+    "raw_score": 30,
+    "verdict": "SUSPICIOUS",
+    "thresholds": {
+      "suspicious": 30,
+      "phishing": 60
+    },
+    "layer_scores": {
+      "ph2": 0,
+      "ph3": 0,
+      "ph4": 30
+    },
+    "reasons": [
+      {
+        "layer": "PH.4",
+        "points": 30,
+        "code": "yara_medium",
+        "detail": "YARA (medium): dopasowano reguły Phish_Calendar_Invite_Phishing_Lure"
+      }
+    ],
+    "summary_explanation": "[PH.4] +30 pkt: YARA (medium): dopasowano reguły Phish_Calendar_Invite_Phishing_Lure"
   }
 }

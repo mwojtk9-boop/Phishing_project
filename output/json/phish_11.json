@@ -116,5 +116,46 @@
       "sandbox_verdicts": []
     },
     "items": []
+  },
+  "scoring": {
+    "score": 100,
+    "raw_score": 115,
+    "verdict": "PHISHING",
+    "thresholds": {
+      "suspicious": 30,
+      "phishing": 60
+    },
+    "layer_scores": {
+      "ph2": 40,
+      "ph3": 75,
+      "ph4": 0
+    },
+    "reasons": [
+      {
+        "layer": "PH.2",
+        "points": 20,
+        "code": "auth_spf_fail",
+        "detail": "Błąd autentykacji SPF (fail)"
+      },
+      {
+        "layer": "PH.2",
+        "points": 20,
+        "code": "auth_dkim_fail",
+        "detail": "Błąd autentykacji DKIM (fail)"
+      },
+      {
+        "layer": "PH.3",
+        "points": 60,
+        "code": "vt_host_high",
+        "detail": "VirusTotal: host cricktoon.org oznaczony jako złośliwy przez 12 silników"
+      },
+      {
+        "layer": "PH.3",
+        "points": 15,
+        "code": "vt_phishing_category",
+        "detail": "VirusTotal: kategoria phishing/malware dla domeny (cricktoon.org)"
+      }
+    ],
+    "summary_explanation": "[PH.2] +20 pkt: Błąd autentykacji SPF (fail); [PH.2] +20 pkt: Błąd autentykacji DKIM (fail); [PH.3] +60 pkt: VirusTotal: host cricktoon.org oznaczony jako złośliwy przez 12 silników; [PH.3] +15 pkt: VirusTotal: kategoria phishing/malware dla domeny (cricktoon.org)"
   }
 }

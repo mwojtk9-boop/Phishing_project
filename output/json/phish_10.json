@@ -71,5 +71,28 @@
       "sandbox_verdicts": []
     },
     "items": []
+  },
+  "scoring": {
+    "score": 15,
+    "raw_score": 15,
+    "verdict": "BENIGN",
+    "thresholds": {
+      "suspicious": 30,
+      "phishing": 60
+    },
+    "layer_scores": {
+      "ph2": 15,
+      "ph3": 0,
+      "ph4": 0
+    },
+    "reasons": [
+      {
+        "layer": "PH.2",
+        "points": 15,
+        "code": "social_engineering_lure",
+        "detail": "Wzorce socjotechniki w temacie/treści (pilność/blokada)"
+      }
+    ],
+    "summary_explanation": "[PH.2] +15 pkt: Wzorce socjotechniki w temacie/treści (pilność/blokada)"
   }
 }

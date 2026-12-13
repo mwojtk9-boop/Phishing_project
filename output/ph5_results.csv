@@ -1,0 +1,101 @@
+file,ground_truth,score,raw_score,verdict,ph2_pts,ph3_pts,ph4_pts,subject,summary_explanation
+ham_01.json,ham,5,5,BENIGN,5,0,0,Re: http://apt.nixia.no/,[PH.2] +5 pkt: Niezgodność domen nagłówków From i Reply-To
+ham_02.json,ham,0,0,BENIGN,0,0,0,Oh my...,Brak wykrytych sygnałów ryzyka w warstwach PH.2–PH.4.
+ham_03.json,ham,0,0,BENIGN,0,0,0,Re: Another sequences window nit,Brak wykrytych sygnałów ryzyka w warstwach PH.2–PH.4.
+ham_04.json,ham,0,0,BENIGN,0,0,0,Re: Goodbye Global Warming,Brak wykrytych sygnałów ryzyka w warstwach PH.2–PH.4.
+ham_05.json,ham,0,0,BENIGN,0,0,0,Re: AA Meetings the Hottest Place to Meet Women With Big Bucks,Brak wykrytych sygnałów ryzyka w warstwach PH.2–PH.4.
+ham_06.json,ham,0,0,BENIGN,0,0,0,Re: [ILUG] Using Normal IDE Device with a Dell Latitude CPx laptop,Brak wykrytych sygnałów ryzyka w warstwach PH.2–PH.4.
+ham_07.json,ham,0,0,BENIGN,0,0,0,No Blackpool illumination from these control freaks,Brak wykrytych sygnałów ryzyka w warstwach PH.2–PH.4.
+ham_08.json,ham,0,0,BENIGN,0,0,0,Headline - Navel gazing wins an Ig Nobel,Brak wykrytych sygnałów ryzyka w warstwach PH.2–PH.4.
+ham_09.json,ham,0,0,BENIGN,0,0,0,Re: DataPower announces XML-in-silicon,Brak wykrytych sygnałów ryzyka w warstwach PH.2–PH.4.
+ham_10.json,ham,0,0,BENIGN,0,0,0,Re: Signers weren't angry young men  (was: Java is for kiddies),Brak wykrytych sygnałów ryzyka w warstwach PH.2–PH.4.
+ham_11.json,ham,0,0,BENIGN,0,0,0,Government plans to hand out free Valium,Brak wykrytych sygnałów ryzyka w warstwach PH.2–PH.4.
+ham_12.json,ham,5,5,BENIGN,5,0,0,Re: Ringing bell on other computer,[PH.2] +5 pkt: Niezgodność domen nagłówków From i Reply-To
+ham_13.json,ham,0,0,BENIGN,0,0,0,ATT Wireless Location tracking,Brak wykrytych sygnałów ryzyka w warstwach PH.2–PH.4.
+ham_14.json,ham,0,0,BENIGN,0,0,0,Ehiogu fills the Ferdinand gap,Brak wykrytych sygnałów ryzyka w warstwach PH.2–PH.4.
+ham_15.json,ham,0,0,BENIGN,0,0,0,Re: EBusiness Webforms: cluetrain has left the station,Brak wykrytych sygnałów ryzyka w warstwach PH.2–PH.4.
+ham_16.json,ham,0,0,BENIGN,0,0,0,Re: Slaughter in the Name of God,Brak wykrytych sygnałów ryzyka w warstwach PH.2–PH.4.
+ham_17.json,ham,0,0,BENIGN,0,0,0,Re: The GOv gets tough on Net Users.....er Pirates..,Brak wykrytych sygnałów ryzyka w warstwach PH.2–PH.4.
+ham_18.json,ham,5,5,BENIGN,5,0,0,Re: Zoot apt/openssh & new DVD playing doc,[PH.2] +5 pkt: Niezgodność domen nagłówków From i Reply-To
+ham_19.json,ham,0,0,BENIGN,0,0,0,Re: Anolther sequence related traceback,Brak wykrytych sygnałów ryzyka w warstwach PH.2–PH.4.
+ham_20.json,ham,0,0,BENIGN,0,0,0,Re: [SAtalk] Highest-scoring false positive,Brak wykrytych sygnałów ryzyka w warstwach PH.2–PH.4.
+ham_21.json,ham,0,0,BENIGN,0,0,0,Yoga & Painfree Bliss,Brak wykrytych sygnałów ryzyka w warstwach PH.2–PH.4.
+ham_22.json,ham,5,5,BENIGN,5,0,0,Re: RedHat 8.0 and his own freetype,[PH.2] +5 pkt: Niezgodność domen nagłówków From i Reply-To
+ham_23.json,ham,0,0,BENIGN,0,0,0,[ILUG] Email list management howto,Brak wykrytych sygnałów ryzyka w warstwach PH.2–PH.4.
+ham_24.json,ham,10,10,BENIGN,5,5,0,[zzzzteana] Lioness adopts fifth antelope,[PH.2] +5 pkt: Niezgodność domen nagłówków From i Reply-To; [PH.3] +5 pkt: VirusTotal: host docs.yahoo.com oznaczony jako podejrzany (suspicious=1)
+ham_25.json,ham,5,5,BENIGN,5,0,0,Re: All set for Red Hat Linux 8.0,[PH.2] +5 pkt: Niezgodność domen nagłówków From i Reply-To
+ham_26.json,ham,0,0,BENIGN,0,0,0,[ILUG] Linux Install,Brak wykrytych sygnałów ryzyka w warstwach PH.2–PH.4.
+ham_27.json,ham,0,0,BENIGN,0,0,0,Warplane system 'could stop mid-air explosions',Brak wykrytych sygnałów ryzyka w warstwach PH.2–PH.4.
+ham_28.json,ham,0,0,BENIGN,0,0,0,[Razor-users] problems with hubris and/or discovery,Brak wykrytych sygnałów ryzyka w warstwach PH.2–PH.4.
+ham_29.json,ham,0,0,BENIGN,0,0,0,Re: The case for spam,Brak wykrytych sygnałów ryzyka w warstwach PH.2–PH.4.
+ham_30.json,ham,0,0,BENIGN,0,0,0,[Razor-users] How to test razor,Brak wykrytych sygnałów ryzyka w warstwach PH.2–PH.4.
+ham_31.json,ham,50,50,SUSPICIOUS,0,50,0,Re: The Big Jump,[PH.3] +35 pkt: VirusTotal: host legrandsaut.org oznaczony jako złośliwy przez 4 silniki; [PH.3] +15 pkt: VirusTotal: kategoria phishing/malware dla domeny (legrandsaut.org)
+ham_32.json,ham,0,0,BENIGN,0,0,0,Re: sed /s/United States/Roman Empire/g,Brak wykrytych sygnałów ryzyka w warstwach PH.2–PH.4.
+ham_33.json,ham,0,0,BENIGN,0,0,0,A nation searches its soul,Brak wykrytych sygnałów ryzyka w warstwach PH.2–PH.4.
+ham_34.json,ham,0,0,BENIGN,0,0,0,Re: A moment of silence for the First Amendment (fwd),Brak wykrytych sygnałów ryzyka w warstwach PH.2–PH.4.
+ham_35.json,ham,5,5,BENIGN,5,0,0,Re: Nessus?,[PH.2] +5 pkt: Niezgodność domen nagłówków From i Reply-To
+ham_36.json,ham,0,0,BENIGN,0,0,0,Animated existentialism,Brak wykrytych sygnałów ryzyka w warstwach PH.2–PH.4.
+ham_37.json,ham,0,0,BENIGN,0,0,0,"False teeth to fake limbs, crazy things left behind in hotels",Brak wykrytych sygnałów ryzyka w warstwach PH.2–PH.4.
+ham_38.json,ham,0,0,BENIGN,0,0,0,Re: Selling Wedded Bliss (was Re: Ouch...),Brak wykrytych sygnałów ryzyka w warstwach PH.2–PH.4.
+ham_39.json,ham,0,0,BENIGN,0,0,0,Re: The risks of client systems writing to server registry,Brak wykrytych sygnałów ryzyka w warstwach PH.2–PH.4.
+ham_40.json,ham,10,10,BENIGN,0,10,0,There are four lights,[PH.3] +10 pkt: VirusTotal: pojedyncza detekcja dla hosta diveintomark.org (malicious=1)
+ham_41.json,ham,10,10,BENIGN,0,10,0,Perl programmers are so cute,[PH.3] +10 pkt: VirusTotal: pojedyncza detekcja dla hosta diveintomark.org (malicious=1)
+ham_42.json,ham,0,0,BENIGN,0,0,0,Native American economics (was Re: sed /s/United States/Roman    Empire/g),Brak wykrytych sygnałów ryzyka w warstwach PH.2–PH.4.
+ham_43.json,ham,0,0,BENIGN,0,0,0,Re: [SAdev] fully-public corpus of mail available,Brak wykrytych sygnałów ryzyka w warstwach PH.2–PH.4.
+ham_44.json,ham,5,5,BENIGN,5,0,0,Re: Sorting,[PH.2] +5 pkt: Niezgodność domen nagłówków From i Reply-To
+ham_45.json,ham,5,5,BENIGN,5,0,0,[ILUG] cups question,[PH.2] +5 pkt: Niezgodność domen nagłówków From i Reply-To
+ham_46.json,ham,0,0,BENIGN,0,0,0,Curried radiation burns,Brak wykrytych sygnałów ryzyka w warstwach PH.2–PH.4.
+ham_47.json,ham,0,0,BENIGN,0,0,0,Twilight Zone,Brak wykrytych sygnałów ryzyka w warstwach PH.2–PH.4.
+ham_48.json,ham,0,0,BENIGN,0,0,0,"If it's too loud, you're too French",Brak wykrytych sygnałów ryzyka w warstwach PH.2–PH.4.
+ham_49.json,ham,0,0,BENIGN,0,0,0,Critical US satellites could be hacked,Brak wykrytych sygnałów ryzyka w warstwach PH.2–PH.4.
+ham_50.json,ham,0,0,BENIGN,0,0,0,Food 'cancer chemical' reaction identified,Brak wykrytych sygnałów ryzyka w warstwach PH.2–PH.4.
+phish_01.json,phishing,95,95,PHISHING,20,75,0,Werden Sie noch heute Abend reich – 15.000 € + 400 Freispiele warten auf Sie!,[PH.2] +5 pkt: Niezgodność domen nagłówków From i Reply-To; [PH.2] +15 pkt: Wzorce socjotechniki w temacie/treści (nagroda/bonus); [PH.3] +60 pkt: VirusTotal: host worldwidesupp.com oznaczony jako złośliwy przez 10 silników; [PH.3] +15 pkt: VirusTotal: kategoria phishing/malware dla domeny (worldwidesupp.com)
+phish_02.json,phishing,40,40,SUSPICIOUS,5,35,0,Plans may start at $50/month. See if you qualify for ACA coverage today,[PH.2] +5 pkt: Niezgodność domen nagłówków From i Reply-To; [PH.3] +35 pkt: VirusTotal: host na01.safelinks.protection.outlook.com oznaczony jako złośliwy przez 2 silniki
+phish_03.json,phishing,60,60,PHISHING,0,60,0,No Payments for 12 Months*,[PH.3] +60 pkt: VirusTotal: host eaux.smedialy.com oznaczony jako złośliwy przez 7 silników
+phish_04.json,phishing,95,95,PHISHING,35,60,0,50 Free Spins just for signing up!,[PH.2] +20 pkt: Błąd autentykacji SPF (fail); [PH.2] +15 pkt: Wzorce socjotechniki w temacie/treści (nagroda/bonus); [PH.3] +60 pkt: VirusTotal: host woondsplay.com oznaczony jako złośliwy przez 9 silników
+phish_05.json,phishing,100,100,PHISHING,40,60,0,We’ve reserved a special shopping treat for you,[PH.2] +20 pkt: Błąd autentykacji DKIM (fail); [PH.2] +20 pkt: Błąd polityki DMARC (fail); [PH.3] +60 pkt: VirusTotal: host emailservicesnetau.com oznaczony jako złośliwy przez 12 silników
+phish_06.json,phishing,80,80,PHISHING,5,75,0,Votre compte est bloqué ⛔ ,[PH.2] +5 pkt: Niezgodność domen nagłówków From i Reply-To; [PH.3] +60 pkt: VirusTotal: host kyempapu.org oznaczony jako złośliwy przez 6 silników; [PH.3] +15 pkt: VirusTotal: kategoria phishing/malware dla domeny (kyempapu.org)
+phish_07.json,phishing,40,40,SUSPICIOUS,35,5,0,"phishing@pot Ferreira Peixoto, seu pedido esta retido.",[PH.2] +20 pkt: Błąd autentykacji DKIM (fail); [PH.2] +15 pkt: Wzorce socjotechniki w temacie/treści (pilność/blokada); [PH.3] +5 pkt: VirusTotal: host juliodedansk.icu oznaczony jako podejrzany (suspicious=2)
+phish_08.json,phishing,95,95,PHISHING,35,60,0,"50 Free Spins, No Deposit Up for Grabs",[PH.2] +20 pkt: Błąd autentykacji SPF (fail); [PH.2] +15 pkt: Wzorce socjotechniki w temacie/treści (nagroda/bonus); [PH.3] +60 pkt: VirusTotal: host woondsplay.com oznaczony jako złośliwy przez 9 silników
+phish_09.json,phishing,10,10,BENIGN,0,10,0,Your Neighbors Are Saving on Home Insurance – Join Them!,[PH.3] +10 pkt: VirusTotal: pojedyncza detekcja dla hosta crown.smarthouseer.co (malicious=1)
+phish_10.json,phishing,15,15,BENIGN,15,0,0,"Cloud Services Disabled — Immediate Action, Member #(PYS-282672) ❗",[PH.2] +15 pkt: Wzorce socjotechniki w temacie/treści (pilność/blokada)
+phish_11.json,phishing,100,115,PHISHING,40,75,0,We hebben uw account geblokkeerd! 🚫 Uw foto's en video's worden verwijderd op 06-24-2026 ⚠️ Verleng nu gratis uw abonnement!,[PH.2] +20 pkt: Błąd autentykacji SPF (fail); [PH.2] +20 pkt: Błąd autentykacji DKIM (fail); [PH.3] +60 pkt: VirusTotal: host cricktoon.org oznaczony jako złośliwy przez 12 silników; [PH.3] +15 pkt: VirusTotal: kategoria phishing/malware dla domeny (cricktoon.org)
+phish_12.json,phishing,40,40,SUSPICIOUS,40,0,0,Alert: New Message Arrived,[PH.2] +20 pkt: Błąd autentykacji SPF (fail); [PH.2] +20 pkt: Błąd polityki DMARC (fail)
+phish_13.json,phishing,25,25,BENIGN,15,10,0,150 free Chance!,[PH.2] +15 pkt: Wzorce socjotechniki w temacie/treści (nagroda/bonus); [PH.3] +10 pkt: VirusTotal: pojedyncza detekcja dla hosta touchdownelitein.com (malicious=1)
+phish_14.json,phishing,15,15,BENIGN,15,0,0,Kostenlose IPTV-Testversion – Sofortiges Streamen auf jedem Gerät,[PH.2] +15 pkt: Wzorce socjotechniki w temacie/treści (pilność/blokada)
+phish_15.json,phishing,20,20,BENIGN,5,0,15,📈 Youre Entitled to a Refund: Dont Let It Slip Away! ⏰,[PH.2] +5 pkt: Niezgodność domen nagłówków From i Reply-To; [PH.4] +15 pkt: YARA (low): dopasowano reguły Phish_PDF_External_Link_Annotation
+phish_16.json,phishing,0,0,BENIGN,0,0,0,Join the NunaWave Movement for Better Health!,Brak wykrytych sygnałów ryzyka w warstwach PH.2–PH.4.
+phish_17.json,phishing,60,60,PHISHING,0,60,0,"phishing@pot, Unlimited movies, TV shows, and more watch anywhere. Cancel anytime Please verify",[PH.3] +60 pkt: VirusTotal: host tinyurl.ph oznaczony jako złośliwy przez 7 silników
+phish_18.json,phishing,0,0,BENIGN,0,0,0,"[username], Unlock Silky Smooth Skin with LaserAway ?",Brak wykrytych sygnałów ryzyka w warstwach PH.2–PH.4.
+phish_19.json,phishing,15,15,BENIGN,15,0,0,Sonderrabatt nur für Sie – Streamen Sie alles sofort,[PH.2] +15 pkt: Wzorce socjotechniki w temacie/treści (nagroda/bonus)
+phish_20.json,phishing,80,80,PHISHING,5,75,0,Wir haben eine Überraschung auf Ihrem Konto hinterlassen... 🎁,[PH.2] +5 pkt: Niezgodność domen nagłówków From i Reply-To; [PH.3] +60 pkt: VirusTotal: host worldwidesupp.com oznaczony jako złośliwy przez 10 silników; [PH.3] +15 pkt: VirusTotal: kategoria phishing/malware dla domeny (worldwidesupp.com)
+phish_21.json,phishing,100,100,PHISHING,40,60,0,Vraag nu uw gratis Brandveiligheidsset aan!,[PH.2] +20 pkt: Błąd autentykacji DKIM (fail); [PH.2] +20 pkt: Błąd polityki DMARC (fail); [PH.3] +60 pkt: VirusTotal: host emailservicesnetau.com oznaczony jako złośliwy przez 12 silników
+phish_22.json,phishing,80,80,PHISHING,20,60,0,RFK Jr drops BOMBSHELL at US Senate hearing .,[PH.2] +20 pkt: Błąd autentykacji DKIM (fail); [PH.3] +60 pkt: VirusTotal: host eaux.smedialy.com oznaczony jako złośliwy przez 7 silników
+phish_23.json,phishing,30,30,SUSPICIOUS,20,10,0,Congratulations - Details Apply,[PH.2] +20 pkt: Błąd polityki DMARC (fail); [PH.3] +10 pkt: VirusTotal: pojedyncza detekcja dla hosta clicktime.symantec.com (malicious=1)
+phish_24.json,phishing,95,95,PHISHING,20,75,0,"phishing@pot, herzlichen Glückwunsch! Sie wurden ausgewählt!","[PH.2] +20 pkt: Błąd autentykacji SPF (fail); [PH.3] +60 pkt: VirusTotal: host whispeechless.com oznaczony jako złośliwy przez 5 silników; [PH.3] +15 pkt: VirusTotal: kategoria phishing/malware dla domeny (homerchandising.com, whispeechless.com)"
+phish_25.json,phishing,75,75,PHISHING,0,75,0,New app has been connected to your Microsoft account,[PH.3] +60 pkt: VirusTotal: host app-ladioactivemail.cfd oznaczony jako złośliwy przez 8 silników; [PH.3] +15 pkt: VirusTotal: kategoria phishing/malware dla domeny (app-ladioactivemail.cfd)
+phish_26.json,phishing,0,0,BENIGN,0,0,0,Fw: I wish to aggressive talk:) My excellent Attractive.,Brak wykrytych sygnałów ryzyka w warstwach PH.2–PH.4.
+phish_27.json,phishing,15,15,BENIGN,15,0,0,Microsoft account unusual signin activity,[PH.2] +15 pkt: Wzorce socjotechniki w temacie/treści (pilność/blokada)
+phish_28.json,phishing,50,50,SUSPICIOUS,0,50,0,Último Aviso: Seu pedido foi taxado pela fiscalização alfandegária!,[PH.3] +35 pkt: VirusTotal: host correios-rastreamentoseguro.com.ua oznaczony jako złośliwy przez 2 silniki; [PH.3] +15 pkt: VirusTotal: kategoria phishing/malware dla domeny (correios-rastreamentoseguro.com.ua)
+phish_29.json,phishing,5,5,BENIGN,5,0,0,Bom dia,[PH.2] +5 pkt: Niezgodność domen nagłówków From i Reply-To
+phish_30.json,phishing,0,0,BENIGN,0,0,0,Sketchfab is joining KitBash ,Brak wykrytych sygnałów ryzyka w warstwach PH.2–PH.4.
+phish_31.json,phishing,45,45,SUSPICIOUS,35,10,0,Click here and claim your bonus today!,[PH.2] +20 pkt: Błąd autentykacji SPF (fail); [PH.2] +15 pkt: Wzorce socjotechniki w temacie/treści (nagroda/bonus); [PH.3] +10 pkt: VirusTotal: pojedyncza detekcja dla hosta touchdownelitein.com (malicious=1)
+phish_32.json,phishing,25,25,BENIGN,15,10,0,Case Success: Your Assets Are Approved,[PH.2] +15 pkt: Wzorce socjotechniki w temacie/treści (nagroda/bonus); [PH.3] +10 pkt: VirusTotal: pojedyncza detekcja dla hosta generalpaulochagas.com.br (malicious=1)
+phish_33.json,phishing,15,15,BENIGN,15,0,0,"Promo Code#6748 +$1,000.",[PH.2] +15 pkt: Wzorce socjotechniki w temacie/treści (nagroda/bonus)
+phish_34.json,phishing,25,25,BENIGN,15,10,0,"Parabéns, um novo limite de crédito te espera(515).",[PH.2] +15 pkt: Wzorce socjotechniki w temacie/treści (nagroda/bonus); [PH.3] +10 pkt: VirusTotal: pojedyncza detekcja dla hosta wa.me (malicious=1)
+phish_35.json,phishing,70,70,PHISHING,20,50,0,Dear CAA Member: Complete our quick 2-minute survey,[PH.2] +20 pkt: Błąd autentykacji SPF (fail); [PH.3] +35 pkt: VirusTotal: host wizardstriker.com oznaczony jako złośliwy przez 4 silniki; [PH.3] +15 pkt: VirusTotal: kategoria phishing/malware dla domeny (wizardstriker.com)
+phish_36.json,phishing,45,45,SUSPICIOUS,0,0,45,Notificação Emitida - wpsPADwQak6ANPRYv,[PH.4] +45 pkt: YARA (high): dopasowano reguły Phish_PDF_Active_Actions
+phish_37.json,phishing,100,160,PHISHING,0,65,95,"The main thing is to have time to withdraw your +14,633$","[PH.3] +65 pkt: VirusTotal: załącznik (290b152e8d0a...) wykryty przez 26 silników; [PH.4] +50 pkt: YARA (high): dopasowano reguły Phish_PDF_Active_Actions, Phish_PDF_External_Link_Annotation; [PH.4] +45 pkt: Sandbox (filescan.io): werdykt LIKELY_MALICIOUS"
+phish_38.json,phishing,15,15,BENIGN,15,0,0,Fatura Porto Seguro - J93PRUC7,[PH.2] +15 pkt: Wzorce socjotechniki w temacie/treści (płatność/faktura)
+phish_39.json,phishing,100,215,PHISHING,0,65,150,ID-125030,[PH.3] +65 pkt: VirusTotal: załącznik (b9cd6b1450e5...) wykryty przez 22 silników; [PH.4] +40 pkt: Niezgodność rozszerzenia załącznika z rzeczywistym typem MIME (python-magic); [PH.4] +45 pkt: YARA (high): dopasowano reguły Phish_HTML_Smuggling_Or_Obfuscation; [PH.4] +65 pkt: Sandbox (filescan.io): werdykt MALICIOUS
+phish_40.json,phishing,100,125,PHISHING,0,65,60,Kori Reese,[PH.3] +65 pkt: VirusTotal: załącznik (557fa3c8903e...) wykryty przez 22 silników; [PH.4] +15 pkt: YARA (low): dopasowano reguły Phish_PDF_External_Link_Annotation; [PH.4] +45 pkt: Sandbox (filescan.io): werdykt LIKELY_MALICIOUS
+phish_41.json,phishing,100,165,PHISHING,20,65,80,RE: Your Amаzon.cоm accоunt is tempоrarily on hоId - 1263412508,[PH.2] +20 pkt: Błąd autentykacji SPF (softfail); [PH.3] +65 pkt: VirusTotal: załącznik (68176d9fc424...) wykryty przez 21 silników; [PH.4] +15 pkt: YARA (low): dopasowano reguły Phish_PDF_External_Link_Annotation; [PH.4] +65 pkt: Sandbox (filescan.io): werdykt MALICIOUS
+phish_42.json,phishing,30,30,SUSPICIOUS,0,0,30,Invitación: Confirmation Notice for Receipt LNHH78398 vie 7 nov 2025 11:35pm (GMT-5) (phishing@pot-f-p@hotmail.com),[PH.4] +30 pkt: YARA (medium): dopasowano reguły Phish_Calendar_Invite_Phishing_Lure
+phish_43.json,phishing,50,50,SUSPICIOUS,15,0,35,Your Norton Order Confirmation for Order #NP09312186721,[PH.2] +15 pkt: Wzorce socjotechniki w temacie/treści (płatność/faktura); [PH.4] +35 pkt: OOXML: wykryto wskaźniki callback phishingu (TOAD) wewnątrz pliku .docx
+phish_44.json,phishing,100,130,PHISHING,20,65,45,"📑Monthly Payable Summaries Now Available Thursday, March 16, 2023",[PH.2] +20 pkt: Błąd autentykacji SPF (fail); [PH.3] +65 pkt: VirusTotal: załącznik (b1b5ae6e1c3d...) wykryty przez 19 silników; [PH.4] +45 pkt: YARA (high): dopasowano reguły Phish_HTML_Smuggling_Or_Obfuscation
+phish_45.json,phishing,50,50,SUSPICIOUS,15,0,35,Your Norton Order Confirmation For Order #NP00X01062020,[PH.2] +15 pkt: Wzorce socjotechniki w temacie/treści (płatność/faktura); [PH.4] +35 pkt: OOXML: wykryto wskaźniki callback phishingu (TOAD) wewnątrz pliku .docx
+phish_46.json,phishing,50,50,SUSPICIOUS,20,0,30,"Invitation: Receipt AHLD12306ZR9207 status confirmed. @ Sat Oct 25, 2025 10:49am (SGT) (phishing@pot)",[PH.2] +20 pkt: Błąd polityki DMARC (fail); [PH.4] +30 pkt: YARA (medium): dopasowano reguły Phish_Calendar_Invite_Phishing_Lure
+phish_47.json,phishing,60,60,PHISHING,15,0,45,Remainder : Invalid Billing Payment #4808-11142-22251 On August 23 2023,[PH.2] +15 pkt: Wzorce socjotechniki w temacie/treści (płatność/faktura); [PH.4] +45 pkt: OOXML: wykryto podmienione hiperłącze w pliku .docx (qrco.de jako amazon.com)
+phish_48.json,phishing,100,195,PHISHING,20,65,110,FW: Due Invoice Payment - protonmail.com - Wire Transfer Document,[PH.2] +20 pkt: Błąd autentykacji SPF (fail); [PH.3] +65 pkt: VirusTotal: załącznik (75fdb848eac3...) wykryty przez 38 silników; [PH.4] +45 pkt: YARA (high): dopasowano reguły Phish_ISO_Container_Delivery; [PH.4] +65 pkt: Sandbox (filescan.io): werdykt MALICIOUS
+phish_49.json,phishing,30,30,SUSPICIOUS,0,0,30,"Invitation: Hi, delivery approved for Shipment @ Thu Nov 20, 2025 9:56am (SGT) (phishing@pot)",[PH.4] +30 pkt: YARA (medium): dopasowano reguły Phish_Calendar_Invite_Phishing_Lure
+phish_50.json,phishing,20,20,BENIGN,20,0,0,RE: It's Annual Rewards Day !,[PH.2] +5 pkt: Niezgodność domen nagłówków From i Reply-To; [PH.2] +15 pkt: Wzorce socjotechniki w temacie/treści (nagroda/bonus)

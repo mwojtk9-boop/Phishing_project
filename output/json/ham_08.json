@@ -94,5 +94,21 @@
       "sandbox_verdicts": []
     },
     "items": []
+  },
+  "scoring": {
+    "score": 0,
+    "raw_score": 0,
+    "verdict": "BENIGN",
+    "thresholds": {
+      "suspicious": 30,
+      "phishing": 60
+    },
+    "layer_scores": {
+      "ph2": 0,
+      "ph3": 0,
+      "ph4": 0
+    },
+    "reasons": [],
+    "summary_explanation": "Brak wykrytych sygnałów ryzyka w warstwach PH.2–PH.4."
   }
 }
