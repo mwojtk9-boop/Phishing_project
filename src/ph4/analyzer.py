@@ -5,9 +5,9 @@ import time
 from pathlib import Path
 from dotenv import load_dotenv
 
-
 from ph4.file_triage import inspect_file, should_detonate
 from ph4.filescan_client import FilescanClient, FilescanQuotaError
+from ph4.ooxml_inspector import inspect_docx
 from ph4.yara_scanner import compile_yara_rules, scan_file_yara
 
 BASE_DIR = Path.home() / "phishing-project"
@@ -24,6 +24,9 @@ def analyze_report_attachments(report: dict, rules, sandbox_client=None, dry_run
     detonation_candidates = 0
     max_sandbox_score = 0.0
     sandbox_verdicts = []
+    ooxml_flags_set = set()
+    ooxml_spoofed_links = 0
+    ooxml_toad_hits = 0
 
     for att in attachments:
         saved_path = Path(att.get("saved_path", ""))
@@ -39,12 +42,19 @@ def analyze_report_attachments(report: dict, rules, sandbox_client=None, dry_run
         valid_yara = [h for h in yara_hits if h.get("rule") != "FILE_MISSING"]
         total_yara_hits += len(valid_yara)
 
-        # 3. Bramka decyzyjna
+        # 3. Inspekcja statyczna OOXML (.docx — rozpakowany XML, ukryte linki, TOAD)
+        ooxml_res = inspect_docx(saved_path, detected_mime=triage.get("detected_mime"))
+        ooxml_flags_set.update(ooxml_res.get("flags", []))
+        ooxml_spoofed_links += len(ooxml_res.get("spoofed_links", []))
+        if ooxml_res.get("toad_indicators", {}).get("suspected"):
+            ooxml_toad_hits += 1
+
+        # 4. Bramka decyzyjna
         send_to_sandbox, reason = should_detonate(triage, yara_hits)
         if send_to_sandbox:
             detonation_candidates += 1
 
-        # 4. Sandbox (tylko dla zakwalifikowanych plików)
+        # 5. Sandbox (tylko dla zakwalifikowanych plików)
         if not send_to_sandbox:
             sandbox_res = {"status": "skipped_by_triage", "reason": reason}
         elif dry_run or sandbox_client is None:
@@ -68,6 +78,7 @@ def analyze_report_attachments(report: dict, rules, sandbox_client=None, dry_run
                 "sha256": sha256,
                 "triage": {**triage, "send_to_sandbox": send_to_sandbox, "decision_reason": reason},
                 "yara_matches": yara_hits,
+                "ooxml_analysis": ooxml_res,
                 "sandbox": sandbox_res,
             }
         )
@@ -77,6 +88,9 @@ def analyze_report_attachments(report: dict, rules, sandbox_client=None, dry_run
             "attachments_scanned": len(attachments),
             "mime_mismatches": mime_mismatches,
             "yara_total_matches": total_yara_hits,
+            "ooxml_flags": sorted(ooxml_flags_set),
+            "ooxml_spoofed_links": ooxml_spoofed_links,
+            "ooxml_toad_hits": ooxml_toad_hits,
             "detonation_candidates": detonation_candidates,
             "sandbox_max_score": max_sandbox_score,
             "sandbox_verdicts": sorted(set(sandbox_verdicts)),
@@ -96,11 +110,12 @@ def build_sandbox_client(engine: str):
         return FilescanClient(api_key=key, cache_path=SANDBOX_CACHE_PATH)
     raise ValueError(f"Nieznany silnik sandbox: {engine}")
 
+
 def main():
     load_dotenv(BASE_DIR / ".env")
-    parser = argparse.ArgumentParser(description="PH.4: Triage (python-magic) + YARA + Sandbox (filescan.io / CAPE)")
+    parser = argparse.ArgumentParser(description="PH.4: Triage (python-magic) + YARA + OOXML + Sandbox (filescan.io)")
     parser.add_argument("--sandbox", choices=["none", "filescan"], default="filescan", help="Wybierz silnik sandboxa")
-    parser.add_argument("--dry-run", action="store_true", help="Uruchom triage i YARA bez wysyłania plików do API")
+    parser.add_argument("--dry-run", action="store_true", help="Uruchom triage, YARA i OOXML bez wysyłania plików do API")
     parser.add_argument("--only-file", type=str, default="", help="Przetwórz pojedynczy raport JSON (np. phish_48.json)")
     parser.add_argument("--pause", type=float, default=4.0, help="Pauza (s) między nowymi wysyłkami do sandboxa")
     args = parser.parse_args()
@@ -113,6 +128,7 @@ def main():
         "processed": 0,
         "mails_with_attachments": 0,
         "yara_hit_mails": 0,
+        "ooxml_flagged_mails": 0,
         "mime_mismatches": 0,
         "detonation_candidates": 0,
         "sandbox_analyzed": 0,
@@ -130,10 +146,16 @@ def main():
                 stats["mails_with_attachments"] += 1
             if s["yara_total_matches"] > 0:
                 stats["yara_hit_mails"] += 1
+            if s["ooxml_flags"]:
+                stats["ooxml_flagged_mails"] += 1
             stats["mime_mismatches"] += s["mime_mismatches"]
             stats["detonation_candidates"] += s["detonation_candidates"]
 
             for item in rep["attachment_analysis"]["items"]:
+                ooxml_flags = (item.get("ooxml_analysis") or {}).get("flags", [])
+                if ooxml_flags:
+                    print(f"[OOXML] {jf.name} | {item['filename']} -> flags={ooxml_flags}")
+
                 sb = item["sandbox"]
                 if sb.get("engine"):
                     stats["sandbox_analyzed"] += 1

@@ -220,7 +220,7 @@
             }
           ],
           "subreports_count": 1,
-          "from_cache": false
+          "from_cache": true
         }
       }
     ]
