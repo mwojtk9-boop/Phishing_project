@@ -171,3 +171,5 @@ python src/run_blind_test_x2.py --dry-run
 
 # 3. Pełne uruchomienie zamrożonego pipeline'u i wygenerowanie raportu
 python src/run_blind_test_x2.py --skip-parse
+
+```
