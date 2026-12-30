@@ -1,0 +1,51 @@
+file,ground_truth,score,raw_score,verdict,ph2_pts,ph3_pts,ph4_pts,subject,summary_explanation
+blind_ham_01.json,ham,0,0,BENIGN,0,0,0,[use Perl] Headlines for 2002-08-28,Brak wykrytych sygnałów ryzyka w warstwach PH.2–PH.4.
+blind_ham_02.json,ham,0,0,BENIGN,0,0,0,Re: Electric car an Edsel...,Brak wykrytych sygnałów ryzyka w warstwach PH.2–PH.4.
+blind_ham_03.json,ham,0,0,BENIGN,0,0,0,Carcooning,Brak wykrytych sygnałów ryzyka w warstwach PH.2–PH.4.
+blind_ham_04.json,ham,0,0,BENIGN,0,0,0,"Don't do the brown WiFi, the brown WiFi is BAD",Brak wykrytych sygnałów ryzyka w warstwach PH.2–PH.4.
+blind_ham_05.json,ham,5,5,BENIGN,5,0,0,Re: use new apt to do null to RH8 upgrade?,[PH.2] +5 pkt: Niezgodność domen nagłówków From i Reply-To
+blind_ham_06.json,ham,5,5,BENIGN,5,0,0,Re: http://apt.nixia.no/,[PH.2] +5 pkt: Niezgodność domen nagłówków From i Reply-To
+blind_ham_07.json,ham,0,0,BENIGN,0,0,0,[Spambayes] Current histograms,Brak wykrytych sygnałów ryzyka w warstwach PH.2–PH.4.
+blind_ham_08.json,ham,0,0,BENIGN,0,0,0,Re: The Big Jump,Brak wykrytych sygnałów ryzyka w warstwach PH.2–PH.4.
+blind_ham_09.json,ham,0,0,BENIGN,0,0,0,WARNING. Mail Delayed: Re: [SAtalk] [OT] Perl problem and 2.40    released,Brak wykrytych sygnałów ryzyka w warstwach PH.2–PH.4.
+blind_ham_10.json,ham,0,0,BENIGN,0,0,0,"Bank robber gets the loot, makes it out of bank, shoots self in    the junk, gets hit by van, still makes successful escape.",Brak wykrytych sygnałów ryzyka w warstwach PH.2–PH.4.
+blind_ham_11.json,ham,0,0,BENIGN,0,0,0,Re: Unseen window versus Sequences Window,Brak wykrytych sygnałów ryzyka w warstwach PH.2–PH.4.
+blind_ham_12.json,ham,0,0,BENIGN,0,0,0,"[SACVS] CVS: spamassassin/lib/Mail SpamAssassin.pm,1.115.2.11,1.115.2.12",Brak wykrytych sygnałów ryzyka w warstwach PH.2–PH.4.
+blind_ham_13.json,ham,0,0,BENIGN,0,0,0,100 not safe for work pics for chicks. WEENERS.,Brak wykrytych sygnałów ryzyka w warstwach PH.2–PH.4.
+blind_ham_14.json,ham,0,0,BENIGN,0,0,0,p2p is not a crime,Brak wykrytych sygnałów ryzyka w warstwach PH.2–PH.4.
+blind_ham_15.json,ham,5,5,BENIGN,5,0,0,Re: xmms and .mp3 files.,[PH.2] +5 pkt: Niezgodność domen nagłówków From i Reply-To
+blind_ham_16.json,ham,10,10,BENIGN,5,5,0,[zzzzteana] Crop Idol: Crop circle competition,[PH.2] +5 pkt: Niezgodność domen nagłówków From i Reply-To; [PH.3] +5 pkt: VirusTotal: host docs.yahoo.com oznaczony jako podejrzany (suspicious=1)
+blind_ham_17.json,ham,5,5,BENIGN,5,0,0,Re: Fluxbox,[PH.2] +5 pkt: Niezgodność domen nagłówków From i Reply-To
+blind_ham_18.json,ham,0,0,BENIGN,0,0,0,Re: Recommended Viewing,Brak wykrytych sygnałów ryzyka w warstwach PH.2–PH.4.
+blind_ham_19.json,ham,0,0,BENIGN,0,0,0,RE: Slaughter in the Name of God,Brak wykrytych sygnałów ryzyka w warstwach PH.2–PH.4.
+blind_ham_20.json,ham,0,0,BENIGN,0,0,0,Re: Secure Sofware Key,Brak wykrytych sygnałów ryzyka w warstwach PH.2–PH.4.
+blind_ham_21.json,ham,0,0,BENIGN,0,0,0,Re: whoa,Brak wykrytych sygnałów ryzyka w warstwach PH.2–PH.4.
+blind_ham_22.json,ham,0,0,BENIGN,0,0,0,"[Spambayes] deleting ""duplicate"" spam before training?  good idea or	bad?",Brak wykrytych sygnałów ryzyka w warstwach PH.2–PH.4.
+blind_ham_23.json,ham,0,0,BENIGN,0,0,0,Re: asynchronous I/O (was Re: Gasp!),Brak wykrytych sygnałów ryzyka w warstwach PH.2–PH.4.
+blind_ham_24.json,ham,0,0,BENIGN,0,0,0,Hopes fade in Ulster crisis talks,Brak wykrytych sygnałów ryzyka w warstwach PH.2–PH.4.
+blind_ham_25.json,ham,10,10,BENIGN,5,5,0,Re: [zzzzteana] Funny News story #1,[PH.2] +5 pkt: Niezgodność domen nagłówków From i Reply-To; [PH.3] +5 pkt: VirusTotal: host docs.yahoo.com oznaczony jako podejrzany (suspicious=1)
+blind_phish_01.json,phishing,75,75,PHISHING,0,75,0,You can now download your SSA document,[PH.3] +60 pkt: VirusTotal: host jizies.info oznaczony jako złośliwy przez 14 silników; [PH.3] +15 pkt: VirusTotal: kategoria phishing/malware dla domeny (jizies.info)
+blind_phish_02.json,phishing,75,75,PHISHING,0,75,0,Aviso de Penalidade: Suspensão de CNH em andamento. Referência: 341991386,[PH.3] +60 pkt: VirusTotal: host ndt2-145608703196.southamerica-east1.run.app oznaczony jako złośliwy przez 11 silników; [PH.3] +15 pkt: VirusTotal: kategoria phishing/malware dla domeny (ndt2-145608703196.southamerica-east1.run.app)
+blind_phish_03.json,phishing,100,130,PHISHING,55,75,0,[FINAL CALL] 50 Free Spins expiring at midnight,[PH.2] +20 pkt: Błąd autentykacji SPF (fail); [PH.2] +20 pkt: Błąd autentykacji DKIM (fail); [PH.2] +15 pkt: Wzorce socjotechniki w temacie/treści (nagroda/bonus); [PH.3] +60 pkt: VirusTotal: host vigit88.com oznaczony jako złośliwy przez 13 silników; [PH.3] +15 pkt: VirusTotal: kategoria phishing/malware dla domeny (vigit88.com)
+blind_phish_04.json,phishing,20,20,BENIGN,20,0,0,"🚀Jetzt einkaufen, nach Lieferung bezahlen",[PH.2] +20 pkt: Błąd polityki DMARC (fail)
+blind_phish_05.json,phishing,30,30,SUSPICIOUS,20,10,0,Confirm Your Subscription,[PH.2] +20 pkt: Błąd polityki DMARC (fail); [PH.3] +10 pkt: VirusTotal: pojedyncza detekcja dla hosta manage.kmail-lists.com (malicious=1)
+blind_phish_06.json,phishing,10,10,BENIGN,5,5,0,"Low Monthly Plans, Big Coverage",[PH.2] +5 pkt: Niezgodność domen nagłówków From i Reply-To; [PH.3] +5 pkt: VirusTotal: host newtrustbridg.bond oznaczony jako podejrzany (suspicious=2)
+blind_phish_07.json,phishing,20,20,BENIGN,20,0,0,400% Bonus bis zu 2.000€ + 145 Freispiele 🍁🔮,[PH.2] +5 pkt: Niezgodność domen nagłówków From i Reply-To; [PH.2] +15 pkt: Wzorce socjotechniki w temacie/treści (nagroda/bonus)
+blind_phish_08.json,phishing,0,0,BENIGN,0,0,0,⚠️ Final Notice: Device Update Needed Immediately,Brak wykrytych sygnałów ryzyka w warstwach PH.2–PH.4.
+blind_phish_09.json,phishing,0,0,BENIGN,0,0,0,Seu pagamento foi processado. Pedido #784735181,Brak wykrytych sygnałów ryzyka w warstwach PH.2–PH.4.
+blind_phish_10.json,phishing,80,80,PHISHING,20,60,0,Fwd: Amazon Offers,[PH.2] +20 pkt: Błąd polityki DMARC (fail); [PH.3] +60 pkt: VirusTotal: host roserunkh.com oznaczony jako złośliwy przez 6 silników
+blind_phish_11.json,phishing,0,0,BENIGN,0,0,0,Fw: haya) My fine Mr. Cool! Let's slimy speak. Wish to see me?,Brak wykrytych sygnałów ryzyka w warstwach PH.2–PH.4.
+blind_phish_12.json,phishing,95,95,PHISHING,20,75,0,Jetzt haben Sie die Chance einen €2000 TUI-Gutschein zugewinnen!,[PH.2] +20 pkt: Błąd polityki DMARC (fail); [PH.3] +60 pkt: VirusTotal: host jooon-track.com oznaczony jako złośliwy przez 10 silników; [PH.3] +15 pkt: VirusTotal: kategoria phishing/malware dla domeny (jooon-track.com)
+blind_phish_13.json,phishing,65,65,PHISHING,5,60,0,Gewinnen Sie Testpaket im Gesamtwert von 250€,[PH.2] +5 pkt: Niezgodność domen nagłówków From i Reply-To; [PH.3] +60 pkt: VirusTotal: host byunmedia.com oznaczony jako złośliwy przez 12 silników
+blind_phish_14.json,phishing,100,105,PHISHING,45,60,0,100% kostenlos &amp; ohne Bedingungen✅🎊,[PH.2] +20 pkt: Błąd autentykacji SPF (softfail); [PH.2] +20 pkt: Błąd polityki DMARC (fail); [PH.2] +5 pkt: Niezgodność domen nagłówków From i Reply-To; [PH.3] +60 pkt: VirusTotal: host bsq2.firiri.shop oznaczony jako złośliwy przez 11 silników
+blind_phish_15.json,phishing,75,75,PHISHING,15,60,0,150 free Chance!,[PH.2] +15 pkt: Wzorce socjotechniki w temacie/treści (nagroda/bonus); [PH.3] +60 pkt: VirusTotal: host casinosbonuss.com oznaczony jako złośliwy przez 14 silników
+blind_phish_16.json,phishing,40,40,SUSPICIOUS,40,0,0,>> Your account is hacked. Your data is stolen. Learn how to regain access.,[PH.2] +20 pkt: Błąd autentykacji SPF (fail); [PH.2] +20 pkt: Błąd polityki DMARC (fail)
+blind_phish_17.json,phishing,55,55,SUSPICIOUS,20,35,0,🚗 Erleben Sie Sicherheit mit dem Shell Auto-Notfallset – Ihr perfekter Begleiter | Nicht verpassen!,[PH.2] +20 pkt: Błąd autentykacji DKIM (fail); [PH.3] +35 pkt: VirusTotal: host is.gd oznaczony jako złośliwy przez 2 silniki
+blind_phish_18.json,phishing,50,50,SUSPICIOUS,15,35,0,Sichern Sie sich Ihre 50 Freispiele + 100 EUR,[PH.2] +15 pkt: Wzorce socjotechniki w temacie/treści (nagroda/bonus); [PH.3] +35 pkt: VirusTotal: host linyal.xyz oznaczony jako złośliwy przez 2 silniki
+blind_phish_19.json,phishing,10,10,BENIGN,0,10,0,Recent Iedger breach,[PH.3] +10 pkt: VirusTotal: pojedyncza detekcja dla hosta manage.kmail-lists.com (malicious=1)
+blind_phish_20.json,phishing,20,20,BENIGN,20,0,0,Final notice: garyb59@protonmail.com suspended!,[PH.2] +20 pkt: Błąd autentykacji SPF (fail)
+blind_phish_21.json,phishing,0,0,BENIGN,0,0,0, ✔️  Naturlich abnehmen  ohne Diat - das  empfehlen die  Lowen ,Brak wykrytych sygnałów ryzyka w warstwach PH.2–PH.4.
+blind_phish_22.json,phishing,0,0,BENIGN,0,0,0,🎁 Dein Willkommensbonus wartet: 100% bis zu 500 € bei Howzit,Brak wykrytych sygnałów ryzyka w warstwach PH.2–PH.4.
+blind_phish_23.json,phishing,20,20,BENIGN,20,0,0,"Visez 20 % de rendement avec la crypto, dès 250 € d’investissement",[PH.2] +20 pkt: Błąd autentykacji SPF (fail)
+blind_phish_24.json,phishing,40,40,SUSPICIOUS,5,35,0,Turn Your Bathroom into a Spa,[PH.2] +5 pkt: Niezgodność domen nagłówków From i Reply-To; [PH.3] +35 pkt: VirusTotal: host na01.safelinks.protection.outlook.com oznaczony jako złośliwy przez 2 silniki
+blind_phish_25.json,phishing,0,0,BENIGN,0,0,0,⚠️ Billing Alert: Your default payment method failed for Norton Protection,Brak wykrytych sygnałów ryzyka w warstwach PH.2–PH.4.

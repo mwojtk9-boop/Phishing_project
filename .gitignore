@@ -23,3 +23,7 @@ output/attachments/
 # PH.7 MISP artifacts
 output/misp_events/
 output/misp_export_cache.json
+
+# X.2 Blind test raw emails and attachments
+data/blind_test/
+output/blind_test/attachments/
