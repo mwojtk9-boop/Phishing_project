@@ -228,5 +228,13 @@
       }
     ],
     "summary_explanation": "[PH.2] +20 pkt: Błąd autentykacji SPF (softfail); [PH.3] +65 pkt: VirusTotal: załącznik (68176d9fc424...) wykryty przez 21 silników; [PH.4] +15 pkt: YARA (low): dopasowano reguły Phish_PDF_External_Link_Annotation; [PH.4] +65 pkt: Sandbox (filescan.io): werdykt MALICIOUS"
+  },
+  "misp_export": {
+    "status": "exported",
+    "event_id": "19",
+    "event_uuid": "bb209aa8-90aa-46e6-9c25-7d84797c9f49",
+    "exported_at": "2026-12-30T14:57:25.753696+00:00",
+    "attribute_count": 4,
+    "ids_attribute_count": 1
   }
 }

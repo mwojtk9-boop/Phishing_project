@@ -172,5 +172,13 @@
       }
     ],
     "summary_explanation": "[PH.2] +20 pkt: Błąd autentykacji DKIM (fail); [PH.2] +20 pkt: Błąd polityki DMARC (fail); [PH.3] +60 pkt: VirusTotal: host emailservicesnetau.com oznaczony jako złośliwy przez 12 silników"
+  },
+  "misp_export": {
+    "status": "exported",
+    "event_id": "5",
+    "event_uuid": "8524dc74-3a4a-42e0-91c2-b1cc40ad2f17",
+    "exported_at": "2026-12-30T14:57:24.848504+00:00",
+    "attribute_count": 10,
+    "ids_attribute_count": 7
   }
 }

@@ -162,5 +162,13 @@
       }
     ],
     "summary_explanation": "[PH.2] +20 pkt: Błąd autentykacji SPF (fail); [PH.3] +65 pkt: VirusTotal: załącznik (b1b5ae6e1c3d...) wykryty przez 19 silników; [PH.4] +45 pkt: YARA (high): dopasowano reguły Phish_HTML_Smuggling_Or_Obfuscation"
+  },
+  "misp_export": {
+    "status": "exported",
+    "event_id": "20",
+    "event_uuid": "285d4460-88e1-4e14-b1f0-5e0b00ab628d",
+    "exported_at": "2026-12-30T14:57:25.838530+00:00",
+    "attribute_count": 4,
+    "ids_attribute_count": 1
   }
 }

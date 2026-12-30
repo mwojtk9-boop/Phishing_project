@@ -121,5 +121,13 @@
       }
     ],
     "summary_explanation": "[PH.3] +60 pkt: VirusTotal: host app-ladioactivemail.cfd oznaczony jako złośliwy przez 8 silników; [PH.3] +15 pkt: VirusTotal: kategoria phishing/malware dla domeny (app-ladioactivemail.cfd)"
+  },
+  "misp_export": {
+    "status": "exported",
+    "event_id": "14",
+    "event_uuid": "a96886d2-93db-4e14-8416-9140c0d9e045",
+    "exported_at": "2026-12-30T14:57:25.466745+00:00",
+    "attribute_count": 5,
+    "ids_attribute_count": 2
   }
 }

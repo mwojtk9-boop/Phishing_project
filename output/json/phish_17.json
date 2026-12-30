@@ -407,5 +407,13 @@
       }
     ],
     "summary_explanation": "[PH.3] +60 pkt: VirusTotal: host tinyurl.ph oznaczony jako złośliwy przez 7 silników"
+  },
+  "misp_export": {
+    "status": "exported",
+    "event_id": "9",
+    "event_uuid": "1e393b10-d9d4-40ee-a6bd-0951c36544cd",
+    "exported_at": "2026-12-30T14:57:25.089107+00:00",
+    "attribute_count": 4,
+    "ids_attribute_count": 2
   }
 }

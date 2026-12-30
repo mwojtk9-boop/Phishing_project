@@ -169,5 +169,13 @@
       }
     ],
     "summary_explanation": "[PH.2] +20 pkt: Błąd autentykacji SPF (fail); [PH.3] +60 pkt: VirusTotal: host whispeechless.com oznaczony jako złośliwy przez 5 silników; [PH.3] +15 pkt: VirusTotal: kategoria phishing/malware dla domeny (homerchandising.com, whispeechless.com)"
+  },
+  "misp_export": {
+    "status": "exported",
+    "event_id": "13",
+    "event_uuid": "74017920-c2e2-4f2d-90ac-f2cde3d59e0a",
+    "exported_at": "2026-12-30T14:57:25.401499+00:00",
+    "attribute_count": 6,
+    "ids_attribute_count": 4
   }
 }

@@ -135,5 +135,13 @@
       }
     ],
     "summary_explanation": "[PH.2] +5 pkt: Niezgodność domen nagłówków From i Reply-To; [PH.3] +60 pkt: VirusTotal: host worldwidesupp.com oznaczony jako złośliwy przez 10 silników; [PH.3] +15 pkt: VirusTotal: kategoria phishing/malware dla domeny (worldwidesupp.com)"
+  },
+  "misp_export": {
+    "status": "exported",
+    "event_id": "10",
+    "event_uuid": "827e00d5-7369-43cf-906a-9dcbc57136dc",
+    "exported_at": "2026-12-30T14:57:25.174824+00:00",
+    "attribute_count": 6,
+    "ids_attribute_count": 3
   }
 }

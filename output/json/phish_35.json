@@ -185,5 +185,13 @@
       }
     ],
     "summary_explanation": "[PH.2] +20 pkt: Błąd autentykacji SPF (fail); [PH.3] +35 pkt: VirusTotal: host wizardstriker.com oznaczony jako złośliwy przez 4 silniki; [PH.3] +15 pkt: VirusTotal: kategoria phishing/malware dla domeny (wizardstriker.com)"
+  },
+  "misp_export": {
+    "status": "exported",
+    "event_id": "15",
+    "event_uuid": "c993d35a-a363-46bc-839f-a707e92be1e8",
+    "exported_at": "2026-12-30T14:57:25.537641+00:00",
+    "attribute_count": 7,
+    "ids_attribute_count": 4
   }
 }

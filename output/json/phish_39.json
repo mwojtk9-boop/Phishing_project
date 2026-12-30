@@ -256,5 +256,13 @@
       }
     ],
     "summary_explanation": "[PH.3] +65 pkt: VirusTotal: załącznik (b9cd6b1450e5...) wykryty przez 22 silników; [PH.4] +40 pkt: Niezgodność rozszerzenia załącznika z rzeczywistym typem MIME (python-magic); [PH.4] +45 pkt: YARA (high): dopasowano reguły Phish_HTML_Smuggling_Or_Obfuscation; [PH.4] +65 pkt: Sandbox (filescan.io): werdykt MALICIOUS"
+  },
+  "misp_export": {
+    "status": "exported",
+    "event_id": "17",
+    "event_uuid": "d633bf22-f642-4aa1-87f1-e765b65c482f",
+    "exported_at": "2026-12-30T14:57:25.649152+00:00",
+    "attribute_count": 4,
+    "ids_attribute_count": 1
   }
 }

@@ -225,5 +225,13 @@
       }
     ],
     "summary_explanation": "[PH.2] +15 pkt: Wzorce socjotechniki w temacie/treści (płatność/faktura); [PH.4] +45 pkt: OOXML: wykryto podmienione hiperłącze w pliku .docx (qrco.de jako amazon.com)"
+  },
+  "misp_export": {
+    "status": "exported",
+    "event_id": "1",
+    "event_uuid": "031bf0f2-6dd4-474d-b032-cecb23c38076",
+    "exported_at": "2026-12-30T14:48:44.840216+00:00",
+    "attribute_count": 6,
+    "ids_attribute_count": 3
   }
 }

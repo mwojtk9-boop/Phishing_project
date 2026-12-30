@@ -146,5 +146,13 @@
       }
     ],
     "summary_explanation": "[PH.3] +60 pkt: VirusTotal: host eaux.smedialy.com oznaczony jako złośliwy przez 7 silników"
+  },
+  "misp_export": {
+    "status": "exported",
+    "event_id": "3",
+    "event_uuid": "1504aa25-3fcf-4206-a23b-6ef4311fed2f",
+    "exported_at": "2026-12-30T14:57:24.691023+00:00",
+    "attribute_count": 6,
+    "ids_attribute_count": 3
   }
 }

@@ -147,5 +147,13 @@
       }
     ],
     "summary_explanation": "[PH.2] +20 pkt: Błąd autentykacji SPF (fail); [PH.2] +15 pkt: Wzorce socjotechniki w temacie/treści (nagroda/bonus); [PH.3] +60 pkt: VirusTotal: host woondsplay.com oznaczony jako złośliwy przez 9 silników"
+  },
+  "misp_export": {
+    "status": "exported",
+    "event_id": "7",
+    "event_uuid": "6d0301a8-e393-47c0-8770-3ada4755a2bd",
+    "exported_at": "2026-12-30T14:57:24.973877+00:00",
+    "attribute_count": 7,
+    "ids_attribute_count": 4
   }
 }

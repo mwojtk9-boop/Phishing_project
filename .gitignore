@@ -19,3 +19,7 @@ output/attachments/
 *.iso
 .DS_Store
 .pytest_cache/
+
+# PH.7 MISP artifacts
+output/misp_events/
+output/misp_export_cache.json

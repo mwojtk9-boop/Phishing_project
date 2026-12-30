@@ -171,5 +171,13 @@
       }
     ],
     "summary_explanation": "[PH.2] +20 pkt: Błąd autentykacji DKIM (fail); [PH.3] +60 pkt: VirusTotal: host eaux.smedialy.com oznaczony jako złośliwy przez 7 silników"
+  },
+  "misp_export": {
+    "status": "exported",
+    "event_id": "12",
+    "event_uuid": "60dff342-d446-475d-880d-8906f71fec7e",
+    "exported_at": "2026-12-30T14:57:25.313318+00:00",
+    "attribute_count": 10,
+    "ids_attribute_count": 7
   }
 }
