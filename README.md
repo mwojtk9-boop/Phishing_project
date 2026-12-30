@@ -17,7 +17,7 @@ Modularny, deterministyczny pipeline w języku Python do zautomatyzowanej analiz
 ### Rozszerzenia (do realizacji min. 1 obowiązkowe)
 
 - [ ] **X.1** — Techniki unikania detekcji (kody QR, HTML smuggling, przekierowania warunkowe)
-- [ ] **X.2** — Ślepy test na świeżym zbiorze zgłoszeń nieużywanym w rozwoju
+- [X] **X.2** — Ślepy test na świeżym zbiorze zgłoszeń nieużywanym w rozwoju
 - [ ] **X.3** — Pomiar oszczędności czasu analityka z pipeline'em i bez
 
 ---
@@ -141,3 +141,33 @@ Progi decyzyjne ustalone domenowo: **`BENIGN`** (0–29), **`SUSPICIOUS`** (30�
 - **Jedyny False Positive w kwarantannie (`ham_31.json`, 50 pkt):** wynika z efektu *domain rot* (historycznie legalna domena `legrandsaut.org` została przejęta po latach).
 - **Luka sandboxa wobec nowoczesnych `.docx`:** pliki callback phishingowe (`phish_43`, `phish_45`) oraz dokument z podmienionym polem `HYPERLINK` (`phish_47`: `qrco.de` maskowane jako `amazon.com`) zwracają `NO_THREAT` w sandboxie; wykrycie domknął statyczny moduł `src/ph4/ooxml_inspector.py`.
 - **False Negatives (17 próbek):** obejmują szum marketingowy/graymail z honeypota oraz świeże kampanie socjotechniczne bez reputacji w TI (uzasadnienie dla porównania z klasyfikacją LLM w etapie `PH.9`).
+## Ślepy test (X.2 — walidacja na nowych danych)
+
+W celu weryfikacji braku przeuczenia wag scoringowych przeprowadzono ślepy test na **50 nieużywanych wcześniej wiadomościach** (25 `ham` z `easy_ham` + 25 `phishing` z `phishing_pot`, `seed=42`) z automatyczną deduplikacją po sumach kontrolnych **SHA-256** (wykluczono 150 hashy ze zbioru głównego, przeciek danych = `0`).
+
+Wszystkie etapy pipeline'u (**PH.2 → PH.3 → PH.4 → PH.5**) uruchomiono z zamrożonymi wagami i progami decyzyjnymi (`30` / `60`) bez jakichkolwiek modyfikacji.
+
+### Porównanie wyników: zbiór główny (PH.6) vs ślepy test (X.2)
+
+| Tryb operacyjny | Zbiór | N | TP | FP | TN | FN | Precision | Recall | F1-score | Accuracy |
+| :--- | :--- | :---: | :---: | :---: | :---: | :---: | :---: | :---: | :---: | :---: |
+| Kwarantanna (`>= 30`) | PH.6 (główny) | 100 | 33 | 1 | 49 | 17 | **97.1%** | **66.0%** | **78.6%** | 82.0% |
+| Kwarantanna (`>= 30`) | X.2 (ślepy) | 50 | 13 | 0 | 25 | 12 | **100.0%** | **52.0%** | **68.4%** | 76.0% |
+| Automatyczna blokada (`>= 60`) | PH.6 (główny) | 100 | 21 | 0 | 50 | 29 | **100.0%** | **42.0%** | **59.2%** | 71.0% |
+| Automatyczna blokada (`>= 60`) | X.2 (ślepy) | 50 | 8 | 0 | 25 | 17 | **100.0%** | **32.0%** | **48.5%** | 66.0% |
+
+### Główne wnioski z X.2
+* **Zero fałszywych alarmów (`0 FP`, `Precision = 100%`)** w obu trybach operacyjnych — zamrożone reguły nie przeuczyły się na klasie `ham`.
+* **Niższy Recall niż w PH.6** wynika ze składu losowej próbki: w 25 nowych phishingach nie wystąpiły załączniki (warstwa PH.4 nie mogła przyznać punktów), a bazy *abuse.ch* (`URLhaus`, `MalwareBazaar`) ponownie odnotowały `0` trafień.
+* **12 przeoczonych przypadków (`FN`)** wynika głównie z nadużywania legalnych usług chmurowych/ESP i skracaczy URL (*Living off Trusted Sites*, np. `firebaseapp.com`, `storage.googleapis.com`, `run.app`, `tinyurl.com`), świeżych domen nieznanych w VirusTotal oraz ograniczeń sztywnych wyrażeń regularnych wobec parafraz, obfuskacji (`Iedger`) i wiadomości wielojęzycznych — co stanowi bezpośrednie uzasadnienie dla modułu **PH.9 (LLM)**.
+
+### Uruchomienie ślepego testu
+```bash
+# 1. Przygotowanie zbioru ślepego z weryfikacją SHA-256
+python src/prepare_blind_test_x2.py
+
+# 2. Podgląd liczby zapytań API (offline)
+python src/run_blind_test_x2.py --dry-run
+
+# 3. Pełne uruchomienie zamrożonego pipeline'u i wygenerowanie raportu
+python src/run_blind_test_x2.py --skip-parse
