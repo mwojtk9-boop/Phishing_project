@@ -27,3 +27,7 @@ output/misp_export_cache.json
 # X.2 Blind test raw emails and attachments
 data/blind_test/
 output/blind_test/attachments/
+
+output/blind_test/
+output/ti_cache.json
+output/sandbox_cache.json
